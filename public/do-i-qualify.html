@@ -22,7 +22,7 @@
             --text-light: #777777;
             --bg-light: #FAF9F7;
             --bg-white: #FFFFFF;
-            --bg-cream: #FFF5F7;
+            --bg-cream: #FAF9F7;
             --bg-charcoal: #1A1A1A;
             --bg-charcoal-light: #2D2D2D;
             --border-light: #E8E4DC;
@@ -136,12 +136,11 @@
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 60px;
-            align-items: start;
+            align-items: center;
         }
 
         .hero-text {
             color: white;
-            padding-top: 20px;
         }
 
         .hero-badge {
@@ -296,6 +295,126 @@
             font-size: 0.9rem;
             color: rgba(255, 255, 255, 0.8);
             font-style: italic;
+        }
+
+        /* Standalone Eligibility Section */
+        .eligibility-section {
+            padding: 80px 0;
+            background: var(--bg-white);
+        }
+
+        .eligibility-section .qualification-criteria {
+            background: var(--bg-light);
+            border: 1px solid var(--border-light);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: 16px;
+        }
+
+        .eligibility-section .qualification-criteria h3 {
+            color: var(--text-dark);
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+        }
+
+        .eligibility-section .criteria-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .eligibility-section .criteria-item {
+            background: var(--bg-white);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .eligibility-section .criteria-item:hover {
+            border-color: var(--primary-gold);
+            box-shadow: 0 4px 15px rgba(194, 153, 100, 0.15);
+        }
+
+        .eligibility-section .criteria-item div strong {
+            color: var(--text-dark);
+            font-size: 1.1rem;
+        }
+
+        .eligibility-section .criteria-item div span {
+            color: var(--text-medium);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .eligibility-section .criteria-note {
+            border-top: 1px solid var(--border-light);
+            color: var(--text-medium);
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 25px;
+        }
+
+        @media (max-width: 768px) {
+            .eligibility-section .criteria-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Health Impact Cards */
+        .health-impacts {
+            margin-top: 30px;
+            margin-bottom: 30px;
+            padding-top: 25px;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .health-impacts h4 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .health-impact-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .health-impact-card {
+            background: linear-gradient(135deg, var(--success-green) 0%, #3d6a4a 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .health-impact-card .condition {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            opacity: 0.85;
+            margin-bottom: 6px;
+        }
+
+        .health-impact-card .stat {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .health-impact-card .description {
+            font-size: 0.9rem;
+            opacity: 0.95;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 600px) {
+            .health-impact-cards {
+                grid-template-columns: 1fr;
+            }
         }
 
         /* Calculator Widget */
@@ -1843,35 +1962,6 @@
                             </div>
                         </div>
                     </div>
-
-                    <!-- Qualification Criteria (for SEO/QS) -->
-                    <div class="qualification-criteria">
-                        <h3>Gastric Sleeve Eligibility Requirements</h3>
-                        <div class="criteria-list">
-                            <div class="criteria-item qualify">
-                                <span class="icon">✓</span>
-                                <div>
-                                    <strong>BMI 30 or higher</strong>
-                                    <span><u>Particularly</u> with obesity-related health conditions</span>
-                                </div>
-                            </div>
-                            <div class="criteria-item qualify">
-                                <span class="icon">✓</span>
-                                <div>
-                                    <strong>Age 18-65</strong>
-                                    <span>Within the recommended age range for surgery</span>
-                                </div>
-                            </div>
-                            <div class="criteria-item qualify">
-                                <span class="icon">✓</span>
-                                <div>
-                                    <strong>No previous bariatric surgery</strong>
-                                    <span>First-time candidates only (revision surgery has different criteria)</span>
-                                </div>
-                            </div>
-                        </div>
-                        <p class="criteria-note">Not sure if you qualify? Use our free assessment tool to check your eligibility in under 2 minutes.</p>
-                    </div>
                 </div>
 
                 <!-- Calculator Widget -->
@@ -2018,33 +2108,18 @@
 
                     <!-- Step 3: Previous Surgery -->
                     <div class="step-content" data-step="3">
-                        <h3 class="step-title">Have you had any previous bariatric surgery?</h3>
+                        <h3 class="step-title">Have you had previous gastric bypass, gastric sleeve, or lap band surgery?</h3>
 
                         <div class="surgery-options">
                             <label class="surgery-option" data-surgery="none">
                                 <input type="radio" name="surgery" value="none">
                                 <span class="checkmark">&#10003;</span>
-                                <span class="option-text">No, I have not had bariatric surgery</span>
+                                <span class="option-text">No</span>
                             </label>
-                            <label class="surgery-option" data-surgery="bypass">
-                                <input type="radio" name="surgery" value="bypass">
+                            <label class="surgery-option" data-surgery="yes">
+                                <input type="radio" name="surgery" value="yes">
                                 <span class="checkmark">&#10003;</span>
-                                <span class="option-text">Yes - Gastric Bypass</span>
-                            </label>
-                            <label class="surgery-option" data-surgery="sleeve">
-                                <input type="radio" name="surgery" value="sleeve">
-                                <span class="checkmark">&#10003;</span>
-                                <span class="option-text">Yes - Gastric Sleeve</span>
-                            </label>
-                            <label class="surgery-option" data-surgery="lapband">
-                                <input type="radio" name="surgery" value="lapband">
-                                <span class="checkmark">&#10003;</span>
-                                <span class="option-text">Yes - Lap Band</span>
-                            </label>
-                            <label class="surgery-option" data-surgery="other">
-                                <input type="radio" name="surgery" value="other">
-                                <span class="checkmark">&#10003;</span>
-                                <span class="option-text">Yes - Other bariatric procedure</span>
+                                <span class="option-text">Yes</span>
                             </label>
                         </div>
 
@@ -2073,6 +2148,46 @@
             <button type="button" class="btn btn-next" id="mobile-next" disabled>Continue</button>
         </div>
     </div>
+
+    <!-- Eligibility Criteria Section (for SEO/QS) -->
+    <section class="eligibility-section">
+        <div class="container">
+            <div class="qualification-criteria">
+                <h3>Gastric Sleeve Eligibility Requirements</h3>
+                <div class="criteria-list">
+                    <div class="criteria-item qualify">
+                        <span class="icon">✓</span>
+                        <div>
+                            <strong>BMI 35 or higher</strong>
+                            <span>Qualifies for surgery without additional health conditions</span>
+                        </div>
+                    </div>
+                    <div class="criteria-item qualify">
+                        <span class="icon">✓</span>
+                        <div>
+                            <strong>BMI 30 or higher</strong>
+                            <span>Particularly with weight-related health conditions. The Sleeve Clinic performs surgery on patients starting at a BMI of 30, evaluated on a case-by-case basis.</span>
+                        </div>
+                    </div>
+                    <div class="criteria-item qualify">
+                        <span class="icon">✓</span>
+                        <div>
+                            <strong>Age 18-65</strong>
+                            <span>Within the recommended age range for surgery</span>
+                        </div>
+                    </div>
+                    <div class="criteria-item qualify">
+                        <span class="icon">✓</span>
+                        <div>
+                            <strong>No previous major bariatric surgery</strong>
+                            <span>First-time candidates only (revision surgery has different criteria)</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="criteria-note">Not sure if you qualify? Use our free assessment tool above to check your eligibility in under 2 minutes.</p>
+            </div>
+        </div>
+    </section>
 
     <!-- Dr. Gmora Section -->
     <section class="dr-gmora-section">
@@ -2258,11 +2373,11 @@
                 </div>
                 <div class="faq-item">
                     <div class="faq-question">
-                        <span>Can I get gastric sleeve surgery if my BMI is under 30?</span>
+                        <span>Can I get surgery if my BMI is between 30 and 35?</span>
                         <span class="toggle">+</span>
                     </div>
                     <div class="faq-answer">
-                        The Sleeve Clinic's general guideline is a BMI of 30 or higher. However, eligibility can depend on individual circumstances. If your BMI is close to 30 and you have significant obesity-related health issues, we recommend booking a free consultation to discuss your specific situation with our team.
+                        Yes. While traditional guidelines focused on BMI 35+, The Sleeve Clinic performs surgery on patients starting at a BMI of 30—with or without weight-related health conditions. Each case is evaluated individually during your free consultation.
                     </div>
                 </div>
                 <div class="faq-item">
@@ -2730,8 +2845,8 @@
             return `
                 <div class="results-header">
                     <div class="result-icon eligible">&#10003;</div>
-                    <div class="greeting">Great News! You May Qualify</div>
-                    <div class="subtext">Based on your information, you appear to meet The Sleeve Clinic's eligibility criteria for gastric sleeve surgery.</div>
+                    <div class="greeting">You Likely Qualify!</div>
+                    <div class="subtext">Based on your BMI, age, and health history, you appear to meet our eligibility criteria. Book a free consultation to confirm and discuss your options.</div>
                 </div>
 
                 <div class="eligibility-info">
@@ -2753,22 +2868,58 @@
                 </div>
 
                 <div class="weight-loss-range-section">
-                    <h4>Your Projected Weight After Surgery</h4>
+                    <h4>Your Projected Weight Loss After Surgery</h4>
                     <div class="range-boxes">
                         <div class="range-box low">
                             <div class="range-label">Conservative</div>
-                            <div class="range-value">${results.tbwLow} lbs</div>
+                            <div class="range-value">-${results.weightLossLow} lbs</div>
                         </div>
                         <div class="range-box average">
                             <div class="range-label">Average</div>
-                            <div class="range-value">${results.tbwAverage} lbs</div>
+                            <div class="range-value">-${results.weightLossAvg} lbs</div>
                         </div>
                         <div class="range-box optimal">
                             <div class="range-label">Optimal</div>
-                            <div class="range-value">${results.tbwOptimal} lbs</div>
+                            <div class="range-value">-${results.weightLossOptimal} lbs</div>
                         </div>
                     </div>
                     <p class="range-disclaimer">* Based on 25-35% total body weight loss. Individual results vary based on genetics, metabolism, and commitment to aftercare.</p>
+                </div>
+
+                <div class="health-impacts">
+                    <h4>Potential Health Improvements</h4>
+                    <div class="health-impact-cards">
+                        <div class="health-impact-card">
+                            <div class="condition">Type 2 Diabetes</div>
+                            <div class="stat">78% Remission</div>
+                            <div class="description">78% of gastric sleeve patients achieve complete remission (STAMPEDE trial, Cleveland Clinic)</div>
+                        </div>
+                        <div class="health-impact-card">
+                            <div class="condition">Sleep Apnea</div>
+                            <div class="stat">81% Resolution</div>
+                            <div class="description">81% experience complete resolution or significant improvement (Journal of Clinical Sleep Medicine)</div>
+                        </div>
+                        <div class="health-impact-card">
+                            <div class="condition">High Blood Pressure</div>
+                            <div class="stat">68% Improvement</div>
+                            <div class="description">68% achieve normalized blood pressure or reduced medication (SOS Study, NEJM)</div>
+                        </div>
+                        <div class="health-impact-card">
+                            <div class="condition">High Cholesterol</div>
+                            <div class="stat">70% Improvement</div>
+                            <div class="description">70% show significant improvement in lipid profiles (Obesity Surgery journal)</div>
+                        </div>
+                        <div class="health-impact-card">
+                            <div class="condition">Joint Pain</div>
+                            <div class="stat">83% Pain Reduction</div>
+                            <div class="description">83% report significant pain reduction within 12 months (Arthritis Care & Research)</div>
+                        </div>
+                        <div class="health-impact-card">
+                            <div class="condition">PCOS / Infertility</div>
+                            <div class="stat">71% Restored Cycles</div>
+                            <div class="description">71% experience restored menstrual cycles; 58% achieve pregnancy (Fertility & Sterility)</div>
+                        </div>
+                    </div>
                 </div>
 
                 ${getContactFormHTML()}
@@ -2930,19 +3081,19 @@
                 </div>
 
                 <div class="weight-loss-range-section">
-                    <h4>Your Projected Weight After Surgery</h4>
+                    <h4>Your Projected Weight Loss After Surgery</h4>
                     <div class="range-boxes">
                         <div class="range-box low">
                             <div class="range-label">Conservative</div>
-                            <div class="range-value">${results.tbwLow} lbs</div>
+                            <div class="range-value">-${results.weightLossLow} lbs</div>
                         </div>
                         <div class="range-box average">
                             <div class="range-label">Average</div>
-                            <div class="range-value">${results.tbwAverage} lbs</div>
+                            <div class="range-value">-${results.weightLossAvg} lbs</div>
                         </div>
                         <div class="range-box optimal">
                             <div class="range-label">Optimal</div>
-                            <div class="range-value">${results.tbwOptimal} lbs</div>
+                            <div class="range-value">-${results.weightLossOptimal} lbs</div>
                         </div>
                     </div>
                     <p class="range-disclaimer">* Based on 25-35% total body weight loss. Individual results vary.</p>
