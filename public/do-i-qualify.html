@@ -1,0 +1,3121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Do You Qualify for Gastric Sleeve Surgery? | Free Assessment | The Sleeve Clinic</title>
+    <meta name="description" content="Find out if you're eligible for gastric sleeve surgery in under 2 minutes. Check your BMI, age, and health history against The Sleeve Clinic's criteria. 4,800+ successful surgeries.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-gold: #C29964;
+            --primary-gold-dark: #A67C4E;
+            --gold-light: #FED498;
+            --text-dark: #2D2D2D;
+            --text-medium: #555555;
+            --text-light: #777777;
+            --bg-light: #FAF9F7;
+            --bg-white: #FFFFFF;
+            --bg-cream: #FFF5F7;
+            --bg-charcoal: #1A1A1A;
+            --bg-charcoal-light: #2D2D2D;
+            --border-light: #E8E4DC;
+            --success-green: #4A7C59;
+            --warning-red: #C45C4A;
+        }
+
+        /* Reset & Base */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--bg-white);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; margin-bottom: 1rem; }
+        h3 { font-size: 1.4rem; }
+
+        a { color: var(--primary-gold); text-decoration: none; }
+        a:hover { color: var(--primary-gold-dark); }
+
+        /* Header */
+        .header {
+            background: var(--bg-white);
+            padding: 15px 0;
+            border-bottom: 1px solid var(--border-light);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { text-decoration: none; }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .logo-main {
+            font-family: 'Inter', -apple-system, sans-serif;
+            font-size: 1.1rem;
+            letter-spacing: 0.15em;
+        }
+
+        .logo-main .logo-the { font-weight: 300; color: #888; }
+        .logo-main .logo-sleeve { font-weight: 600; color: #2d2d2d; }
+        .logo-main .logo-clinic { font-weight: 300; color: #C29964; }
+
+        .logo-tagline {
+            font-family: 'Inter', -apple-system, sans-serif;
+            font-size: 0.65rem;
+            font-weight: 400;
+            letter-spacing: 0.12em;
+            color: #a89080;
+            margin-top: 2px;
+        }
+
+        .header-cta {
+            background: var(--primary-gold);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.3s ease;
+            text-decoration: none;
+        }
+
+        .header-cta:hover {
+            background: var(--primary-gold-dark);
+            color: white;
+        }
+
+        /* Hero Section - Dark Premium */
+        .hero {
+            background: linear-gradient(135deg, var(--bg-charcoal) 0%, var(--bg-charcoal-light) 100%);
+            padding: 60px 0 80px;
+            min-height: auto;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .hero-text {
+            color: white;
+            padding-top: 20px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--primary-gold);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            margin-bottom: 20px;
+            color: white;
+            font-size: 2.8rem;
+            line-height: 1.2;
+        }
+
+        .hero h1 .gold {
+            color: var(--primary-gold);
+            position: relative;
+        }
+
+        .hero h1 .gold::after {
+            content: '';
+            position: absolute;
+            bottom: 2px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: rgba(194, 153, 100, 0.3);
+            z-index: -1;
+        }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        /* Trust Badges in Hero */
+        .hero-trust-badges {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .hero-trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.9rem;
+        }
+
+        .hero-trust-badge .icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(194, 153, 100, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-gold);
+            font-size: 1.1rem;
+        }
+
+        .hero-trust-badge .text strong {
+            display: block;
+            color: white;
+            font-weight: 600;
+        }
+
+        .hero-trust-badge .text span {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Qualification Criteria Section */
+        .qualification-criteria {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 16px;
+            padding: 30px;
+            margin-top: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        .qualification-criteria h3 {
+            color: var(--primary-gold);
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .criteria-list {
+            display: grid;
+            gap: 15px;
+        }
+
+        .criteria-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            padding: 12px 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .criteria-item:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .criteria-item .icon {
+            width: 28px;
+            height: 28px;
+            background: var(--success-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .criteria-item div strong {
+            display: block;
+            color: white;
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .criteria-item div span {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.4;
+        }
+
+        .criteria-note {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+            font-style: italic;
+        }
+
+        /* Calculator Widget */
+        .calculator-container {
+            background: var(--bg-white);
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .calculator-header {
+            background: var(--text-dark);
+            color: white;
+            padding: 20px 30px;
+            text-align: center;
+        }
+
+        .calculator-header h2 {
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+            color: white;
+        }
+
+        .calculator-header p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Progress Bar */
+        .progress-bar {
+            display: flex;
+            justify-content: space-between;
+            padding: 0 30px;
+            margin: 25px 0;
+        }
+
+        .progress-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex: 1;
+            position: relative;
+        }
+
+        .progress-step::after {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 50%;
+            width: 100%;
+            height: 2px;
+            background: var(--border-light);
+            z-index: 0;
+        }
+
+        .progress-step:last-child::after { display: none; }
+
+        .progress-number {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--border-light);
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+            transition: all 0.3s ease;
+        }
+
+        .progress-step.active .progress-number {
+            background: var(--primary-gold);
+            color: white;
+        }
+
+        .progress-step.completed .progress-number {
+            background: var(--success-green);
+            color: white;
+        }
+
+        .progress-step.completed .progress-number::after {
+            content: '\2713';
+        }
+
+        .progress-step.completed::after {
+            background: var(--success-green);
+        }
+
+        .progress-label {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            margin-top: 8px;
+            text-align: center;
+        }
+
+        .progress-step.active .progress-label {
+            color: var(--primary-gold);
+            font-weight: 600;
+        }
+
+        /* Step Content */
+        .step-content {
+            padding: 30px;
+            display: none;
+        }
+
+        .step-content.active { display: block; }
+
+        .step-title {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        /* Gender Selection */
+        .gender-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .gender-btn {
+            flex: 1;
+            max-width: 150px;
+            padding: 20px;
+            border: 2px solid var(--border-light);
+            border-radius: 12px;
+            background: var(--bg-white);
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .gender-btn:hover {
+            border-color: var(--primary-gold);
+            transform: translateY(-2px);
+        }
+
+        .gender-btn.selected {
+            border-color: var(--primary-gold);
+            background: rgba(194, 153, 100, 0.1);
+            box-shadow: 0 4px 12px rgba(194, 153, 100, 0.2);
+        }
+
+        .gender-btn .icon {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        .gender-btn .label {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        /* Age Slider */
+        .slider-container {
+            margin-bottom: 25px;
+        }
+
+        .slider-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .slider-label {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .slider-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-gold);
+        }
+
+        .slider-value .unit {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--text-light);
+        }
+
+        input[type="range"] {
+            width: 100%;
+            height: 8px;
+            border-radius: 4px;
+            background: linear-gradient(to right, var(--primary-gold) 0%, var(--primary-gold) 50%, var(--border-light) 50%, var(--border-light) 100%);
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: var(--primary-gold);
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            border: 3px solid white;
+        }
+
+        input[type="range"]::-moz-range-thumb {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: var(--primary-gold);
+            cursor: pointer;
+            border: 3px solid white;
+        }
+
+        .slider-range {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--text-light);
+            margin-top: 8px;
+        }
+
+        /* Unit Toggle */
+        .unit-toggle {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .unit-toggle-btn {
+            padding: 10px 25px;
+            border: 2px solid var(--border-light);
+            background: var(--bg-white);
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .unit-toggle-btn:first-child {
+            border-radius: 8px 0 0 8px;
+            border-right: none;
+        }
+
+        .unit-toggle-btn:last-child {
+            border-radius: 0 8px 8px 0;
+        }
+
+        .unit-toggle-btn.active {
+            background: var(--primary-gold);
+            border-color: var(--primary-gold);
+            color: white;
+        }
+
+        /* Input Groups */
+        .input-group {
+            margin-bottom: 25px;
+        }
+
+        .input-label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        .input-row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .input-field {
+            flex: 1;
+        }
+
+        .input-field input,
+        .input-field select {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid var(--border-light);
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: 'Open Sans', sans-serif;
+            transition: border-color 0.3s ease;
+        }
+
+        .input-field input:focus,
+        .input-field select:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+        }
+
+        .input-field .unit-label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-top: 5px;
+        }
+
+        /* Previous Surgery Options */
+        .surgery-options {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .surgery-option {
+            display: flex;
+            align-items: center;
+            padding: 16px 18px;
+            border: 2px solid var(--border-light);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .surgery-option:hover {
+            border-color: var(--primary-gold);
+            background: rgba(194, 153, 100, 0.05);
+        }
+
+        .surgery-option.selected {
+            border-color: var(--primary-gold);
+            background: rgba(194, 153, 100, 0.1);
+        }
+
+        .surgery-option input { display: none; }
+
+        .surgery-option .checkmark {
+            width: 22px;
+            height: 22px;
+            border: 2px solid var(--border-light);
+            border-radius: 50%;
+            margin-right: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+            color: transparent;
+        }
+
+        .surgery-option.selected .checkmark {
+            background: var(--primary-gold);
+            border-color: var(--primary-gold);
+            color: white;
+        }
+
+        .surgery-option .option-text {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        /* Navigation Buttons */
+        .step-nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .btn {
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            font-family: 'Open Sans', sans-serif;
+            min-height: 48px;
+        }
+
+        .btn-back {
+            background: var(--bg-light);
+            color: var(--text-medium);
+        }
+
+        .btn-back:hover {
+            background: var(--border-light);
+        }
+
+        .btn-next {
+            background: var(--primary-gold);
+            color: white;
+        }
+
+        .btn-next:hover {
+            background: var(--primary-gold-dark);
+        }
+
+        .btn-next:disabled {
+            background: var(--border-light);
+            color: var(--text-light);
+            cursor: not-allowed;
+        }
+
+        /* Calculating Overlay */
+        .calculating-overlay {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.97);
+            z-index: 100;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 16px;
+        }
+
+        .calculating-overlay.show {
+            display: flex;
+        }
+
+        .calculating-spinner {
+            width: 60px;
+            height: 60px;
+            border: 4px solid var(--border-light);
+            border-top-color: var(--primary-gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 20px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .calculating-text {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .calculating-subtext {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* Results Section */
+        .results-section {
+            display: none;
+            padding: 40px 30px;
+        }
+
+        .results-section.show {
+            display: block;
+        }
+
+        .results-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .results-header .result-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin: 0 auto 20px;
+        }
+
+        .results-header .result-icon.eligible {
+            background: var(--success-green);
+            color: white;
+        }
+
+        .results-header .result-icon.borderline {
+            background: #E6A23C;
+            color: white;
+        }
+
+        .results-header .result-icon.not-eligible {
+            background: var(--warning-red);
+            color: white;
+        }
+
+        .results-header .greeting {
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .results-header .subtext {
+            color: var(--text-medium);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* BMI Card */
+        .current-bmi-card {
+            background: var(--bg-cream);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .current-bmi-card .bmi-number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--primary-gold);
+        }
+
+        .current-bmi-card .bmi-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 10px;
+        }
+
+        .current-bmi-card .bmi-classification {
+            display: inline-block;
+            background: var(--text-dark);
+            color: white;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* Weight Loss Range Section */
+        .weight-loss-range-section {
+            margin-bottom: 25px;
+        }
+
+        .weight-loss-range-section h4 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+        }
+
+        .range-boxes {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .range-box {
+            flex: 1;
+            max-width: 120px;
+            padding: 20px 15px;
+            border-radius: 12px;
+            text-align: center;
+            background: var(--bg-cream);
+            border: 2px solid var(--border-light);
+        }
+
+        .range-box.average {
+            background: var(--primary-gold);
+            border-color: var(--primary-gold);
+        }
+
+        .range-box.average .range-label,
+        .range-box.average .range-value {
+            color: white;
+        }
+
+        .range-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-light);
+            margin-bottom: 8px;
+        }
+
+        .range-value {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .range-disclaimer {
+            text-align: center;
+            font-size: 0.7rem;
+            color: var(--text-light);
+            margin-top: 20px;
+            padding: 15px;
+            background: var(--bg-cream);
+            border-radius: 8px;
+            line-height: 1.5;
+        }
+
+        /* Eligibility Info Box */
+        .eligibility-info {
+            background: var(--bg-light);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .eligibility-info h4 {
+            font-size: 1rem;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+
+        .eligibility-criteria {
+            display: grid;
+            gap: 10px;
+        }
+
+        .criteria-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+
+        .criteria-item .check {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .criteria-item .check.pass {
+            background: var(--success-green);
+            color: white;
+        }
+
+        .criteria-item .check.fail {
+            background: var(--warning-red);
+            color: white;
+        }
+
+        .criteria-item .check.warn {
+            background: #E6A23C;
+            color: white;
+        }
+
+        /* Guide CTA Section */
+        .guide-cta-section {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .guide-email-box {
+            background: var(--bg-cream);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 30px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .guide-email-box h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        .guide-email-box > p {
+            color: var(--text-medium);
+            font-size: 0.95rem;
+            text-align: center;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .guide-form .form-group {
+            margin-bottom: 18px;
+        }
+
+        .guide-form label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+        }
+
+        .guide-form .required {
+            color: var(--warning-red);
+        }
+
+        .guide-form input,
+        .guide-form select {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+            font-size: 1rem;
+            background: white;
+            transition: border-color 0.2s ease;
+        }
+
+        .guide-form input:focus,
+        .guide-form select:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+        }
+
+        .btn-email-guide {
+            width: 100%;
+            background: var(--primary-gold);
+            color: white;
+            padding: 14px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .btn-email-guide:hover {
+            background: var(--primary-gold-dark);
+            transform: translateY(-1px);
+        }
+
+        .privacy-note {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 15px;
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+
+        .privacy-note .lock-icon {
+            font-size: 1rem;
+        }
+
+        /* Guide Success State */
+        .guide-success {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .guide-success .success-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--success-green);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 15px;
+        }
+
+        .guide-success h4 {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .guide-success p {
+            color: var(--text-medium);
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .btn-book-call {
+            display: inline-block;
+            background: var(--primary-gold);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1.15rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-book-call:hover {
+            background: var(--primary-gold-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(194, 153, 100, 0.4);
+            color: white;
+        }
+
+        /* Mobile Sticky Navigation */
+        .mobile-sticky-nav {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            padding: 15px 20px;
+            padding-bottom: calc(15px + env(safe-area-inset-bottom, 0px));
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+            z-index: 9999;
+        }
+
+        .mobile-sticky-nav .nav-buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .mobile-sticky-nav .btn {
+            flex: 1;
+            min-height: 52px;
+        }
+
+        .mobile-sticky-nav.hidden {
+            display: none !important;
+        }
+
+        /* ======================= */
+        /* LOCKED SECTIONS BELOW   */
+        /* ======================= */
+
+        /* Dr. Gmora Section */
+        .dr-gmora-section {
+            padding: 80px 0;
+            background: var(--bg-white);
+        }
+
+        .dr-gmora-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .dr-gmora-image {
+            position: relative;
+        }
+
+        .dr-gmora-image img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            object-position: center 20%;
+            border-radius: 16px;
+        }
+
+        .dr-gmora-image .credentials-badge {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: var(--text-dark);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            max-width: 220px;
+        }
+
+        .dr-gmora-image .credentials-badge .stat {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-gold);
+        }
+
+        .dr-gmora-image .credentials-badge .label {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+
+        .dr-gmora-text .badge {
+            display: inline-block;
+            background: rgba(194, 153, 100, 0.15);
+            color: var(--primary-gold);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .dr-gmora-text h2 {
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+        }
+
+        .dr-gmora-text h2 span {
+            color: var(--primary-gold);
+        }
+
+        .dr-gmora-text .story {
+            color: var(--text-medium);
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .dr-gmora-text .highlight-box {
+            background: var(--bg-cream);
+            border-left: 4px solid var(--primary-gold);
+            padding: 20px;
+            border-radius: 0 10px 10px 0;
+            margin-bottom: 25px;
+        }
+
+        .dr-gmora-text .highlight-box p {
+            color: var(--text-dark);
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        .dr-gmora-text .credentials-list {
+            list-style: none;
+            display: grid;
+            gap: 12px;
+        }
+
+        .dr-gmora-text .credentials-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text-medium);
+        }
+
+        .dr-gmora-text .credentials-list li::before {
+            content: '\2713';
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            background: var(--success-green);
+            color: white;
+            border-radius: 50%;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        /* 5 Reasons Section */
+        .reasons-section {
+            padding: 80px 0;
+            background: var(--bg-cream);
+        }
+
+        .reasons-section h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .reasons-section .section-subtitle {
+            text-align: center;
+            color: var(--text-medium);
+            max-width: 600px;
+            margin: 0 auto 50px;
+        }
+
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .reason-card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .reason-card:hover {
+            border-color: var(--primary-gold);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .reason-card .icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(194, 153, 100, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.8rem;
+        }
+
+        .reason-card h3 {
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+        }
+
+        .reason-card p {
+            color: var(--text-medium);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .reason-card.featured {
+            grid-column: span 2;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 30px;
+            text-align: left;
+            align-items: center;
+        }
+
+        .reason-card.featured .icon {
+            margin: 0;
+            width: 90px;
+            height: 90px;
+            font-size: 2.2rem;
+        }
+
+        /* Transformations Section */
+        .transformations-section {
+            padding: 80px 0;
+            background: var(--bg-white);
+        }
+
+        .transformations-section h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .transformations-section .section-subtitle {
+            text-align: center;
+            color: var(--text-medium);
+            max-width: 600px;
+            margin: 0 auto 50px;
+        }
+
+        .transformations-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .transformation-card {
+            background: var(--bg-cream);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .transformation-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .transformation-card .patient-image {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .transformation-card .patient-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .transformation-card .content {
+            padding: 25px;
+        }
+
+        .transformation-card .stats {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .transformation-card .stat {
+            text-align: center;
+        }
+
+        .transformation-card .stat .value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-gold);
+        }
+
+        .transformation-card .stat .label {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+        }
+
+        .transformation-card .quote {
+            font-style: italic;
+            color: var(--text-medium);
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .transformation-card .patient-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .transformation-card .patient-avatar {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+        }
+
+        .transformation-card .patient-name {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .transformation-card .patient-location {
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 80px 0;
+            background: var(--bg-cream);
+        }
+
+        .faq-section h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            border: 2px solid transparent;
+            transition: border-color 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: var(--primary-gold);
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 25px;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .faq-question .toggle {
+            width: 28px;
+            height: 28px;
+            background: var(--bg-cream);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--primary-gold);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.open .faq-question .toggle {
+            background: var(--primary-gold);
+            color: white;
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 0 25px 20px;
+            color: var(--text-medium);
+            line-height: 1.7;
+        }
+
+        .faq-item.open .faq-answer {
+            display: block;
+        }
+
+        /* Book Call Section */
+        .book-call-section {
+            padding: 80px 0;
+            background: var(--bg-cream);
+        }
+
+        .book-call-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .book-call-content {
+            padding-top: 20px;
+        }
+
+        .book-call-badge {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            color: var(--text-medium);
+            margin-bottom: 15px;
+        }
+
+        .book-call-content h2 {
+            font-size: 2.8rem;
+            color: var(--text-dark);
+            margin-bottom: 25px;
+            line-height: 1.15;
+        }
+
+        .book-call-description {
+            font-size: 1.1rem;
+            color: var(--text-medium);
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .book-call-form-card {
+            background: var(--bg-white);
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .book-call-form-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            text-align: center;
+            margin-bottom: 30px;
+            color: var(--text-dark);
+        }
+
+        .book-call-form .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .book-call-form .form-group {
+            margin-bottom: 20px;
+        }
+
+        .book-call-form label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .book-call-form input,
+        .book-call-form select {
+            width: 100%;
+            padding: 14px 16px;
+            font-size: 1rem;
+            border: 1px solid var(--border-light);
+            border-radius: 6px;
+            background: var(--bg-white);
+            color: var(--text-dark);
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .book-call-form input:focus,
+        .book-call-form select:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            box-shadow: 0 0 0 3px rgba(194, 153, 100, 0.15);
+        }
+
+        .book-call-form select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23555' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 16px center;
+            cursor: pointer;
+        }
+
+        .book-call-submit {
+            width: 100%;
+            padding: 16px 24px;
+            background: var(--primary-gold);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+            margin-top: 10px;
+        }
+
+        .book-call-submit:hover {
+            background: var(--primary-gold-dark);
+            transform: translateY(-2px);
+        }
+
+        .book-call-form .form-disclaimer {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            text-align: center;
+            margin-top: 15px;
+            line-height: 1.5;
+        }
+
+        .book-call-form .form-disclaimer a {
+            color: var(--text-medium);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--bg-charcoal);
+            color: white;
+            padding: 40px 0 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-gold);
+        }
+
+        .footer-copyright {
+            text-align: center;
+            padding-top: 20px;
+            margin-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.85rem;
+        }
+
+        /* ======================= */
+        /* RESPONSIVE              */
+        /* ======================= */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .dr-gmora-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .dr-gmora-image {
+                order: -1;
+            }
+
+            .dr-gmora-image .credentials-badge {
+                right: 20px;
+            }
+
+            .reasons-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .reason-card.featured {
+                grid-column: span 2;
+            }
+
+            .transformations-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .book-call-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-trust-badges {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .progress-bar {
+                padding: 0 15px;
+            }
+
+            .progress-label {
+                font-size: 0.65rem;
+            }
+
+            .step-content {
+                padding: 20px;
+            }
+
+            .gender-buttons {
+                gap: 10px;
+            }
+
+            .gender-btn {
+                padding: 15px;
+            }
+
+            .mobile-sticky-nav {
+                display: block;
+            }
+
+            .step-nav {
+                display: none;
+            }
+
+            .reasons-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reason-card.featured {
+                grid-column: span 1;
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .reason-card.featured .icon {
+                margin: 0 auto 20px;
+            }
+
+            .transformations-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .book-call-form .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .range-boxes {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .range-box {
+                max-width: 200px;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="https://sleeveclinic.ca" class="logo">
+                    <div class="logo-text">
+                        <div class="logo-main"><span class="logo-the">THE</span> <span class="logo-sleeve">SLEEVE</span> <span class="logo-clinic">CLINIC</span></div>
+                        <div class="logo-tagline">WEIGHT LOSS SURGERY</div>
+                    </div>
+                </a>
+                <a href="#book-call" class="header-cta">Book a Call With Our Team</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">Free Eligibility Assessment</span>
+                    <h1><span class="gold">Do You Qualify</span> for Gastric Sleeve Surgery?</h1>
+                    <p class="hero-subtitle">Check if you meet the BMI and health requirements for gastric sleeve surgery. Our free eligibility assessment evaluates your weight, height, age, and medical history against standard bariatric surgery criteria.</p>
+
+                    <div class="hero-trust-badges">
+                        <div class="hero-trust-badge">
+                            <div class="icon">&#9733;</div>
+                            <div class="text">
+                                <strong>4,800+</strong>
+                                <span>Lives Changed</span>
+                            </div>
+                        </div>
+                        <div class="hero-trust-badge">
+                            <div class="icon">&#128337;</div>
+                            <div class="text">
+                                <strong>5-Year</strong>
+                                <span>Aftercare Included</span>
+                            </div>
+                        </div>
+                        <div class="hero-trust-badge">
+                            <div class="icon">&#128172;</div>
+                            <div class="text">
+                                <strong>Free</strong>
+                                <span>Consultation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Qualification Criteria (for SEO/QS) -->
+                    <div class="qualification-criteria">
+                        <h3>Gastric Sleeve Eligibility Requirements</h3>
+                        <div class="criteria-list">
+                            <div class="criteria-item qualify">
+                                <span class="icon">✓</span>
+                                <div>
+                                    <strong>BMI 30 or higher</strong>
+                                    <span><u>Particularly</u> with obesity-related health conditions</span>
+                                </div>
+                            </div>
+                            <div class="criteria-item qualify">
+                                <span class="icon">✓</span>
+                                <div>
+                                    <strong>Age 18-65</strong>
+                                    <span>Within the recommended age range for surgery</span>
+                                </div>
+                            </div>
+                            <div class="criteria-item qualify">
+                                <span class="icon">✓</span>
+                                <div>
+                                    <strong>No previous bariatric surgery</strong>
+                                    <span>First-time candidates only (revision surgery has different criteria)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="criteria-note">Not sure if you qualify? Use our free assessment tool to check your eligibility in under 2 minutes.</p>
+                    </div>
+                </div>
+
+                <!-- Calculator Widget -->
+                <div class="calculator-container" id="calculator">
+                    <div class="calculator-header">
+                        <h2>Check Your Eligibility</h2>
+                        <p><strong>Takes less than 2 minutes</strong></p>
+                    </div>
+
+                    <!-- Calculating Overlay -->
+                    <div class="calculating-overlay" id="calculating-overlay">
+                        <div class="calculating-spinner"></div>
+                        <div class="calculating-text">Checking your eligibility...</div>
+                        <div class="calculating-subtext">Analyzing your health profile</div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="progress-bar" id="progress-bar">
+                        <div class="progress-step active" data-step="1">
+                            <div class="progress-number">1</div>
+                            <div class="progress-label">Profile</div>
+                        </div>
+                        <div class="progress-step" data-step="2">
+                            <div class="progress-number">2</div>
+                            <div class="progress-label">Measurements</div>
+                        </div>
+                        <div class="progress-step" data-step="3">
+                            <div class="progress-number">3</div>
+                            <div class="progress-label">History</div>
+                        </div>
+                        <div class="progress-step" data-step="4">
+                            <div class="progress-number">4</div>
+                            <div class="progress-label">Results</div>
+                        </div>
+                    </div>
+
+                    <!-- Step 1: Profile -->
+                    <div class="step-content active" data-step="1">
+                        <h3 class="step-title">Tell us about yourself</h3>
+
+                        <div class="gender-buttons">
+                            <button type="button" class="gender-btn" data-gender="male">
+                                <div class="icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="#C29964">
+                                        <circle cx="12" cy="5" r="3.5"/>
+                                        <path d="M12 10c-4 0-6 2.5-6 5.5V18h12v-2.5c0-3-2-5.5-6-5.5z"/>
+                                    </svg>
+                                </div>
+                                <div class="label">Male</div>
+                            </button>
+                            <button type="button" class="gender-btn" data-gender="female">
+                                <div class="icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="#C29964">
+                                        <circle cx="12" cy="5" r="3.5"/>
+                                        <path d="M12 10c-4 0-5.5 2-5.5 4l1.5 4h2l.5 4h3l.5-4h2l1.5-4c0-2-1.5-4-5.5-4z"/>
+                                    </svg>
+                                </div>
+                                <div class="label">Female</div>
+                            </button>
+                        </div>
+
+                        <div class="slider-container">
+                            <div class="slider-header">
+                                <span class="slider-label">Your Age</span>
+                                <span class="slider-value"><span id="age-value">45</span> <span class="unit">years</span></span>
+                            </div>
+                            <input type="range" id="age-slider" min="18" max="75" value="45">
+                            <div class="slider-range">
+                                <span>18</span>
+                                <span>75</span>
+                            </div>
+                        </div>
+
+                        <div class="step-nav">
+                            <div></div>
+                            <button type="button" class="btn btn-next" id="step1-next" disabled>Continue</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Measurements -->
+                    <div class="step-content" data-step="2">
+                        <h3 class="step-title">Your measurements</h3>
+
+                        <div class="unit-toggle">
+                            <button type="button" class="unit-toggle-btn active" data-unit="imperial">ft / lbs</button>
+                            <button type="button" class="unit-toggle-btn" data-unit="metric">cm / kg</button>
+                        </div>
+
+                        <div class="input-group" id="height-imperial">
+                            <label class="input-label">Height</label>
+                            <div class="input-row">
+                                <div class="input-field">
+                                    <select id="height-feet">
+                                        <option value="4">4 ft</option>
+                                        <option value="5" selected>5 ft</option>
+                                        <option value="6">6 ft</option>
+                                        <option value="7">7 ft</option>
+                                    </select>
+                                </div>
+                                <div class="input-field">
+                                    <select id="height-inches">
+                                        <option value="0">0 in</option>
+                                        <option value="1">1 in</option>
+                                        <option value="2">2 in</option>
+                                        <option value="3">3 in</option>
+                                        <option value="4">4 in</option>
+                                        <option value="5">5 in</option>
+                                        <option value="6" selected>6 in</option>
+                                        <option value="7">7 in</option>
+                                        <option value="8">8 in</option>
+                                        <option value="9">9 in</option>
+                                        <option value="10">10 in</option>
+                                        <option value="11">11 in</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="input-group" id="height-metric" style="display: none;">
+                            <label class="input-label">Height</label>
+                            <div class="input-field">
+                                <input type="number" id="height-cm" placeholder="170" min="100" max="250" value="168">
+                                <div class="unit-label">centimeters</div>
+                            </div>
+                        </div>
+
+                        <div class="slider-container">
+                            <div class="slider-header">
+                                <span class="slider-label">Current Weight</span>
+                                <span class="slider-value"><span id="weight-value">250</span> <span class="unit" id="weight-unit">lbs</span></span>
+                            </div>
+                            <input type="range" id="weight-slider" min="150" max="500" value="250">
+                            <div class="slider-range">
+                                <span id="weight-min">150 lbs</span>
+                                <span id="weight-max">500 lbs</span>
+                            </div>
+                        </div>
+
+                        <div class="step-nav">
+                            <button type="button" class="btn btn-back" id="step2-back">Back</button>
+                            <button type="button" class="btn btn-next" id="step2-next">Continue</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Previous Surgery -->
+                    <div class="step-content" data-step="3">
+                        <h3 class="step-title">Have you had any previous bariatric surgery?</h3>
+
+                        <div class="surgery-options">
+                            <label class="surgery-option" data-surgery="none">
+                                <input type="radio" name="surgery" value="none">
+                                <span class="checkmark">&#10003;</span>
+                                <span class="option-text">No, I have not had bariatric surgery</span>
+                            </label>
+                            <label class="surgery-option" data-surgery="bypass">
+                                <input type="radio" name="surgery" value="bypass">
+                                <span class="checkmark">&#10003;</span>
+                                <span class="option-text">Yes - Gastric Bypass</span>
+                            </label>
+                            <label class="surgery-option" data-surgery="sleeve">
+                                <input type="radio" name="surgery" value="sleeve">
+                                <span class="checkmark">&#10003;</span>
+                                <span class="option-text">Yes - Gastric Sleeve</span>
+                            </label>
+                            <label class="surgery-option" data-surgery="lapband">
+                                <input type="radio" name="surgery" value="lapband">
+                                <span class="checkmark">&#10003;</span>
+                                <span class="option-text">Yes - Lap Band</span>
+                            </label>
+                            <label class="surgery-option" data-surgery="other">
+                                <input type="radio" name="surgery" value="other">
+                                <span class="checkmark">&#10003;</span>
+                                <span class="option-text">Yes - Other bariatric procedure</span>
+                            </label>
+                        </div>
+
+                        <div class="step-nav">
+                            <button type="button" class="btn btn-back" id="step3-back">Back</button>
+                            <button type="button" class="btn btn-next" id="step3-next" disabled>See My Results</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Placeholder for results -->
+                    <div class="step-content" data-step="4"></div>
+
+                    <!-- Results Section -->
+                    <div class="results-section" id="results-section">
+                        <!-- Results will be dynamically populated -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Sticky Navigation -->
+    <div class="mobile-sticky-nav" id="mobile-nav">
+        <div class="nav-buttons">
+            <button type="button" class="btn btn-back" id="mobile-back">Back</button>
+            <button type="button" class="btn btn-next" id="mobile-next" disabled>Continue</button>
+        </div>
+    </div>
+
+    <!-- Dr. Gmora Section -->
+    <section class="dr-gmora-section">
+        <div class="container">
+            <div class="dr-gmora-content">
+                <div class="dr-gmora-image">
+                    <img src="images/dr-gmora-headshot.jpg" alt="Dr. Scott Gmora, bariatric surgeon" width="800" height="800" loading="lazy" decoding="async">
+                    <div class="credentials-badge">
+                        <div class="stat">4,800+</div>
+                        <div class="label">Successful surgeries performed</div>
+                    </div>
+                </div>
+                <div class="dr-gmora-text">
+                    <span class="badge">Meet Your Surgeon</span>
+                    <h2>A Surgeon Who's <span>Been in Your Shoes</span></h2>
+                    <p class="story">Dr. Gmora didn't just master this surgery. He chose it for himself. That decision changed everything about how he treats patients. He's not guessing what you're going through. He knows.</p>
+                    <div class="highlight-box">
+                        <p>"I've performed thousands of these surgeries. But it wasn't until I had one myself that I truly understood what my patients were feeling. The fear. The hope. The quiet prayer that this will be the thing that finally changes everything. I promise you, I've felt it all."</p>
+                    </div>
+                    <ul class="credentials-list">
+                        <li>Double board-certified bariatric and metabolic surgeon</li>
+                        <li>18 years of surgical experience</li>
+                        <li>Associate Professor of Surgery at McMaster University</li>
+                        <li>Senior Surgeon at St. Joseph's Healthcare Hamilton, the provincially designated lead bariatric centre of excellence</li>
+                        <li>Trains the next generation of bariatric surgeons</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 Reasons Section -->
+    <section class="reasons-section">
+        <div class="container">
+            <h2>5 Reasons to Choose The Sleeve Clinic</h2>
+            <p class="section-subtitle">Why patients fly from across Canada to see us</p>
+            <div class="reasons-grid">
+                <div class="reason-card featured">
+                    <div class="icon">&#128337;</div>
+                    <div>
+                        <h3>5-Year Aftercare: We Don't Let You Fail</h3>
+                        <p>Most clinics disappear after surgery. We track your weight remotely, catch problems early, and stay connected for 5 years. Dr. Gmora built this for himself. Now it's yours.</p>
+                    </div>
+                </div>
+                <div class="reason-card">
+                    <div class="icon">&#129658;</div>
+                    <h3>Expertise Matters</h3>
+                    <p>Dr. Gmora is an Associate Professor at McMaster University and Senior Surgeon at St Joseph's Hospital - Ontario's lead bariatric centre of excellence. He trains the next generation of bariatric surgeons.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="icon">&#128101;</div>
+                    <h3>15+ Team Members</h3>
+                    <p>Most clinics have 1-2 staff. We have 15. You'll never fall through the cracks. You'll have a dietitian matched to your personality and someone who knows your name.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="icon">&#127942;</div>
+                    <h3>4,800+ Surgeries</h3>
+                    <p>Experience matters. But don't take our word for it - read hundreds of unfiltered reviews on <a href="https://www.google.com/search?q=sleeve+clinic+google+reviews" target="_blank">Google</a> and <a href="https://www.ratemds.com/doctor-ratings/3505141/Dr-S-Gmora-Hamilton-ON.html/" target="_blank">RateMDs</a>.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="icon">&#127974;</div>
+                    <h3>Payment Plans That Work</h3>
+                    <p>Over 50% of patients finance. No money down, from $370/month, tax-deductible in year one. Don't wait until you've saved up.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Transformations -->
+    <section class="transformations-section">
+        <div class="container">
+            <h2>Real Patient Transformations</h2>
+            <p class="section-subtitle">Results from real patients who chose The Sleeve Clinic</p>
+            <div class="transformations-grid">
+                <div class="transformation-card">
+                    <div class="patient-image">
+                        <img src="images/the-sleeve-clinic-patient-story-Alex.jpg" alt="Alex - Lost 118 lbs with gastric sleeve surgery" loading="lazy">
+                    </div>
+                    <div class="content">
+                        <div class="stats">
+                            <div class="stat">
+                                <div class="value">-118</div>
+                                <div class="label">LBS LOST</div>
+                            </div>
+                        </div>
+                        <p class="quote">"Surgery is like hitting restart on your life. I went from feeling like I was 85 to now feeling like I'm about 30."</p>
+                        <div class="patient-info">
+                            <div class="patient-avatar">A</div>
+                            <div>
+                                <div class="patient-name">Alex</div>
+                                <div class="patient-location">Ontario</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="transformation-card">
+                    <div class="patient-image">
+                        <img src="images/the-sleeve-clinic-patient-story-Barb.jpg" alt="Barb - Lost 111 lbs with gastric sleeve surgery" loading="lazy">
+                    </div>
+                    <div class="content">
+                        <div class="stats">
+                            <div class="stat">
+                                <div class="value">-111</div>
+                                <div class="label">LBS LOST</div>
+                            </div>
+                        </div>
+                        <p class="quote">"I have a level of happiness with myself because of what Dr. Gmora and The Sleeve Clinic team were able to do for me."</p>
+                        <div class="patient-info">
+                            <div class="patient-avatar">B</div>
+                            <div>
+                                <div class="patient-name">Barb</div>
+                                <div class="patient-location">Saskatchewan</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="transformation-card">
+                    <div class="patient-image">
+                        <img src="images/the-sleeve-clinic-before-after-tara.jpg" alt="Tara - Lost 100 lbs with gastric sleeve surgery" loading="lazy">
+                    </div>
+                    <div class="content">
+                        <div class="stats">
+                            <div class="stat">
+                                <div class="value">-100</div>
+                                <div class="label">LBS LOST</div>
+                            </div>
+                        </div>
+                        <p class="quote">"Everything that was holding me back has completely changed. I am a different person now. I'm more confident. I'm happier."</p>
+                        <div class="patient-info">
+                            <div class="patient-avatar">T</div>
+                            <div>
+                                <div class="patient-name">Tara</div>
+                                <div class="patient-location">Ontario</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How much weight can I lose with gastric sleeve surgery?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        The short answer: most patients lose 25% to 35% of their total body weight by 12 to 18 months post-surgery. But weight loss is never one-size-fits-all. Factors like genetics, environment, metabolic rate, comorbidities, and your commitment to our aftercare program all play a role.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How safe is gastric sleeve surgery?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        When performed by experienced medical professionals, the gastric sleeve procedure is considered quite safe. In fact, it carries a lower complication rate than other common surgeries like gallbladder removal and hip replacement. The risks associated with gastric sleeve surgery are generally far less than the risks associated with obesity and its related health conditions. Every surgery carries some level of risk, but with the right team and care, we minimize those risks to ensure the best possible outcome for you.
+                    </div>
+                </div>
+                <!-- Qualification-focused FAQs for QS optimization -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What BMI do I need to qualify for gastric sleeve surgery?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Generally, you may qualify for gastric sleeve surgery if your BMI is 40 or higher (with or without health conditions), or if your BMI is between 35 and 39.9 and you have at least one obesity-related health condition such as type 2 diabetes, high blood pressure, sleep apnea, or heart disease. Use our free eligibility calculator above to check your BMI and see if you meet the criteria.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What health conditions make me eligible for weight loss surgery?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        If your BMI is between 35-39.9, having one or more of these conditions may qualify you for gastric sleeve surgery: type 2 diabetes, obstructive sleep apnea, high blood pressure (hypertension), high cholesterol, heart disease, fatty liver disease (NAFLD), osteoarthritis or joint pain, PCOS (polycystic ovary syndrome), or GERD (acid reflux). These are called "comorbidities" and they're a key factor in determining surgical eligibility.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I get gastric sleeve surgery if my BMI is under 30?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        The Sleeve Clinic's general guideline is a BMI of 30 or higher. However, eligibility can depend on individual circumstances. If your BMI is close to 30 and you have significant obesity-related health issues, we recommend booking a free consultation to discuss your specific situation with our team.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is there an age limit for gastric sleeve surgery?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        The Sleeve Clinic typically performs gastric sleeve surgery on patients between 18 and 65 years old. Patients outside this range may still be candidates depending on their overall health status. Age alone doesn't disqualify you. Our team evaluates each patient individually during the free consultation.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do I need a doctor's referral to qualify for gastric sleeve surgery?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        No referral is required for private gastric sleeve surgery at The Sleeve Clinic. You can book a free consultation directly with our team. During this call, we'll review your health history, discuss your goals, and determine if you're a good candidate for the procedure.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book a Call Section -->
+    <section class="book-call-section" id="book-call">
+        <div class="container">
+            <div class="book-call-grid">
+                <div class="book-call-content">
+                    <span class="book-call-badge">BOOK A CALL</span>
+                    <h2>Start Your Weight Loss Journey Today</h2>
+                    <p class="book-call-description">Whether you're curious, hopeful, or ready to take action - this is your first step toward lasting transformation.</p>
+                    <p class="book-call-description">Fill out this quick form in order to book a 15-minute call with our team. No pressure. No judgement. Just answers, support, and your next right step.</p>
+                </div>
+                <div class="book-call-form-card">
+                    <h3>Schedule Your Chat Today!</h3>
+                    <form class="book-call-form" id="bookCallForm">
+                        <div style="position:absolute;left:-9999px;" aria-hidden="true">
+                            <input type="text" name="company_website" id="book-honeypot" tabindex="-1" autocomplete="off">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookFirstName">First Name*</label>
+                                <input type="text" id="bookFirstName" name="firstName" required autocomplete="given-name">
+                            </div>
+                            <div class="form-group">
+                                <label for="bookLastName">Last Name*</label>
+                                <input type="text" id="bookLastName" name="lastName" required autocomplete="family-name">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookEmail">Email Address*</label>
+                            <input type="email" id="bookEmail" name="email" required autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="bookPhone">Phone Number*</label>
+                            <input type="tel" id="bookPhone" name="phone" required autocomplete="tel">
+                        </div>
+                        <div class="form-group">
+                            <label for="bookJourney">Where are you in your journey?</label>
+                            <select id="bookJourney" name="journey">
+                                <option value="">Please select...</option>
+                                <option value="exploring">Just starting to explore</option>
+                                <option value="speak">Ready to speak with our team</option>
+                                <option value="book">Ready to book my procedure</option>
+                            </select>
+                        </div>
+                        <input type="hidden" name="utm_source" value="">
+                        <input type="hidden" name="utm_medium" value="">
+                        <input type="hidden" name="utm_campaign" value="">
+                        <input type="hidden" name="utm_term" value="">
+                        <input type="hidden" name="utm_content" value="">
+                        <input type="hidden" name="gclid" value="">
+                        <input type="hidden" name="page_url" value="">
+                        <button type="submit" class="book-call-submit">Book Your Free Consultation</button>
+                        <p class="form-disclaimer">By submitting your information, you agree to receive email notification from The Sleeve Clinic. You may unsubscribe at any time. Review our <a href="https://sleeveclinic.ca/privacy-policy/" target="_blank">Privacy Policy</a> here.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-text">
+                        <div class="logo-main"><span class="logo-the" style="color:#777;">THE</span> <span class="logo-sleeve" style="color:#ccc;">SLEEVE</span> <span class="logo-clinic">CLINIC</span></div>
+                        <div class="logo-tagline">WEIGHT LOSS SURGERY</div>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="https://sleeveclinic.ca/privacy-policy/">Privacy Policy</a>
+                    <a href="https://sleeveclinic.ca/terms-of-service/">Terms of Service</a>
+                    <a href="https://sleeveclinic.ca/contact/">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                &copy; 2026 The Sleeve Clinic. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ==========================================
+        // Configuration
+        // ==========================================
+        const CONFIG = {
+            BMI_CONSTANT: 703,
+            TBW: { LOW: 0.25, AVERAGE: 0.30, OPTIMAL: 0.35 },
+            ANIMATION_DELAY_MS: 800,
+            MOBILE_BREAKPOINT: 768,
+            // Eligibility criteria
+            BMI_MIN: 30,
+            BMI_MAX: 63,
+            BMI_BORDERLINE_MIN: 29,
+            AGE_MIN: 18,
+            AGE_MAX: 65
+        };
+
+        // ==========================================
+        // Calculator State
+        // ==========================================
+        const calculatorState = {
+            currentStep: 1,
+            gender: null,
+            age: 45,
+            unit: 'imperial',
+            heightFeet: 5,
+            heightInches: 6,
+            heightCm: 168,
+            weight: 250,
+            previousSurgery: null,
+            results: null
+        };
+
+        // ==========================================
+        // DOM Elements
+        // ==========================================
+        const progressSteps = document.querySelectorAll('.progress-step');
+        const stepContents = document.querySelectorAll('.step-content');
+        const genderBtns = document.querySelectorAll('.gender-btn');
+        const ageSlider = document.getElementById('age-slider');
+        const ageValue = document.getElementById('age-value');
+        const unitToggleBtns = document.querySelectorAll('.unit-toggle-btn');
+        const weightSlider = document.getElementById('weight-slider');
+        const weightValue = document.getElementById('weight-value');
+        const surgeryOptions = document.querySelectorAll('.surgery-option');
+        const resultsSection = document.getElementById('results-section');
+        const mobileNav = document.getElementById('mobile-nav');
+        const mobileBack = document.getElementById('mobile-back');
+        const mobileNext = document.getElementById('mobile-next');
+        const progressBar = document.getElementById('progress-bar');
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        // ==========================================
+        // Progress Bar & Navigation
+        // ==========================================
+        function updateProgressBar() {
+            progressSteps.forEach((step, index) => {
+                const stepNum = index + 1;
+                step.classList.remove('active', 'completed');
+                if (stepNum < calculatorState.currentStep) {
+                    step.classList.add('completed');
+                } else if (stepNum === calculatorState.currentStep) {
+                    step.classList.add('active');
+                }
+            });
+        }
+
+        function showStep(stepNumber) {
+            calculatorState.currentStep = stepNumber;
+            stepContents.forEach(content => {
+                content.classList.remove('active');
+                if (parseInt(content.dataset.step) === stepNumber) {
+                    content.classList.add('active');
+                }
+            });
+            updateProgressBar();
+            updateMobileNav();
+
+            if (stepNumber === 4) {
+                calculateResults();
+                showResults();
+            }
+
+            if (window.innerWidth <= CONFIG.MOBILE_BREAKPOINT) {
+                document.getElementById('calculator').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function nextStep() {
+            if (calculatorState.currentStep < 4) {
+                showStep(calculatorState.currentStep + 1);
+            }
+        }
+
+        function prevStep() {
+            if (calculatorState.currentStep > 1) {
+                showStep(calculatorState.currentStep - 1);
+            }
+        }
+
+        function updateMobileNav() {
+            const isStep1 = calculatorState.currentStep === 1;
+            const isStep4 = calculatorState.currentStep === 4;
+            mobileBack.style.visibility = isStep1 ? 'hidden' : 'visible';
+            if (isStep4) {
+                mobileNav.classList.add('hidden');
+            } else {
+                mobileNav.classList.remove('hidden');
+            }
+            updateNextButtonState();
+        }
+
+        function updateNextButtonState() {
+            let canProceed = false;
+            switch (calculatorState.currentStep) {
+                case 1:
+                    canProceed = calculatorState.gender !== null;
+                    break;
+                case 2:
+                    canProceed = true;
+                    break;
+                case 3:
+                    canProceed = calculatorState.previousSurgery !== null;
+                    break;
+            }
+            document.getElementById('step1-next').disabled = !canProceed && calculatorState.currentStep === 1;
+            document.getElementById('step3-next').disabled = !canProceed && calculatorState.currentStep === 3;
+            mobileNext.disabled = !canProceed;
+
+            // Update mobile button text for step 3
+            if (calculatorState.currentStep === 3) {
+                mobileNext.textContent = 'See My Results';
+            } else {
+                mobileNext.textContent = 'Continue';
+            }
+        }
+
+        // ==========================================
+        // Step 1: Gender & Age
+        // ==========================================
+        genderBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                genderBtns.forEach(b => b.classList.remove('selected'));
+                btn.classList.add('selected');
+                calculatorState.gender = btn.dataset.gender;
+                updateNextButtonState();
+            });
+        });
+
+        ageSlider.addEventListener('input', (e) => {
+            calculatorState.age = parseInt(e.target.value);
+            ageValue.textContent = calculatorState.age;
+            updateSliderBackground(ageSlider, 18, 75);
+        });
+
+        // ==========================================
+        // Step 2: Height & Weight
+        // ==========================================
+        unitToggleBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                unitToggleBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                calculatorState.unit = btn.dataset.unit;
+                toggleUnits();
+            });
+        });
+
+        function toggleUnits() {
+            const imperialHeight = document.getElementById('height-imperial');
+            const metricHeight = document.getElementById('height-metric');
+            const weightUnit = document.getElementById('weight-unit');
+            const weightMin = document.getElementById('weight-min');
+            const weightMax = document.getElementById('weight-max');
+
+            if (calculatorState.unit === 'imperial') {
+                imperialHeight.style.display = 'block';
+                metricHeight.style.display = 'none';
+                weightUnit.textContent = 'lbs';
+                weightMin.textContent = '150 lbs';
+                weightMax.textContent = '500 lbs';
+                weightSlider.min = 150;
+                weightSlider.max = 500;
+                weightSlider.value = calculatorState.weight;
+            } else {
+                imperialHeight.style.display = 'none';
+                metricHeight.style.display = 'block';
+                weightUnit.textContent = 'kg';
+                weightMin.textContent = '68 kg';
+                weightMax.textContent = '227 kg';
+                weightSlider.min = 68;
+                weightSlider.max = 227;
+                calculatorState.weight = Math.round(calculatorState.weight * 0.453592);
+                weightSlider.value = calculatorState.weight;
+            }
+            weightValue.textContent = calculatorState.weight;
+            updateSliderBackground(weightSlider, parseInt(weightSlider.min), parseInt(weightSlider.max));
+        }
+
+        document.getElementById('height-feet').addEventListener('change', (e) => {
+            calculatorState.heightFeet = parseInt(e.target.value);
+        });
+
+        document.getElementById('height-inches').addEventListener('change', (e) => {
+            calculatorState.heightInches = parseInt(e.target.value);
+        });
+
+        document.getElementById('height-cm').addEventListener('input', (e) => {
+            calculatorState.heightCm = parseInt(e.target.value) || 168;
+        });
+
+        weightSlider.addEventListener('input', (e) => {
+            calculatorState.weight = parseInt(e.target.value);
+            weightValue.textContent = calculatorState.weight;
+            updateSliderBackground(weightSlider, parseInt(weightSlider.min), parseInt(weightSlider.max));
+        });
+
+        function updateSliderBackground(slider, min, max) {
+            const value = slider.value;
+            const percentage = ((value - min) / (max - min)) * 100;
+            slider.style.background = `linear-gradient(to right, var(--primary-gold) 0%, var(--primary-gold) ${percentage}%, var(--border-light) ${percentage}%, var(--border-light) 100%)`;
+        }
+
+        // ==========================================
+        // Step 3: Previous Surgery
+        // ==========================================
+        surgeryOptions.forEach(option => {
+            option.addEventListener('click', () => {
+                surgeryOptions.forEach(o => o.classList.remove('selected'));
+                option.classList.add('selected');
+                option.querySelector('input').checked = true;
+                calculatorState.previousSurgery = option.dataset.surgery;
+                updateNextButtonState();
+            });
+        });
+
+        // ==========================================
+        // Calculate Results
+        // ==========================================
+        function calculateResults() {
+            let heightInches;
+            let weightLbs;
+
+            if (calculatorState.unit === 'imperial') {
+                heightInches = (calculatorState.heightFeet * 12) + calculatorState.heightInches;
+                weightLbs = calculatorState.weight;
+            } else {
+                heightInches = calculatorState.heightCm / 2.54;
+                weightLbs = calculatorState.weight * 2.20462;
+            }
+
+            if (heightInches <= 0 || weightLbs <= 0) return;
+
+            const currentBMI = (weightLbs / (heightInches * heightInches)) * CONFIG.BMI_CONSTANT;
+
+            // Calculate projected weight loss (25/30/35% TBW)
+            const tbwLow = weightLbs * CONFIG.TBW.LOW;
+            const tbwAverage = weightLbs * CONFIG.TBW.AVERAGE;
+            const tbwOptimal = weightLbs * CONFIG.TBW.OPTIMAL;
+
+            // Determine eligibility
+            let eligibility = 'ELIGIBLE';
+            let reasons = [];
+
+            // Check age
+            if (calculatorState.age < CONFIG.AGE_MIN) {
+                eligibility = 'AGE_UNDER';
+                reasons.push('age');
+            } else if (calculatorState.age > CONFIG.AGE_MAX) {
+                eligibility = 'AGE_OVER';
+                reasons.push('age');
+            }
+
+            // Check previous surgery
+            if (calculatorState.previousSurgery && calculatorState.previousSurgery !== 'none') {
+                eligibility = 'PREVIOUS_SURGERY';
+                reasons.push('surgery');
+            }
+
+            // Check BMI (only if not already disqualified by surgery)
+            if (eligibility === 'ELIGIBLE' || eligibility === 'AGE_UNDER' || eligibility === 'AGE_OVER') {
+                if (currentBMI >= CONFIG.BMI_MIN && currentBMI <= CONFIG.BMI_MAX) {
+                    // BMI is good
+                } else if (currentBMI >= CONFIG.BMI_BORDERLINE_MIN && currentBMI < CONFIG.BMI_MIN) {
+                    if (eligibility === 'ELIGIBLE') eligibility = 'BORDERLINE';
+                    reasons.push('bmi_borderline');
+                } else if (currentBMI > CONFIG.BMI_MAX) {
+                    if (eligibility === 'ELIGIBLE') eligibility = 'HIGH_BMI';
+                    reasons.push('bmi_high');
+                } else {
+                    if (eligibility === 'ELIGIBLE') eligibility = 'LOW_BMI';
+                    reasons.push('bmi_low');
+                }
+            }
+
+            calculatorState.results = {
+                currentBMI: Math.round(currentBMI * 10) / 10,
+                currentWeight: Math.round(weightLbs),
+                tbwLow: Math.round(weightLbs - tbwLow),
+                tbwAverage: Math.round(weightLbs - tbwAverage),
+                tbwOptimal: Math.round(weightLbs - tbwOptimal),
+                weightLossLow: Math.round(tbwLow),
+                weightLossAvg: Math.round(tbwAverage),
+                weightLossOptimal: Math.round(tbwOptimal),
+                eligibility: eligibility,
+                reasons: reasons
+            };
+        }
+
+        function getBMIClass(bmi) {
+            if (bmi < 25) return 'Normal Weight';
+            if (bmi < 30) return 'Overweight';
+            if (bmi < 35) return 'Class I Obesity';
+            if (bmi < 40) return 'Class II Obesity';
+            return 'Class III Obesity';
+        }
+
+        // ==========================================
+        // Show Results
+        // ==========================================
+        function showResults() {
+            const calcOverlay = document.getElementById('calculating-overlay');
+            if (calcOverlay) calcOverlay.classList.add('show');
+
+            setTimeout(() => {
+                if (calcOverlay) calcOverlay.classList.remove('show');
+
+                stepContents.forEach(content => content.classList.remove('active'));
+                if (progressBar) progressBar.style.display = 'none';
+                resultsSection.classList.add('show');
+                mobileNav.classList.add('hidden');
+
+                const results = calculatorState.results;
+                let html = '';
+
+                if (results.eligibility === 'ELIGIBLE') {
+                    html = getEligibleHTML(results);
+                } else if (results.eligibility === 'BORDERLINE') {
+                    html = getBorderlineHTML(results);
+                } else if (results.eligibility === 'PREVIOUS_SURGERY') {
+                    html = getPreviousSurgeryHTML(results);
+                } else if (results.eligibility === 'AGE_UNDER' || results.eligibility === 'AGE_OVER') {
+                    html = getAgeHTML(results);
+                } else if (results.eligibility === 'LOW_BMI') {
+                    html = getLowBMIHTML(results);
+                } else if (results.eligibility === 'HIGH_BMI') {
+                    html = getHighBMIHTML(results);
+                }
+
+                resultsSection.innerHTML = html;
+                resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+                // Attach form handler
+                const guideForm = document.getElementById('guide-email-form');
+                if (guideForm) {
+                    guideForm.addEventListener('submit', handleGuideFormSubmit);
+                }
+            }, CONFIG.ANIMATION_DELAY_MS);
+        }
+
+        function getEligibleHTML(results) {
+            return `
+                <div class="results-header">
+                    <div class="result-icon eligible">&#10003;</div>
+                    <div class="greeting">Great News! You May Qualify</div>
+                    <div class="subtext">Based on your information, you appear to meet The Sleeve Clinic's eligibility criteria for gastric sleeve surgery.</div>
+                </div>
+
+                <div class="eligibility-info">
+                    <h4>Your Eligibility Check</h4>
+                    <div class="eligibility-criteria">
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>BMI: ${results.currentBMI} (${getBMIClass(results.currentBMI)})</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>Age: ${calculatorState.age} years (within 18-65 range)</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>No previous bariatric surgery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="weight-loss-range-section">
+                    <h4>Your Projected Weight After Surgery</h4>
+                    <div class="range-boxes">
+                        <div class="range-box low">
+                            <div class="range-label">Conservative</div>
+                            <div class="range-value">${results.tbwLow} lbs</div>
+                        </div>
+                        <div class="range-box average">
+                            <div class="range-label">Average</div>
+                            <div class="range-value">${results.tbwAverage} lbs</div>
+                        </div>
+                        <div class="range-box optimal">
+                            <div class="range-label">Optimal</div>
+                            <div class="range-value">${results.tbwOptimal} lbs</div>
+                        </div>
+                    </div>
+                    <p class="range-disclaimer">* Based on 25-35% total body weight loss. Individual results vary based on genetics, metabolism, and commitment to aftercare.</p>
+                </div>
+
+                ${getContactFormHTML()}
+            `;
+        }
+
+        function getBorderlineHTML(results) {
+            return `
+                <div class="results-header">
+                    <div class="result-icon borderline">&#8776;</div>
+                    <div class="greeting">You're Close! Let's Confirm</div>
+                    <div class="subtext">Your BMI of ${results.currentBMI} is just below our threshold of 30. However, weight can fluctuate, and our team evaluates each patient individually.</div>
+                </div>
+
+                <div class="eligibility-info">
+                    <h4>Your Eligibility Check</h4>
+                    <div class="eligibility-criteria">
+                        <div class="criteria-item">
+                            <span class="check warn">!</span>
+                            <span>BMI: ${results.currentBMI} (just below 30 threshold)</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>Age: ${calculatorState.age} years (within 18-65 range)</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>No previous bariatric surgery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: #FFF8E6; border-radius: 12px; padding: 20px; margin-bottom: 25px;">
+                    <p style="margin: 0; color: var(--text-dark);"><strong>Tip:</strong> Try weighing yourself in the morning before eating for the most accurate measurement. Many borderline patients qualify after consultation.</p>
+                </div>
+
+                <p style="text-align: center; margin-bottom: 25px; color: var(--text-medium);">We recommend speaking with our team to confirm your eligibility.</p>
+
+                ${getContactFormHTML()}
+            `;
+        }
+
+        function getPreviousSurgeryHTML(results) {
+            return `
+                <div class="results-header">
+                    <div class="result-icon not-eligible">&#8505;</div>
+                    <div class="greeting">Previous Surgery Noted</div>
+                    <div class="subtext">You indicated you've had a previous bariatric procedure. The Sleeve Clinic does not currently perform revision surgeries.</div>
+                </div>
+
+                <div class="eligibility-info">
+                    <h4>Your Information</h4>
+                    <div class="eligibility-criteria">
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>BMI: ${results.currentBMI} (${getBMIClass(results.currentBMI)})</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>Age: ${calculatorState.age} years</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check fail">&#10007;</span>
+                            <span>Previous bariatric surgery on file</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: var(--bg-light); border-radius: 12px; padding: 20px; margin-bottom: 25px;">
+                    <p style="margin: 0 0 10px; color: var(--text-dark);"><strong>Revision options may include:</strong> conversion from lap band to sleeve, re-sleeve procedures, or conversion to gastric bypass. These are performed at specialized centers. Ask your family doctor for a referral.</p>
+                    <p style="margin: 0; color: var(--text-medium); font-size: 0.9rem;">If you'd like, we can note your interest and reach out if we begin offering revision procedures.</p>
+                </div>
+
+                ${getContactFormHTML('Stay Connected')}
+            `;
+        }
+
+        function getAgeHTML(results) {
+            const isUnder = calculatorState.age < CONFIG.AGE_MIN;
+            return `
+                <div class="results-header">
+                    <div class="result-icon not-eligible">&#8505;</div>
+                    <div class="greeting">Age Requirement Not Met</div>
+                    <div class="subtext">The Sleeve Clinic performs gastric sleeve surgery on adults aged 18 to 65. ${isUnder ? 'At ' + calculatorState.age + ', you\'re below our minimum age requirement.' : 'At ' + calculatorState.age + ', you\'re above our maximum age for surgery.'}</div>
+                </div>
+
+                <div class="eligibility-info">
+                    <h4>Your Information</h4>
+                    <div class="eligibility-criteria">
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>BMI: ${results.currentBMI} (${getBMIClass(results.currentBMI)})</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check fail">&#10007;</span>
+                            <span>Age: ${calculatorState.age} years (outside 18-65 range)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: var(--bg-light); border-radius: 12px; padding: 20px; margin-bottom: 25px;">
+                    <p style="margin: 0; color: var(--text-medium);">These are The Sleeve Clinic's specific criteria. ${isUnder ? 'When you turn 18, we\'d love to help you explore your options.' : 'Some clinics may have different age criteria - we encourage you to explore all your options.'}</p>
+                </div>
+            `;
+        }
+
+        function getLowBMIHTML(results) {
+            return `
+                <div class="results-header">
+                    <div class="result-icon not-eligible">&#8505;</div>
+                    <div class="greeting">BMI Below Threshold</div>
+                    <div class="subtext">Your BMI of ${results.currentBMI} is below our minimum requirement of 30 for gastric sleeve surgery.</div>
+                </div>
+
+                <div class="eligibility-info">
+                    <h4>Your Information</h4>
+                    <div class="eligibility-criteria">
+                        <div class="criteria-item">
+                            <span class="check fail">&#10007;</span>
+                            <span>BMI: ${results.currentBMI} (below 30 threshold)</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>Age: ${calculatorState.age} years</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: var(--bg-light); border-radius: 12px; padding: 20px; margin-bottom: 25px;">
+                    <p style="margin: 0; color: var(--text-medium);">These are The Sleeve Clinic's specific criteria. Gastric sleeve surgery is generally recommended for those with significant obesity. We encourage you to speak with your doctor about other weight management options that may be right for you.</p>
+                </div>
+            `;
+        }
+
+        function getHighBMIHTML(results) {
+            return `
+                <div class="results-header">
+                    <div class="result-icon borderline">&#8776;</div>
+                    <div class="greeting">Let's Talk About Your Options</div>
+                    <div class="subtext">Your BMI of ${results.currentBMI} is above our typical range. We evaluate patients with BMI over 63 on a case-by-case basis.</div>
+                </div>
+
+                <div class="eligibility-info">
+                    <h4>Your Information</h4>
+                    <div class="eligibility-criteria">
+                        <div class="criteria-item">
+                            <span class="check warn">!</span>
+                            <span>BMI: ${results.currentBMI} (case-by-case evaluation)</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>Age: ${calculatorState.age} years</span>
+                        </div>
+                        <div class="criteria-item">
+                            <span class="check pass">&#10003;</span>
+                            <span>No previous bariatric surgery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="weight-loss-range-section">
+                    <h4>Your Projected Weight After Surgery</h4>
+                    <div class="range-boxes">
+                        <div class="range-box low">
+                            <div class="range-label">Conservative</div>
+                            <div class="range-value">${results.tbwLow} lbs</div>
+                        </div>
+                        <div class="range-box average">
+                            <div class="range-label">Average</div>
+                            <div class="range-value">${results.tbwAverage} lbs</div>
+                        </div>
+                        <div class="range-box optimal">
+                            <div class="range-label">Optimal</div>
+                            <div class="range-value">${results.tbwOptimal} lbs</div>
+                        </div>
+                    </div>
+                    <p class="range-disclaimer">* Based on 25-35% total body weight loss. Individual results vary.</p>
+                </div>
+
+                <p style="text-align: center; margin-bottom: 25px; color: var(--text-medium);">We recommend speaking with our team to discuss your specific situation and options.</p>
+
+                ${getContactFormHTML()}
+            `;
+        }
+
+        function getContactFormHTML(title = 'Book Your Free Consultation') {
+            return `
+                <div class="guide-cta-section">
+                    <div class="guide-email-box">
+                        <h3>${title}</h3>
+                        <p>We'll answer your questions and help you figure out if this is right for you.</p>
+
+                        <form id="guide-email-form" class="guide-form">
+                            <div style="position:absolute;left:-9999px;" aria-hidden="true">
+                                <input type="text" name="website" id="guide-honeypot" tabindex="-1" autocomplete="off">
+                            </div>
+                            <div class="form-group">
+                                <label>First Name <span class="required">*</span></label>
+                                <input type="text" id="guide-first-name" required placeholder="John">
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name <span class="required">*</span></label>
+                                <input type="text" id="guide-last-name" required placeholder="Smith">
+                            </div>
+                            <div class="form-group">
+                                <label>Email <span class="required">*</span></label>
+                                <input type="email" id="guide-email" required placeholder="you@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone <span class="required">*</span></label>
+                                <input type="tel" id="guide-phone" required placeholder="(555) 123-4567">
+                            </div>
+                            <div class="form-group">
+                                <label>Where are you in your journey? <span class="required">*</span></label>
+                                <select id="guide-journey-stage" required>
+                                    <option value="">Select...</option>
+                                    <option value="researching">Just starting to research</option>
+                                    <option value="considering">Seriously considering surgery</option>
+                                    <option value="ready">Ready to move forward</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn-email-guide">Let's Do This!</button>
+                            <div class="privacy-note">
+                                <span class="lock-icon">&#128274;</span>
+                                <span>Your information is private. We never share or sell your data.</span>
+                            </div>
+                        </form>
+
+                        <div id="guide-success" class="guide-success" style="display: none;">
+                            <div class="success-icon">&#10003;</div>
+                            <h4>Thank You!</h4>
+                            <p>Our team will reach out within 1 business day to schedule your consultation.</p>
+                            <a href="#book-call" class="btn-book-call">Book Another Consultation</a>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function handleGuideFormSubmit(e) {
+            e.preventDefault();
+            const honeypot = document.getElementById('guide-honeypot');
+            if (honeypot && honeypot.value) {
+                console.warn('Bot submission detected');
+                return;
+            }
+
+            const form = e.target;
+            form.style.display = 'none';
+            document.getElementById('guide-success').style.display = 'block';
+        }
+
+        // ==========================================
+        // Navigation Event Listeners
+        // ==========================================
+        document.getElementById('step1-next').addEventListener('click', nextStep);
+        document.getElementById('step2-back').addEventListener('click', prevStep);
+        document.getElementById('step2-next').addEventListener('click', nextStep);
+        document.getElementById('step3-back').addEventListener('click', prevStep);
+        document.getElementById('step3-next').addEventListener('click', nextStep);
+
+        mobileBack.addEventListener('click', prevStep);
+        mobileNext.addEventListener('click', nextStep);
+
+        // ==========================================
+        // FAQ Accordion
+        // ==========================================
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isOpen = item.classList.contains('open');
+                faqItems.forEach(faq => faq.classList.remove('open'));
+                if (!isOpen) item.classList.add('open');
+            });
+        });
+
+        // ==========================================
+        // Initialize
+        // ==========================================
+        document.addEventListener('DOMContentLoaded', () => {
+            updateSliderBackground(ageSlider, 18, 75);
+            updateSliderBackground(weightSlider, 150, 500);
+            updateMobileNav();
+        });
+
+        // ==========================================
+        // Book Call Form
+        // ==========================================
+        const bookCallForm = document.getElementById('bookCallForm');
+        if (bookCallForm) {
+            bookCallForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const honeypot = document.getElementById('book-honeypot');
+                if (honeypot && honeypot.value) return;
+
+                const submitBtn = bookCallForm.querySelector('.book-call-submit');
+                submitBtn.textContent = 'Thank You! We\'ll Call You Soon';
+                submitBtn.disabled = true;
+                submitBtn.style.background = '#4A7C59';
+            });
+        }
+    </script>
+
+    <!-- Analytics Scripts -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WXCVFJH');</script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0J7111YD03"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-0J7111YD03');
+    </script>
+
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2650339288601449');
+    fbq('track', 'PageView');
+    </script>
+
+    <script>
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:3217974,hjsv:6};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    </script>
+
+    <script>
+    (function(e,t,o,n,p,r,i){e.visitorGlobalObjectAlias=n;e[e.visitorGlobalObjectAlias]=e[e.visitorGlobalObjectAlias]||function(){(e[e.visitorGlobalObjectAlias].q=e[e.visitorGlobalObjectAlias].q||[]).push(arguments)};e[e.visitorGlobalObjectAlias].l=(new Date).getTime();r=t.createElement("script");r.src=o;r.async=true;i=t.getElementsByTagName("script")[0];i.parentNode.insertBefore(r,i)})(window,document,"https://diffuser-cdn.app-us1.com/diffuser/diffuser.js","vgo");
+    vgo('setAccount', '650538375');
+    vgo('setTrackByDefault', true);
+    vgo('process');
+    </script>
+</body>
+</html>

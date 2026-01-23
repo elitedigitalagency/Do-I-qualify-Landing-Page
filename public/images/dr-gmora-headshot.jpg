@@ -1,0 +1,4502 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+<script type="text/javascript">
+/* <![CDATA[ */
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+/* ]]> */
+</script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="keywords" content="bariatric surgery ontario, peel weight loss clinic, gastric bypass surgery, gastric sleeve surgery" />
+
+    
+    <!-- Chrome, Firefox OS and Opera -->
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#464646">
+    <meta name="msapplication-TileColor" content="#121213">
+    <meta name="theme-color" content="#121213">
+    <!-- Windows Phone -->
+    <meta name="msapplication-navbutton-color" content="#121213">
+    <!-- iOS Safari -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="#121213">
+        <link rel="profile" href="https://gmpg.org/xfn/11">
+    <link rel="pingback" href="https://sleeveclinic.ca/xmlrpc.php">
+
+        <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WXCVFJH');</script>
+<!-- End Google Tag Manager -->
+
+
+<!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-NL2KJMPZ');</script> <!-- End Google Tag Manager -->
+    
+        <meta name="facebook-domain-verification" content="h5zuyy1ap1cvj6rznhpb0aqge5zzzl" />
+    <meta name='robots' content='noindex, follow' />
+<link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.0.7/dist/css/splide.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.0.7/dist/css/splide.min.css"></noscript>
+	<!-- This site is optimized with the Yoast SEO plugin v26.8 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Page not found | The Sleeve Clinic</title>
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:title" content="Page not found | The Sleeve Clinic" />
+	<meta property="og:site_name" content="The Sleeve Clinic" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://sleeveclinic.ca/#website","url":"https://sleeveclinic.ca/","name":"The Sleeve Clinic","description":"Gastric Sleeve Weight Loss Surgery","publisher":{"@id":"https://sleeveclinic.ca/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://sleeveclinic.ca/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://sleeveclinic.ca/#organization","name":"The Sleeve Clinic","url":"https://sleeveclinic.ca/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://sleeveclinic.ca/#/schema/logo/image/","url":"http://sleeveclinic.ca/wp-content/uploads/2019/06/sleeve-clinic-logo.png","contentUrl":"http://sleeveclinic.ca/wp-content/uploads/2019/06/sleeve-clinic-logo.png","width":311,"height":124,"caption":"The Sleeve Clinic"},"image":{"@id":"https://sleeveclinic.ca/#/schema/logo/image/"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//maps.googleapis.com' />
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel='dns-prefetch' href='//assets.pinterest.com' />
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel='dns-prefetch' href='//maxcdn.bootstrapcdn.com' />
+<link rel='dns-prefetch' href='//hb.wpmucdn.com' />
+<link href='//hb.wpmucdn.com' rel='preconnect' />
+		<style>
+			.lazyload,
+			.lazyloading {
+				max-width: 100%;
+			}
+		</style>
+		<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='sbr_styles-css' href='https://hb.wpmucdn.com/sleeveclinic.ca/b46b151d-7a2d-43d3-845d-05df48ca5741.css' type='text/css' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='https://hb.wpmucdn.com/sleeveclinic.ca/5c638391-54b1-485f-b5b4-2afe53993b73.css' type='text/css' media='all' />
+<style id='wp-block-library-inline-css' type='text/css'>
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=wp-block-library-inline-css */
+</style><style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--central-palette-1: #FED498;--wp--preset--color--central-palette-2: #C49A65;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<link rel='stylesheet' id='ctf_styles-css' href='https://hb.wpmucdn.com/sleeveclinic.ca/eb99c524-a60d-402b-95db-eb755c24297c.css' type='text/css' media='all' />
+<link rel='stylesheet' id='video_popup_main_style-css' href='https://hb.wpmucdn.com/sleeveclinic.ca/a710be98-4128-4eeb-9775-3bcd3707f4a9.css' type='text/css' media='all' />
+<link rel='stylesheet' id='cff-css' href='https://hb.wpmucdn.com/sleeveclinic.ca/a63ae1b1-188b-4119-8f0a-c66e74174203.css' type='text/css' media='all' />
+<link rel='stylesheet' id='sb-font-awesome-css' href='https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='app-css' href='https://sleeveclinic.ca/wp-content/themes/sleeve-clinic/build/app.min.css?ver=2.1.2' type='text/css' media='all' />
+<style id="kt_central_palette_gutenberg_css" type="text/css">.has-central-palette-1-color{color:#FED498}.has-central-palette-1-background-color{background-color:#FED498}.has-central-palette-2-color{color:#C49A65}.has-central-palette-2-background-color{background-color:#C49A65}
+</style>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/4b05948b-ad81-48ca-93f8-17eb3784ad45.js" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/8e63f213-63f0-45fd-be78-e658dbc01030.js" id="jquery-migrate-js"></script>
+<script type="text/javascript" id="video_popup_main_modal-js-extra">
+/* <![CDATA[ */
+var theVideoPopupGeneralOptions = {"wrap_close":"false","no_cookie":"false","debug":"0"};
+//# sourceURL=video_popup_main_modal-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/cf1f892b-3714-484d-afd1-456c134fe358.js" id="video_popup_main_modal-js"></script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/3456f13b-6dd9-49d8-8e68-4dc1846c5504.js" id="bmi-calculation-js"></script>
+
+<!-- Google tag (gtag.js) snippet added by Site Kit -->
+<!-- Google Analytics snippet added by Site Kit -->
+<script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-0J7111YD03" id="google_gtagjs-js" async></script>
+<script type="text/javascript" id="google_gtagjs-js-after">
+/* <![CDATA[ */
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["sleeveclinic.ca"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "G-0J7111YD03");
+//# sourceURL=google_gtagjs-js-after
+/* ]]> */
+</script>
+<link rel="https://api.w.org/" href="https://sleeveclinic.ca/wp-json/" /><!-- start Simple Custom CSS and JS -->
+<script type="text/javascript">
+/* Default comment here */ 
+(function () {
+  var trigger = document.getElementById('gmora-video-link');
+  var iframe = document.getElementById('gmora-video');
+  var closeBtn = document.getElementById('gmora-close');
+
+  if (!trigger || !iframe) return;
+
+  var dataSrc = iframe.dataset.src;
+
+  // Load video when play button is clicked
+  trigger.addEventListener('click', function () {
+	  var iframe2 = document.getElementById('gmora-video');
+      iframe2.src = dataSrc;
+  });
+
+  // Stop video when modal is closed
+  if (closeBtn) {
+    closeBtn.addEventListener('click', function () {
+      iframe.src = '';
+    });
+  }
+})();
+</script>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  const path = window.location.pathname;
+
+  if (path === '/' || path === '/what-is-gastric-sleeve/') {
+    const script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.text = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is bariatric surgery and who is it for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bariatric surgery refers to procedures like gastric sleeve and gastric bypass that help with long-term weight loss. It's typically recommended for individuals with a BMI over 35 or with obesity-related health issues."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is SleeveClinic.ca located in Ontario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SleeveClinic.ca serves patients throughout Ontario, with its main clinic conveniently located in the Peel region. Virtual consultations are also available for residents across the province."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between gastric sleeve and gastric bypass surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gastric sleeve surgery removes a portion of the stomach to reduce its size, while gastric bypass creates a small pouch and reroutes the digestive system. Both aid weight loss but suit different patient profiles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if I qualify for weight loss surgery at SleeveClinic.ca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qualification depends on your BMI, overall health, and previous weight loss attempts. SleeveClinic.ca offers a free consultation to determine if bariatric surgery is right for you."
+          }
+        }
+      ]
+    });
+    document.head.appendChild(script);
+  }
+});
+</script>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<script type="text/javascript">
+jQuery(document).ready(function ($) {
+    function updateProgressBars() {
+        const weightText = $('.js-weight').text();
+        const weight = parseFloat(weightText);
+        if (isNaN(weight)) return;
+
+        const averageLost = parseFloat($('.js-average').text());
+        const upperLost = parseFloat($('.js-upper').text());
+        const lowerLost = parseFloat($('.js-lower').text());
+
+        $('.average .progress-meter').css('width', (Math.abs(averageLost) / weight) * 100);
+        $('.upper .progress-meter').css('width', (Math.abs(upperLost) / weight) * 100);
+        $('.lower .progress-meter').css('width', (Math.abs(lowerLost) / weight) * 100);
+    }
+
+    updateProgressBars();
+
+    $(document).on('resultsUpdated', function () {
+        updateProgressBars();
+    });
+
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+    try {
+        if (document.querySelector(".range-slider-frm").length > 0) {
+            jQuery(document).on('gform_post_render', function () {
+                console.log("range slider form");
+
+                function initializeSliders() {
+                    const sliders = document.querySelectorAll('.slider');
+
+                    sliders.forEach(sliderContainer => {
+                        const slider = sliderContainer.querySelector('.range-slider');
+                        const tooltip = sliderContainer.querySelector('.range-tooltip');
+                        const sliderBg = sliderContainer.querySelector('.range-background');
+                        const tooltipValue = sliderContainer.querySelector('.range-tooltip .range-tooltip-value');
+
+                        const min = parseFloat(sliderContainer.getAttribute('data-min'));
+                        const max = parseFloat(sliderContainer.getAttribute('data-max'));
+                        const stepstart = sliderContainer.hasAttribute('data-stepstart')
+                            ? parseFloat(sliderContainer.getAttribute('data-stepstart'))
+                            : null;
+                        const stepend = sliderContainer.hasAttribute('data-stepend')
+                            ? parseFloat(sliderContainer.getAttribute('data-stepend'))
+                            : null;
+
+                        let stepsPerInteger, totalSteps, stepInterval;
+                        if (stepstart !== null && stepend !== null) {
+                            stepInterval = stepend - stepstart;
+                            stepsPerInteger = Math.floor((stepend - stepstart) * 100) + 1;
+                            totalSteps = (max - min) * stepsPerInteger;
+                        } else {
+                            stepsPerInteger = 1;
+                            totalSteps = max - min;
+                        }
+
+                        let isDragging = false;
+
+                        function calculateValue(sliderXPercent) {
+                            const stepPercentage = sliderXPercent / 100;
+                            let stepNumber = Math.round(stepPercentage * totalSteps);
+
+                            if (stepstart !== null && stepend !== null) {
+                                let integerValue = Math.floor(stepNumber / stepsPerInteger) + min;
+                                let decimalStepNumber = stepNumber % stepsPerInteger;
+
+                                let decimalValue = stepstart + (decimalStepNumber / (stepsPerInteger - 1)) * stepInterval;
+
+                                if (integerValue > max) integerValue = max;
+
+                                return parseFloat(`${integerValue}.${decimalValue.toFixed(2).split('.')[1]}`);
+                            } else {
+                                return Math.round(stepPercentage * (max - min)) + min;
+                            }
+                        }
+
+                        function updateSlider(sliderXPercent) {
+                            const calculatedValue = calculateValue(sliderXPercent);
+                            slider.style.left = `${sliderXPercent - 1}%`;
+                            tooltip.style.left = `${sliderXPercent + 1.2}%`;
+                            sliderBg.style.width = `${sliderXPercent}%`;
+
+                            let tooltipFinalValue = calculatedValue.toFixed(2);
+                            let gfValueHeightinFt;
+
+                            if (tooltipValue.closest(".slider-container.height-in-feet")) {
+                                tooltipFinalValue = tooltipFinalValue.split(".");
+                                gfValueHeightinFt = `${tooltipFinalValue[0]}.${parseInt(tooltipFinalValue[1], 10)}`;
+                                tooltipValue.textContent = `${tooltipFinalValue[0]} ft ${parseInt(tooltipFinalValue[1], 10)} in`;
+                            }
+                            else if (tooltipValue.closest(".slider-container.weight-in-lbs")) {
+                                tooltipFinalValue = Math.round(calculatedValue);
+                                tooltipValue.textContent = `${tooltipFinalValue}`;
+                            }
+                            else if (tooltipValue.closest(".slider-container.weight-in-kg")) {
+                                tooltipFinalValue = Math.round(calculatedValue);
+                                tooltipValue.textContent = `${tooltipFinalValue}`;
+                            }
+							else if (tooltipValue.closest(".slider-container.age")) {
+                                tooltipFinalValue = Math.round(calculatedValue);
+                                tooltipValue.textContent = `${tooltipFinalValue}`;
+                            }
+                            else {
+                                tooltipValue.textContent = tooltipFinalValue;
+                            }
+
+                            const rangeContainer = tooltip.closest(".gfield");
+                            if (rangeContainer.classList.contains("range-height-feet")) {
+                                document.querySelector(".height-value-feet input").value = gfValueHeightinFt;
+                            } else if (rangeContainer.classList.contains("range-weight-lbs")) {
+                                document.querySelector(".weight-value-lbs input").value = tooltipFinalValue;
+                            } else if (rangeContainer.classList.contains("range-age")) {
+                                document.querySelector(".range-value-yrs input").value = tooltipFinalValue;
+                            } else if (rangeContainer.classList.contains("range-height-meters")) {
+                                document.querySelector(".height-value-meter input").value = tooltipFinalValue;
+                            } else if (rangeContainer.classList.contains("range-weight-kgs")) {
+                                document.querySelector(".weight-value-kgs input").value = tooltipFinalValue;
+                            } else {
+                                console.log("element is missing");
+                            }
+                        }
+
+                        function handleSliderMove(e) {
+                            const rect = sliderContainer.getBoundingClientRect();
+                            let clientX = e.clientX || (e.touches && e.touches[0].clientX);
+                            if (!clientX) return;
+
+                            let sliderX = clientX - rect.left;
+                            sliderX = Math.max(0, Math.min(sliderX, rect.width));
+                            const sliderXPercent = (sliderX / rect.width) * 100;
+
+                            updateSlider(sliderXPercent);
+
+                            const calculatedValue = calculateValue(sliderXPercent);
+                            const rangeContainer = tooltip.closest(".gfield");
+
+                            if (rangeContainer.classList.contains("range-weight-lbs")) {
+                                localStorage.setItem('weightPercentage', sliderXPercent);
+                                localStorage.setItem('weightValue', Math.round(calculatedValue));
+                            }
+                            else if (rangeContainer.classList.contains("range-weight-kgs")) {
+                                localStorage.setItem('weightPercentageMetric', sliderXPercent);
+                                localStorage.setItem('weightValueMetric', Math.round(calculatedValue));
+                            }
+                            else if (rangeContainer.classList.contains("range-age")) {
+                                localStorage.setItem('agePercentage', sliderXPercent);
+                                localStorage.setItem('ageValue', Math.round(calculatedValue));
+                            }
+                            else {
+                                localStorage.setItem(rangeContainer.classList.contains("range-height-feet") ? 'heightPercentage' :
+                                        rangeContainer.classList.contains("range-height-meters") ? 'heightPercentageMetric' : '', sliderXPercent);
+                                localStorage.setItem(rangeContainer.classList.contains("range-height-feet") ? 'heightValue' :
+                                            rangeContainer.classList.contains("range-height-meters") ? 'heightValueMetric' : '', calculatedValue
+                                );
+                            }
+                        }
+
+                        const startValue = sliderContainer.hasAttribute('start-value')
+                            ? parseFloat(sliderContainer.getAttribute('start-value'))
+                            : null;
+
+
+
+                        const rangeContainer = tooltip.closest(".gfield");
+                        const storedSliderPercentage = localStorage.getItem(
+                            rangeContainer.classList.contains("range-height-feet") ? 'heightPercentage' :
+                                rangeContainer.classList.contains("range-weight-lbs") ? 'weightPercentage' :
+                                    rangeContainer.classList.contains("range-age") ? 'agePercentage' :
+                                        rangeContainer.classList.contains("range-height-meters") ? 'heightPercentageMetric' :
+                                            rangeContainer.classList.contains("range-weight-kgs") ? 'weightPercentageMetric' : ''
+                        );
+
+                        const storedValue = localStorage.getItem(rangeContainer.classList.contains("range-height-feet") ? 'heightValue' :
+                            rangeContainer.classList.contains("range-weight-lbs") ? 'weightValue' :
+                                rangeContainer.classList.contains("range-age") ? 'ageValue' :
+                                    rangeContainer.classList.contains("range-height-meters") ? 'heightValueMetric' :
+                                        rangeContainer.classList.contains("range-weight-kgs") ? 'weightValueMetric' : '');
+						
+						 if (startValue !== null && !storedSliderPercentage && !storedValue) {
+                            updateSlider(startValue);
+                        }
+						
+                        if (storedSliderPercentage!==null && storedValue !== null) {
+                            updateSlider(parseFloat(storedSliderPercentage));
+                            slider.value = storedValue;
+
+                            if (rangeContainer.classList.contains("range-height-feet")) {
+                                document.querySelector(".height-value-feet input").value = storedValue;
+                            } else if (rangeContainer.classList.contains("range-weight-lbs")) {
+                                document.querySelector(".weight-value-lbs input").value = storedValue;
+                            } else if (rangeContainer.classList.contains("range-age")) {
+                                document.querySelector(".range-value-yrs input").value = storedValue;
+                            } else if (rangeContainer.classList.contains("range-height-meters")) {
+                                document.querySelector(".height-value-meter input").value = storedValue;
+                            } else if (rangeContainer.classList.contains("range-weight-kgs")) {
+                                document.querySelector(".weight-value-kgs input").value = storedValue;
+                            }
+                        }
+
+                        slider.addEventListener('mousedown', (e) => {
+                            isDragging = true;
+                            handleSliderMove(e);
+                        });
+
+                        slider.addEventListener('touchstart', (e) => {
+                            isDragging = true;
+                            handleSliderMove(e);
+                        });
+
+                        window.addEventListener('mousemove', (event) => {
+                            if (isDragging) {
+                                handleSliderMove(event);
+                            }
+                        });
+
+                        window.addEventListener('touchmove', (e) => {
+                            if (isDragging) {
+                                handleSliderMove(e);
+                            }
+                        });
+
+                        window.addEventListener('mouseup', () => {
+                            isDragging = false;
+                        });
+                        window.addEventListener('touchend', () => {
+                            isDragging = false;
+                        });
+                        window.addEventListener('mouseleave', () => {
+                            if (isDragging) isDragging = false;
+                        });
+                    });
+                }
+
+                // Initialize sliders
+                initializeSliders();
+
+                const unitSwitch = document.querySelector('.unit-switch');
+
+                if (unitSwitch) {
+                    unitSwitch.addEventListener('change', () => {
+                        const unit = unitSwitch.value;
+                        console.log(`Switching to unit: ${unit}`);
+
+                        const heightValue = localStorage.getItem('heightValue');
+                        const weightValue = localStorage.getItem('weightValue');
+                        const heightValueMetric = localStorage.getItem('heightValueMetric');
+                        const weightValueMetric = localStorage.getItem('weightValueMetric');
+
+                        if (heightValue) {
+                            document.querySelector(".height-value-feet input").value = heightValue;
+                        }
+                        if (weightValue) {
+                            document.querySelector(".weight-value-lbs input").value = weightValue;
+                        }
+                        if (heightValueMetric) {
+                            document.querySelector(".height-value-meter input").value = heightValueMetric;
+                        }
+                        if (weightValueMetric) {
+                            document.querySelector(".weight-value-kgs input").value = weightValueMetric;
+                        }
+                    });
+                }
+            });
+        }
+    } catch (error) {
+        console.log("Error initializing rangeSlider", error);
+    }
+});</script>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* sleeve guide page temprory fix */
+ 
+.page-id-5447 .cost-callout, .page-id-5447 .cost-start , .page-id-5447 .cost-applications , .page-id-5447 .cost-payment{
+	display:none;
+}
+
+
+/* Thank You page Fix   https://sleeveclinic.ca/thank-you/   */
+
+.thank-top-sect h1{
+	font-size:38px;
+	line-height:44px;
+}
+
+.thank-top-sect {
+		text-align:center;
+}
+
+section.ppc-thankyou{
+	overflow:hidden;
+}
+
+/* Toronto Landing Page */
+.toronto-faq {
+	padding-bottom: 100px !important;
+}
+.toronto-faq .faq__heading {
+	text-align: center;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+:root {
+  --light-brown-col: #E6E6E4;
+/*   --brown-col: #BFAB86; prev #C29964*/
+	--brown-col: #C49A65;
+  --pane-padding: 5px 42px;
+	--black-col: #000;
+	--white-col: #fff;
+	--black-light-col: #1B1B1D;
+	--gold-color:#FBBA60;
+}
+@media (max-width:500px){
+	.slider-frm-sec .bmi-result.weight-loss-res .current-status li.current-status__item span:first-child{
+		width: 135px !important;
+    	height: 135px !important;
+	}
+	.slider-frm-sec .gform_confirmation_message .bmi-result.weight-loss-res .current-status{
+		grid-column-gap: 40px;
+        grid-row-gap: 40px;
+		flex-direction:column;
+		max-width: 300px;
+	}
+}
+@media (max-width:767px){
+	.range-slider-frm .gform_fields>div, 
+	.range-slider-frm .gform_fields>fieldset, 
+	.range-slider-frm_wrapper .gform_heading,
+	.range-slider-frm .gform_footer{
+    	padding: 0px 30px !important;
+	}
+	.range-slider-frm .gender-radio-type .gchoice label {
+		min-width: 118px;
+	}	
+	.range-slider-frm .gender-radio-type [value="Prefer Not to Say"]~label {
+		min-width: 175px !important;
+	}
+	.range-slider-frm .unit-switch{
+		text-align:center;
+	}
+	.range-slider-frm .range-tooltip {
+		top: -63px !important;
+		transform: translateX(-45%) !important;
+	}
+	.range-slider-frm .gender-radio-type{
+		margin-bottom:5px !important;
+	}	
+	.range-slider-frm .gender-radio-type .gfield_radio{
+		justify-content:center;
+	}
+	.slider-frm-sec .range-slider-frm_wrapper{
+    	padding: 30px !important;
+	}
+	.slider-frm-sec .range-slider-frm .gender-radio-type .gfield_radio{
+		justify-content: center !important;
+		row-gap:20px !important;
+	}
+	.range-slider-frm .gender-radio-type .gchoice {
+    	min-width: 100px !important;
+	}
+	.slider-frm-sec .bmi-result.weight-loss-res .current-status{
+		grid-row-gap:27px;
+		padding:0 0px !important;
+	}
+	.slider-frm-sec .bmi-result.weight-loss-res .current-status{
+		flex-wrap: wrap;
+		max-width: 480px;
+		margin: auto;
+	}
+	.slider-frm-sec .bmi-result.weight-loss-res .current-status li.current-status__item span:first-child{
+			font-size:24px !important;
+	}
+	 .slider-frm-sec .gform_confirmation_message .bmi-result.weight-loss-res .current-status{
+		grid-column-gap: 40px !important;
+        grid-row-gap: 40px !important;
+	}
+	.slider-frm-sec .successful_surgery_block_section.disclaimer-note h2, .slider-frm-sec .home-sleeve.wlr-schedule-consultation h2.home-sleeve__heading, .reasons__section.weight-loss-health-benefits h2 {
+		font-size: 28px !important;
+	}
+	.slider-frm-sec .successful_surgery_block_section.disclaimer-note {
+/* 		padding: 25px 0px 50px 0px !important; */
+		padding: 65px 10px 50px 10px !important;
+	}
+	.successful_surgery_block_section.disclaimer-note:not(.with-progress-bars){
+		padding-top:25px !important;
+	}
+	.slider-frm-sec .reasons__section.weight-loss-health-benefits {
+		padding: 60px 10px 29px !important;
+	}
+	.estimated .bars{
+		padding-bottom:25px !important;
+	}
+	.slider-frm-sec .reasons__section.weight-loss-health-benefits h3 {
+    	font-size: 24px !important;
+	}
+    .slider-frm-sec .reasons__section h3 span {
+        line-height: 40px !important;
+    }
+	.slider-frm-sec .reasons__section.weight-loss-health-benefits h3 {
+		min-height: 40px !important;
+	}
+	.slider-frm-sec .home-sleeve.wlr-schedule-consultation div.cell:not(.image-gmora-sec) {
+        padding-top: 20px !important;
+    }
+	.bmi-result.weight-loss-res span.congrats-txt {
+			font-size: 36px !important;
+		}
+	.bmi-result.weight-loss-res span.qualify-txt-wl, .estimated .estimated-weight-loss .estimated-weight-loss__note {
+		font-size: 34px !important;
+	}
+	.estimated .estimated-weight-loss .estimated-weight-loss__note{
+		padding-top:20px;
+	}
+	.estimated ul.estimated-weight-loss__list li span:first-child {
+		font-size: 24px !important;
+	}	
+	.estimated ul.estimated-weight-loss__list {
+		margin:0px;
+	}
+	.estimated ul.estimated-weight-loss__list li{
+		margin-bottom:20px;
+	}
+	.estimated .estimated-weight-loss{
+		padding:20px !important
+	}
+	.estimated .bars > div, .estimated ul.estimated-weight-loss__list{
+		flex-direction:column;
+	}	
+	.estimated .bars > div > div {
+		padding-bottom: 40px;
+	}	
+	.range-slider-frm .gform_footer .gform_button{
+		font-size: 12px;
+	}
+	.bmi-result.weight-loss-res .unit-switch {
+		text-align: center;
+	}
+	.slider-frm-sec .estimated .grid-container {
+		padding: 0px 20px;
+	}	
+	.successful_surgery_block_section.weight-loss-download-guide {
+        padding: 65px 10px 54px !important;
+	}	
+	.estimated .legend-main-div{
+		padding-top:10px;
+	}
+	.slider-frm-sec .range-slider-frm_wrapper {
+/* 		margin: 95px auto 70px !important; */
+		margin: 0px auto 70px !important;
+	}
+	.home-sleeve.wlr-schedule-consultation a {
+		padding-left: 15px !important;
+		padding-right: 15px !important;
+	}	
+	.bmi-result.weight-loss-res .understand-bmi{
+		padding-top:60px !important;
+	}
+	.range-slider-frm .lock-icon-sec {
+		border-radius: 50px 50px 0px 0px !important;
+	}
+	.range-slider-frm .gender-radio-type .gchoice label {
+        min-width: 115px !important;
+    }
+	.range-slider-frm .unit-switch label{
+		padding-left:13px !important;
+		padding-right:13px !important;
+		min-width:auto !important;
+	}
+	.range-slider-frm .unit-switch .gfield_radio{
+		justify-content:center;
+	}	
+}
+@media (min-width:768px){	
+	.reasons__section.weight-loss-health-benefits h3 span{
+		top:inherit !important;
+	}
+}
+@media and (max-width:1024px) and (min-width:768px){	
+.slider-frm-sec .home-sleeve.wlr-schedule-consultation div.cell:not(.image-gmora-sec){
+    	padding-top: 46px !important;
+	}
+}
+
+@media (max-width:1024px){	
+.slider-frm-sec .bmi-result.weight-loss-res .current-status li.current-status__item{
+		margin: 0px !important;
+    	padding: 0px;
+	}
+ .slider-frm-sec .gform_confirmation_message .bmi-result.weight-loss-res .current-status{
+		grid-column-gap: 27px;
+        grid-row-gap: 27px;
+		padding-left:0px !important;
+		padding-right:0px !important;
+        padding-top: 20px !important;
+        padding-bottom: 30px !important;
+	}
+	
+	.slider-frm-sec .home-sleeve.wlr-schedule-consultation div.cell:not(.image-gmora-sec), .slider-frm-sec .home-sleeve__heading, .slider-frm-sec .home-sleeve__content, .slider-frm-sec .home-sleeve__heading p, .slider-frm-sec .home-sleeve__content p {
+		width:100% !important;
+	}
+.slider-frm-sec .home-sleeve.wlr-schedule-consultation div.cell:not(.image-gmora-sec){
+		padding-bottom: 50px !important;
+	    padding-left:20px;
+	    padding-right:20px;
+	}
+.home-sleeve.wlr-schedule-consultation .image-gmora-sec {
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 100%;
+}
+	.home-sleeve.wlr-schedule-consultation {
+		padding-top:45px !important;
+	}
+/* .slider-frm-sec .home-sleeve.wlr-schedule-consultation div.cell:not(.image-gmora-sec) {
+    padding-bottom: 40px !important;
+}	 */
+}
+.slider-frm-sec .range-slider-frm_wrapper {
+    max-width: 555px;
+/*     margin: 120px auto 100px; */
+	margin: 0px auto 100px;
+    box-shadow: .3125rem .3125rem 5rem rgba(0,0,0,0.14);
+    padding: 5rem 4.375rem;
+	background-color: var(--light-brown-col);
+}
+.slider-frm-sec h2{
+	text-align:center;
+	font-size:32px;
+	color:var(--black-col);
+}
+.range-slider-frm .range-main-col {
+      width: 100%;
+      height: 10px;
+      background-color: #ddd;
+      position: relative;
+      border-radius: 5px;
+/*       margin-top: 70px; */
+    }
+.range-slider-frm .slider-container {
+    padding-top: 60px;
+}
+.range-slider-frm .slider-name-txt{
+	color: var(--black-col);
+	font-size:15px;
+}
+.range-slider-frm .range-background {
+      height: 100%;
+      background-color: var(--brown-col);
+      width: 0%;
+      position: absolute;
+      top: 0;
+      left: 0;
+	border-radius:50px;
+    }
+
+.range-slider-frm .range-slider {
+      width: 20px;
+      height: 20px;
+      background-color: var(--brown-col);
+      border-radius: 50%;
+      position: absolute;
+      top: -5px;
+      left: 0;
+      cursor: pointer;
+/*       z-index: 10; */
+    }
+
+.range-slider-frm .range-tooltip {
+      position: absolute;
+      top: -60px;
+      background-color: var(--brown-col);
+      color: var(--white-col);
+      padding: 5px;
+      border-radius: 5px;
+      white-space: nowrap;
+      transform: translateX(-50%); /* Center the tooltip */
+      min-width: 50px;
+      justify-content: center;
+      display: flex;	
+}
+/* .range-slider-frm .range-tooltip:after {
+    content: "\25BC";
+    display: flex;
+    width: 100%;
+    height: 10px;
+    top: 28px;
+    position: absolute;
+    left: 0px;
+    color: var(--brown-col);
+	justify-content: center;
+} */
+.range-slider-frm .range-tooltip:after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    top: 34px;
+    position: absolute;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid var(--brown-col);
+}
+.range-slider-frm .range-tooltip::selection {
+    background-color: transparent !important;;
+}
+.range-slider-frm .range-tooltip::-moz-selection{
+    background-color: transparent !important;;
+}
+/* .range-slider-frm.slider-container {
+    margin-bottom: 40px;
+} */
+.range-slider-frm span::selection{
+	background-color:transparent !important;
+}
+.range-slider-frm .gender-radio-type {
+    margin-bottom: 30px;
+	margin-top: 30px;
+}
+
+.range-slider-frm .gender-radio-type .gfield_radio {
+    display: flex !important;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 1.5rem;
+    row-gap: 0.5rem;
+}
+
+.range-slider-frm .gender-radio-type .gfield_radio input {
+    display: none;
+}
+
+/* .range-slider-frm .gender-radio-type .gfield_radio label {
+    color: #C29964 !important;
+    border: 1px solid #C29964;
+    border-radius: 5px;
+    margin: 0;
+    padding: 0rem 1rem;
+} */
+.range-slider-frm .gender-radio-type .gfield_label {
+    display: none;
+}
+/* .range-slider-frm .gender-radio-type input:checked+label {
+    background-color: #C29964;
+    color: white !important;
+} */
+.range-slider-frm .unit-switch :is(legend, input) {
+    display: none;
+}
+.range-slider-frm .unit-switch label{
+    color:var(--white-col) !important;
+    padding: 12px 38px;
+    line-height:1 !important;
+    position:relative;
+	margin:0px;
+	border-radius:5px;
+	background-color: var(--black-col);
+    min-width: 155px;
+    display: flex;
+    justify-content: center;	
+}
+.range-slider-frm .unit-switch input:checked+label{
+	background-color: var(--brown-col)  !important;
+}
+.range-slider-frm .unit-switch .gfield_radio {
+    display: flex !important;
+}
+.range-slider-frm .unit-switch .gfield_radio .gchoice:first-child {
+    margin-right:25px;
+}
+/* Imperial and Metric slider button */
+
+/*
+.range-slider-frm .unit-switch [value="Metric (kgs)"]+label {
+    background-color: #cacaca !important;
+}
+.range-slider-frm .unit-switch [value="Imperial (lbs)"]+label {
+    background-color: var(--brown-col)  !important;
+}
+.range-slider-frm .unit-switch [value="Imperial (lbs)"]+label:before,.unit-switch [value="Metric (kgs)"]+label:before{
+    content:"";
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-color: var(--white-col);
+    position: absolute;
+    left: 10px;
+    top: 23%;
+}
+.range-slider-frm .unit-switch [value="Metric (kgs)"]+label:before{
+    left: auto;
+    right: 10px;
+}
+.range-slider-frm .unit-switch input:checked+label{
+    display:none;
+} 
+*/
+
+.range-slider-frm .height-value-feet, .range-slider-frm .height-value-feet, .range-slider-frm .weight-value-lbs, .range-slider-frm .height-value-meter, .range-slider-frm .weight-value-kgs, .range-slider-frm .range-value-yrs{
+    display:none !important;
+}
+
+/* merging new css */
+.range-slider-frm .gender-radio-type .gchoice {
+	min-width: 130px;
+}
+
+.range-slider-frm .gender-radio-type .gfield_radio{
+	justify-content: space-between;
+}
+
+.range-slider-frm .gender-radio-type .gchoice label{
+	text-align: center;
+	width: 100%;
+}
+
+.range-slider-frm .gender-radio-type .gfield_radio label{
+	background: var(--black-col) !important;
+	color: var(--white-col) !important;
+	border: none !important;
+	padding: 5px 20px;
+	border-radius: 5px;
+	margin: 0 !important;
+} 
+.range-slider-frm .gender-radio-type input:checked+label {
+    background-color: var(--brown-col) !important;
+}
+
+.range-slider-frm .lock-icon-sec{
+	margin-top:100px;
+	height:100px;
+}
+.range-slider-frm .lock-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	transform: translateY(-50%);
+}
+
+.range-slider-frm .lock-icon {
+    background-color: var(--white-col); 
+    border-radius: 50%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    position: relative; 
+}
+
+.range-slider-frm .lock-icon img {
+    width: 100px;
+    height: 100px;
+    background: var(--brown-col);
+    border-radius: 50px;
+    padding: 15px;
+}
+.range-slider-frm .black-bg-form .gfield_validation_message{
+	max-width: 330px;
+    margin: auto;
+}
+.range-slider-frm .black-bg-form .gfield_label{
+	color: var(--white-col) !important;
+/* 	max-width: 300px; */
+    margin: auto;
+	text-align: center;
+    margin-bottom: 10px;
+}
+.range-slider-frm .black-bg-form .ginput_container{
+	color: var(--white-col) !important;
+/* 	max-width: 300px; */
+    max-width: 330px;
+    margin: auto;
+}
+.range-slider-frm .black-bg-form .gfield_required{
+	display: none;
+}
+.range-slider-frm .black-bg-form input{
+	border-radius: 15px;
+    border: 5px solid var(--brown-col) !important;
+	padding: 20px 10px;
+}
+.range-slider-frm .black-bg-form input::placeholder{
+	color: var(--black-col);
+	font-weight:700;
+}
+.slider-frm-sec .range-slider-frm_wrapper{
+	background: linear-gradient(0deg, rgba(0, 0, 0, 1) 15%, rgba(255, 255, 255, 1) 15%);
+}
+.range-slider-frm_wrapper .gform_validation_errors h2{
+	display:none;
+}
+
+/*****************************************************/
+
+.slider-frm-sec .range-slider-frm_wrapper{
+	padding:60px 0px 70px !important;
+}
+.range-slider-frm_wrapper .gform_heading,
+.range-slider-frm .gform_fields>div, 
+.range-slider-frm .gform_fields>fieldset,
+.range-slider-frm .gform_footer{
+    padding: 0px 40px;
+}
+.range-slider-frm .lock-icon-sec,
+.range-slider-frm .black-bg-form{
+	background: var(--black-col);
+}
+.range-slider-frm .gform_footer .gform_button{
+	width:fit-content;
+}
+.range-slider-frm .gform_footer{
+	display: flex;
+	justify-content:center;
+}
+.range-slider-frm .gform_footer .gform_ajax_spinner{
+	bottom:-35px;
+}
+.range-slider-frm  .gform_footer:after{
+	content: "" !important;
+}
+.range-slider-frm .unit-txt{
+	padding-left:5px;
+}
+/* Disable the unit switch which convert from lbs to kgs */
+/* .range-slider-frm .unit-switch{
+    display:none;
+} */
+.slider-frm-sec .gform_confirmation_message {
+    border: none !important;
+    padding: 0px;
+}
+.slider-frm-sec .gform_confirmation_message .bmi-result.weight-loss-res .bmi-form__results {
+    background: transparent !important;
+    box-shadow: none;
+	padding: 20px 10px 0px;
+}
+.slider-frm-sec .gform_confirmation_message .bmi-result.weight-loss-res .current-status{
+	padding: 0px 10px !important;
+}
+.range-slider-frm .country-dropdwn-field span.gform-grid-col {
+    flex: 0 0 100% !important;
+    margin:0px !important;
+    display:flex;
+    padding-top:30px;
+    align-items: center;
+}
+
+.range-slider-frm .country-dropdwn-field span.gform-grid-col label {
+    width:25%;
+    color:#000 !important;
+    font-weight:400 !important;
+    font-size:15px;
+	margin-right:10px;
+}
+.range-slider-frm .country-dropdwn-field span.gform-grid-col select{
+    margin:0px;
+    font-size: 14px;
+    background: url(/wp-content/uploads/2024/11/dropdown-arrow-wl.webp) no-repeat right #ddd !important;
+    background-origin: content-box !important;
+    background-position: right -1rem center !important;
+    background-repeat: no-repeat !important;
+    background-size: 10px 9px !important;
+    padding-right: 1.5rem !important;
+    -webkit-transition: border-color 0.25s ease-in-out, -webkit-box-shadow 0.5s !important;
+    transition: border-color 0.25s ease-in-out, -webkit-box-shadow 0.5s !important;
+    transition: box-shadow 0.5s, border-color 0.25s ease-in-out !important;
+    transition: box-shadow 0.5s, border-color 0.25s ease-in-out, -webkit-box-shadow 0.5s !important;    
+}
+.range-slider-frm .country-dropdwn-field .validation_message{
+    transform: none !important;
+    margin-top: 5px;
+}
+
+
+/* BMI result page CSS */
+/* .page-id-5378 {
+    background: linear-gradient(#1B1B1D 200px, transparent 0%);
+} */
+.site-hero:has(+ .content-area section .slider-frm-sec) {
+    padding-bottom: 300px;
+}
+.site-hero:has(+ .content-area .bmi-result) {
+    display: none;
+}
+.slider-frm-sec{
+	margin-top:-300px;
+}
+/* .page-id-5378 .site-hero{
+	display:none;
+}
+ */
+.bmi-result.weight-loss-res :is(h2, h3) {
+    color:#fcd397
+}
+.bmi-result.weight-loss-res .bmi-form__heading{
+    font-weight: 300 !important;
+	padding-top:10px;
+}
+.bmi-result.weight-loss-res .bmi-form__heading:after{
+    display:none;
+}
+.bmi-result.weight-loss-res p{
+  color:#ffffffde !important; 
+}
+.bmi-result.weight-loss-res {
+    background: var(--black-light-col) !important;
+	padding-bottom: 270px;
+	padding-top: 270px; /*new csss*/
+}
+
+.slider-frm-sec .gform_confirmation_message {
+    background: transparent;
+    color: #fff;
+    padding-top:100px;
+    text-align:center;
+	margin:0px;
+}
+
+.bmi-result.weight-loss-res span.congrats-txt {
+    font-size:60px;
+	line-height:1.2;
+}
+
+.bmi-result.weight-loss-res span.qualify-txt-wl {
+    font-size:48px;
+}
+
+.bmi-result.weight-loss-res li.current-status__item span:first-child {
+    font-size: 28px;
+    display: block;
+    position: relative;
+    border: 2px solid #C29964;
+    border-radius: 100px;
+    width: 164px;
+    height: 164px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+	line-height:1.2 !important;
+}
+
+.bmi-result.weight-loss-res span.current-status__item--subtext {
+    font-size: 16px !important;
+    padding-top: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.bmi-result.weight-loss-res .health-snapshot {
+    color: #FFFFFFDE;
+    font-weight:500 !important;
+    font-family:"Montserrat";
+    padding-top:50px;
+	padding-bottom:10px;
+}
+
+.bmi-result.weight-loss-res li.current-status__item {
+    margin-top: 0px !important;
+}
+
+.bmi-result.weight-loss-res p.personalized-wl {
+    margin: 0px;
+}
+
+.estimated .estimated-weight-loss {
+border-radius: 16px;
+    background-color: #C29964;
+    max-width: 1000px;
+    margin: -230px auto 0px;
+    padding: 60px;
+}
+
+.estimated .estimated-weight-loss .estimated-weight-loss__note {
+    font-size: 45px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--black-light-col);
+    padding-bottom: 50px;
+}
+
+.estimated ul.estimated-weight-loss__list {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+}
+
+.estimated ul.estimated-weight-loss__list li {
+    padding: 20px 30px;
+    background-color: var(--black-light-col);
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+    min-width: calc(50% - 20px);
+}
+
+.estimated ul.estimated-weight-loss__list li span:first-child {
+    color: #FBBA60;
+    font-size: 28px;
+}
+
+
+.estimated .bars > div{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+
+}
+.estimated .bars {
+    padding: 50px 0px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+.estimated .legend-main-div:before {
+    content: "";
+    display: inline-block;
+    width: 33px;
+    height: 33px;
+    border-radius: 50px;
+/* 	margin-top:5px; */
+}
+section.bmi-result.weight-loss-res:not(.with-progress-bars) {
+    padding-bottom: 20px !important;
+}
+/* .bmi-result.weight-loss-res .understand-bmi {
+    padding-top: 50px;
+} */
+.estimated .legend__average:before {
+/*     background-color: #C29964; */
+background-color: var(--gold-color);
+}
+.estimated .legend__average .legend__heading{
+/*    color: #C29964 !important; */
+	color: var(--gold-color) !important;
+
+}
+.estimated .legend__upper:before{
+/*     background-color: #FBBA60; */
+	background-color: #6c6c6c;
+}
+.estimated .legend__upper .legend__heading{
+/*    color: #FBBA60 !important; */
+	color: #6c6c6c !important;
+}
+.estimated .legend__lower:before{
+    background-color: var(--black-light-col);
+}
+.estimated .legend__lower .legend__heading{
+   color: var(--black-light-col) !important;
+}
+.estimated .legend-main-div {
+    display: flex;
+    align-items: center;
+	justify-content:center;
+}
+
+.estimated .legend_all_content {
+    padding-left: 10px;
+}
+
+.estimated .bars p.legend__content {
+    margin: 0px;
+/*     line-height: 1.2 !important; */
+    padding-top: 10px;
+    text-align: left;	
+}
+.reasons__section.weight-loss-health-benefits h3 {
+    min-height: 130px;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+}
+
+
+.home-sleeve.wlr-schedule-consultation {
+/*     padding: 40px 0px 0px; */
+    padding: 100px 0px 0px;
+
+}
+
+.home-sleeve.wlr-schedule-consultation div.cell:not(.image-gmora-sec) {
+    padding-bottom: 100px;
+/*     padding-top: 120px; */
+}
+.bmi-result.weight-loss-res .thank-you-cont {
+    max-width: 750px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+.bmi-result.weight-loss-res .thank-you-cont p {
+    letter-spacing: 2.7px !important;
+    line-height: 25px !important;
+}
+.bmi-result.weight-loss-res .understand-bmi {
+	max-width: 800px;
+    margin: 0 auto;
+    padding-top: 40px;
+}
+
+.estimated .bars p.legend__heading {
+    text-align: left;
+    margin: 0px;
+    font-weight: 700 !important;
+	line-height: 1.2 !important;
+}
+
+.reasons__section.weight-loss-health-benefits {
+    padding:100px 0px 30px;
+}
+.successful_surgery_block_section.weight-loss-download-guide .reason_cta{
+	padding-top:20px;
+}
+.estimated .bars p.legend__content, .estimated .bars p.legend__content strong {
+    font-weight:500 !important;
+}
+
+/* .page-template-bmi-result-template .content-area > .grid-container {
+    max-width:100%;
+    padding:0px
+} */
+.page-template-page-template-override article {
+    padding: 0px !important;
+}
+.reasons__section.weight-loss-health-benefits h2 {
+    text-align: left;
+}
+.home-sleeve.wlr-schedule-consultation h2.home-sleeve__heading {
+    font-size: 51px;
+    text-align: left;
+    line-height: 1.2;
+    font-weight: 300 !important;
+	margin-bottom:16px;
+}
+.home-sleeve.wlr-schedule-consultation h2.home-sleeve__heading:after{
+    display:none;
+}
+.home-sleeve.wlr-schedule-consultation .home-sleeve__content .reason_cta {
+    justify-content: left;
+	margin-top:20px;
+}
+
+.home-sleeve.wlr-schedule-consultation .image-gmora-sec {
+    text-align: center;
+/*     background: linear-gradient(0deg, #C29964 80%, transparent 0%);
+	    display: flex;
+    justify-content: center; */
+	display: flex;
+	align-items: flex-end;
+}
+.home-sleeve.wlr-schedule-consultation .image-gmora-sec img{
+	object-fit: cover;
+    height: 100%;
+	object-position: left;
+}
+.successful_surgery_block_section.disclaimer-note {
+    padding: 60px 0px;
+}
+.successful_surgery_block_section.disclaimer-note:not(.with-progress-bars) {
+    padding-top:20px;
+}
+.successful_surgery_block_section.disclaimer-note h2{
+	font-size:46px;
+}
+/* 13-1-25 */
+.estimated ul.estimated-weight-loss__list li:last-child {
+    display: none;
+}
+.estimated ul.estimated-weight-loss__list{
+    justify-content:center;
+}
+
+/* 4 4 25  */
+.range-slider-frm .lock-icon-sec {
+    border-radius: 100px 100px 0px 0px;
+}
+
+.range-slider-frm .gender-radio-type .gfield_radio label {
+    border-radius: 50px;
+}
+
+.range-slider-frm .unit-switch label {
+    border-radius: 50px;
+}
+.range-slider-frm .gform_footer .gform_button {
+    border-radius: 50px;
+}
+.range-slider-frm .range-main-col {
+    background-color: var(--brown-col);
+    height: 7px;
+}
+.range-slider-frm .range-slider{
+    top: -6.5px !important;
+}
+.range-slider-frm .range-tooltip {
+    border-radius: 100px;
+    padding-left:10px !important;
+    padding-right:10px !important;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<meta name="generator" content="Site Kit by Google 1.170.0" />		<style>
+			/* Thanks to https://github.com/paulirish/lite-youtube-embed and https://css-tricks.com/responsive-iframes/ */
+			.smush-lazyload-video {
+				min-height:240px;
+				min-width:320px;
+				--smush-video-aspect-ratio: 16/9;background-color: #000;position: relative;display: block;contain: content;background-position: center center;background-size: cover;cursor: pointer;
+			}
+			.smush-lazyload-video.loading{cursor:progress}
+			.smush-lazyload-video::before{content:'';display:block;position:absolute;top:0;background-image:linear-gradient(rgba(0,0,0,0.6),transparent);background-position:top;background-repeat:repeat-x;height:60px;width:100%;transition:all .2s cubic-bezier(0,0,0.2,1)}
+			.smush-lazyload-video::after{content:"";display:block;padding-bottom:calc(100% / (var(--smush-video-aspect-ratio)))}
+			.smush-lazyload-video > iframe{width:100%;height:100%;position:absolute;top:0;left:0;border:0;opacity:0;transition:opacity .5s ease-in}
+			.smush-lazyload-video.smush-lazyloaded-video > iframe{opacity:1}
+			.smush-lazyload-video > .smush-play-btn{z-index:10;position: absolute;top:0;left:0;bottom:0;right:0;}
+			.smush-lazyload-video > .smush-play-btn > .smush-play-btn-inner{opacity:0.75;display:flex;align-items: center;width:68px;height:48px;position:absolute;cursor:pointer;transform:translate3d(-50%,-50%,0);top:50%;left:50%;z-index:1;background-repeat:no-repeat;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="red"/><path d="M45 24 27 14v20" fill="white"/></svg>');filter:grayscale(100%);transition:filter .5s cubic-bezier(0,0,0.2,1), opacity .5s cubic-bezier(0,0,0.2,1);border:none}
+			.smush-lazyload-video:hover .smush-play-btn-inner,.smush-lazyload-video .smush-play-btn-inner:focus{filter:none;opacity:1}
+			.smush-lazyload-video > .smush-play-btn > .smush-play-btn-inner span{display:none;width:100%;text-align:center;}
+			.smush-lazyload-video.smush-lazyloaded-video{cursor:unset}
+			.smush-lazyload-video.video-loaded::before,.smush-lazyload-video.smush-lazyloaded-video > .smush-play-btn,.smush-lazyload-video.loading > .smush-play-btn{display:none;opacity:0;pointer-events:none}
+			.smush-lazyload-video.smush-lazyload-vimeo > .smush-play-btn > .smush-play-btn-inner{background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 203 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m0.25116 9.0474c0-4.9968 4.0507-9.0474 9.0474-9.0474h184.4c4.997 0 9.048 4.0507 9.048 9.0474v101.91c0 4.996-4.051 9.047-9.048 9.047h-184.4c-4.9968 0-9.0474-4.051-9.0474-9.047v-101.91z' fill='%2317d5ff' fill-opacity='.7'/%3E%3Cpath d='m131.1 59.05c0.731 0.4223 0.731 1.4783 0 1.9006l-45.206 26.099c-0.7316 0.4223-1.646-0.1056-1.646-0.9504v-52.199c0-0.8448 0.9144-1.3727 1.646-0.9504l45.206 26.099z' fill='%23fff'/%3E%3C/svg%3E%0A");width:81px}
+					</style>
+				<script>
+			document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+		</script>
+		<link rel="icon" href="https://sleeveclinic.ca/wp-content/uploads/2025/01/cropped-Sleeve-Logo-Square-32x32.jpg" sizes="32x32" />
+<link rel="icon" href="https://sleeveclinic.ca/wp-content/uploads/2025/01/cropped-Sleeve-Logo-Square-192x192.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://sleeveclinic.ca/wp-content/uploads/2025/01/cropped-Sleeve-Logo-Square-180x180.jpg" />
+<meta name="msapplication-TileImage" content="https://sleeveclinic.ca/wp-content/uploads/2025/01/cropped-Sleeve-Logo-Square-270x270.jpg" />
+		<style type="text/css" id="wp-custom-css">
+			.hidden {
+	display: none !important;
+}
+.procedure__link span {
+	 background:  rgb(36 35 35 / 65%) !important;
+   padding: 0.7rem 2rem; !important;
+}
+
+.calendly-book {
+	margin-top: 20px;
+}
+
+.bmi-form__results .reason_cta {
+	margin-top: 50px;
+}
+.margin-thank-top {
+	margin-top: calc(0px - 12.5rem + 100px) !important;
+}
+.thank-text-height {
+	line-height: unset !important;
+	margin-bottom: 1.5rem !important;
+}
+.thank-calendly-wrap {
+	margin-bottom: 10px !important;
+}
+.thank-text-wrap {
+    max-width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+	  line-height: unset !important;
+}
+.ready-text-margin {
+	margin-top: 150px !important;
+}
+@media screen and (max-width: 1023px) {
+	.thank-text-wrap {
+		max-width: 100% !important;
+	
+	margin-bottom: 20px !important;
+}
+	.ready-text-margin {
+		margin-top:0px !important;
+	}
+}
+@media screen and (max-width: 639px) {
+.margin-thank-top {
+	margin-top: calc(0px - 6.25rem + 100px) !important;
+}
+	.cal-left-mbl-h {
+		padding-top: 0px !important;
+	}
+	.cal-right-mbl-h {
+		margin-top: -60px !important;
+	}
+}
+@media screen and (max-width: 550px) {
+	.text-hide-mbl {
+		display: none !important;
+	}
+}
+
+@media screen and (max-width:649px) {
+	.cal-left img, .sleevepara {
+    display: none;
+}
+	
+.cal-left p, .cal-left h3 {
+    color: #fff;
+}
+	.cal-left {
+		text-align: center;
+    padding: 40px 0px 5px;
+}
+	h3.chat-head {
+    font-size: 26px!important;
+}
+}
+@media only screen and (max-width: 767px){
+/* 	.slider-frm-sec {
+   
+    padding: 3rem !important;
+} */
+	.thank-br{
+		display: none !important;
+	}
+	
+	/*banner-img-mob css*/
+	/*#form_lead.hero__header {
+    background-image: url(/wp-content/uploads/2023/11/gastric-bg-img-mob-scaled.jpg) !important;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+	#form_lead:before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    min-height: 4%;
+    background-color: #00000033;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}*/
+	#form_lead h1, #form_lead .hero_subtitle, #form_lead .hero_form {
+    z-index: 1;
+}
+#form_lead.hero__header {
+    background-image: linear-gradient(45deg, #000000b8 20%, transparent 83%), url(/wp-content/uploads/2023/11/Gmora-Mobile-Landing-Page-Picture.png) !important;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 29%;
+	    background-blend-mode: multiply;
+}
+	.page-id-3372 .hero_logo_section, .page-id-4121 .hero_logo_section{
+display:none!important;	
+}
+}
+@media screen and (min-width:376px) and (max-width:500px){
+	#form_lead.hero__header{
+		    background-position: 80% 53% !important;	
+	}
+}
+@media screen and (min-width:320px) and (max-width:375px){
+#form_lead.hero__header {
+   background-position-x: 93%;
+	background-position-y: top;
+}
+}
+
+@media screen and (min-width:320px) and (max-width:639px){
+	.footer-form {
+    display: block !important;
+		padding-bottom: 28px;
+}
+}
+
+@media screen and (min-width:640px) and (max-width:767px){
+		.footer-form {
+    margin-left: 52px !important;
+    margin-right: 0px;
+    width: 45% !important;
+}
+ }
+ 
+@media screen and (min-width:768px){
+
+	
+.footer-form #gform_fields_13{
+		grid-column-gap: unset !important;
+	}
+	
+
+	
+.footer-form #gform_fields_13_2{
+		grid-column-gap: 25px; !important;
+	}
+	
+.footer-form #gform_fields_13 .ginput_container_email {
+    margin-left: 5px;
+}
+.footer-form .gf_right_half .ginput_container{
+    margin-left: 5px;		
+	}
+	.footer-form .gf_left_half .ginput_container
+.footer-form #gform_fields_13  .ginput_container_phone {
+    margin-right:5px;
+}
+	.footer-form .gform_fields #field_13_4.gf_right_half {
+    flex-basis: 50% !important;
+}
+}
+
+@media screen and (min-width:768px) and (max-width:1023px){
+	.footer-form {
+    margin-left: 15px !important;
+    margin-right: 0px;
+    width: 45% !important;
+}
+}
+
+@media screen and (min-width:1024px){
+	.footer-form {
+    margin-left: 52px !important;
+    margin-right: 64px;
+    width: 38% !important;
+}
+	.testi_block .swiper-pagination-bullets {
+    display: none;
+}
+}
+
+@media screen and (max-width:1023px) {
+.calendly-wrap {
+    margin-bottom: 50px!important;
+}
+ul.ofp-list {
+    list-style-type: none;
+}
+
+ul.ofp-list li p {
+    position: relative;
+}
+ul.ofp-list li p::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    background: #fff !important;
+    position: absolute;
+    border-radius: 100%;
+    top: 11px;
+    transform: translateX(-20px);
+    color: #fff !important;
+}
+}
+	@media screen and (max-width:639px){
+		ul.ofp-list li p::before {
+    top: 8px !important;
+}
+
+	.page-id-3157 .ppc-home-hero__right {
+			padding-top: 0;
+	}
+
+	.page-id-3157 .ppc-home-hero__right p.gform_description {
+			margin-bottom: 10px !important;
+	}
+	}	
+@media screen and (min-width:640px) {
+
+.calendly-wrap .cal-left {
+    padding-left: 35px;
+    padding-top: 25px;
+    border: 1px solid rgba(26, 26, 26, 0.1);
+}
+.calendly-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+		margin-bottom: 200px;
+		background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 8px 0 rgb(0 0 0/8%);
+    max-width: 800PX;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+	
+	.page-id-3058 .ppc-thankyou__copy.cell, .page-id-1758 .ppc-thankyou__copy.cell {
+    width: 100%!important;
+}
+	.thank-top-sect {
+    max-width: 75%;
+		margin:0 auto;
+		text-align:center;
+}
+	.calendly-wrap > div {
+    width: 50%;
+}
+}
+
+.ginput_container_consent {
+	display: flex;
+	padding: 1rem 0;
+	
+	
+}
+
+.ginput_container_consent .gfield_required {
+	display: none;
+	
+}
+
+.ginput_container_consent .gfield_consent_label {
+	margin-top: -0.5rem;
+	
+}
+
+.gform_wrapper .gfield_consent_label {
+	color: #fff!important;
+	
+	
+}
+
+#gform_wrapper_3 .gform_heading {
+	color: #fff!important;
+	padding-bottom: 2rem!important;
+	
+}
+
+#gform_wrapper_3 .gform_heading small {
+display: block;
+	
+}
+
+#gform_1 .gfield_consent_label {
+	    color: #464646!important;
+	
+	
+}
+
+.timeline .box .box-content .copy {
+    font-size: 0.86rem;
+    line-height: 2.2;
+}
+
+.timeline {
+	padding-bottom:12rem;
+}
+.gchoice_7_9_1 {
+	display: flex;
+	color:#fff;
+	margin-top:1rem;
+}
+
+#label_7_9_1 {
+	margin-left: 0.8rem;
+	margin-top: -0.5rem;
+	color:#fff!important;
+	
+}
+
+#label_7_9_0 {
+	color:#fff!important;
+	
+}
+
+.test-form {
+	padding-top: 1rem;
+	
+}
+
+.reduced-title {
+	font-size: 40px;
+  font-weight: bold;
+  color: #ffffff;
+	
+}
+
+.select-choice select {
+background: url(https://cdn1.iconfinder.com/data/icons/cc_mono_icon_set/blacks/16x16/br_down.png) no-repeat right #ddd!important;
+    background-origin: content-box!important;
+    background-position: right -1rem center!important;
+    background-repeat: no-repeat!important;
+    background-size: 9px 6px!important;
+    padding-right: 1.5rem!important;
+    -webkit-transition: border-color 0.25s ease-in-out,-webkit-box-shadow 0.5s!important;
+    transition: border-color 0.25s ease-in-out,-webkit-box-shadow 0.5s!important;
+    transition: box-shadow 0.5s,border-color 0.25s ease-in-out!important;
+    transition: box-shadow 0.5s,border-color 0.25s ease-in-out,-webkit-box-shadow 0.5s!important;
+}
+	
+.white-text {
+	color:#fff;
+	margin-bottom:20px;
+	font-size: 14px;
+	
+}
+.white-text span {
+	font-size: 16px;
+	font-weight: bold;
+	
+}
+
+
+.patient-container {
+	background: #FFFFFF;
+box-shadow: 2px 2px 11px 0 rgba(0,0,0,0.12);
+border-radius: 4px;
+	padding: 40px;
+	margin-top: 50px;
+}
+
+.patient-content h3:after {
+	
+	display: none;
+	
+	
+}
+
+
+.patient-container:last-of-type {
+	margin-bottom: 50px;
+	
+}
+
+
+@media screen and (min-width: 600px) {
+	
+	.patient-container {
+		display: flex;
+		
+	}
+	
+	.patient-col {
+		width: 40%;
+		margin-right: 40px;
+		
+	}
+	
+}
+
+.patient-cta {
+	margin-top:80px;
+	text-align: center;
+	
+}
+
+.patient-content {
+	width: 100%;
+	
+}
+
+.patient-cta h2 {
+	margin-bottom: 40px;
+	
+}
+
+.disclaimer {
+	font-size: 12px;
+	padding-bottom: 30px;
+	display: block;
+	
+}
+
+.gastic-video  { 
+padding-bottom: 40px;
+	max-width: 640px;
+	margin: 0 auto;
+}
+
+@media screen and (max-width: 640px) {
+
+.gastic-video iframe { 
+width: 100%;
+
+}
+	
+}
+
+.procedure__content, .home-difference__content {
+	color:#fff;
+	
+}
+
+.home-dr-review .cell.facilities {
+	
+	
+	min-height: 37.875rem;
+}
+
+.dark-text .ginput_container_consent label {
+    color: #464646!important;
+}
+.ppc-form-ty .gform_confirmation_message .ty-confirm-msg h2{
+	    color: #fed498 !important;
+    font-size: 2.375rem;
+    line-height: 2.75rem;
+}
+.ppc-form-ty .gform_confirmation_message p{
+	color: #fff !important;
+    font-family: "Montserrat",Helvetica,Roboto,Arial,sans-serif;
+    font-size: 1.1875rem !important;
+    font-weight: 500;
+    line-height: 2.75rem;
+    margin-top:0px;
+}
+.ppc-form-ty .gform_confirmation_message{
+	background-color:transparent !important;
+	border:none ;
+	padding:0px ;
+}
+
+@media only screen and (min-width:1025px){
+.page-id-3012.page-template-page-ppc-thankyou .ppc-thankyou__copy{
+    width: 100%;
+}
+
+.page-id-3012.page-template-page-ppc-thankyou .ppc-thankyou__copy > :is(h1, p){
+    width: 48%;
+}
+}
+.page-id-3012 .site-hero.overlay_none, .page-id-3058 .site-hero.overlay_none {
+    display: none;
+}
+
+.simplebar-mask {
+    display: none!important;
+}
+
+.cal-left img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+}
+
+.sleevepara {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 700;
+    color: rgba(26, 26, 26, 0.61);
+    margin-bottom: 0px;
+}
+
+.chat-head {
+    font-size: 28px;
+    line-height: 32px;
+    color: rgb(26, 26, 26);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+		ul.ofp-list li p{
+			margin-bottom:5px !important;
+			margin-top:0px !important;
+		}
+/* Thank You booking consirmation page css Start */
+.page-id-3195 section.site-hero {
+    display: none;
+}
+.page-id-3195 section.ppc-thankyou .grid-x.grid-padding-x {
+    margin: 0px !important;
+    width: 100%;
+}
+
+.page-id-3195 section.ppc-thankyou .ppc-thankyou__copy {
+    width: 100% !important;
+    text-align: center;
+}
+/* Thank You booking consirmation page css End */
+
+
+/* New Contact Form CSS */
+@media only screen and (min-width:640px) and (max-width:700px){
+		.page-template-contact-page .form-section__container {
+			padding-left: 30px;
+			padding-right: 30px;
+	}
+}
+@media only screen and (max-width:639px){
+	.weight-toggle .gfield_radio {
+			flex-wrap: wrap;
+	}
+}
+.weight-toggle label.gfield_label {
+    display: none;
+}
+.weight-toggle .gfield_radio {
+    display: flex !important;
+    padding-top: 5px;
+}
+.contact-frm li#field_10_24 {
+    display: inline-flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    width: 100%;
+    flex-direction: column;
+}
+.weight-toggle .gchoice{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.weight-toggle .gchoice input {
+    margin-bottom: 0px !important;
+}
+.contact-frm li#field_10_24 .ginput_container {
+    width: 100%;
+}
+.contact-frm li#field_10_24  label{
+	display:none;
+}
+.contact-frm textarea {
+    min-height: 50px;
+    height:80px;
+    resize: vertical;
+}
+/* New Contact Form CSS Ends*/
+
+/* Weight loss landing page css */
+:is(.page-id-3372, .page-id-4121) :is(header nav, div.hide-for-large) {
+    display: none;
+}
+
+@media only screen and (min-width:1200px){
+	:is(#hear_patient_review, #why_sleeve_review) .cell:first-child {
+    left: calc((100% - 1170px)/ 2);
+    max-width: 600px;
+}
+}
+@media only screen and (max-width:914px) and (min-width:768px){
+	.surgical_team .member-2 .cell:first-child{
+		margin-top: 63% !important;	
+	}
+}
+@media only screen and (min-width:768px){
+#form_lead.hero__header	{
+		background: linear-gradient(45deg, #000000b8 20%, transparent 83%), url(http://sleeveclinic.ca/wp-content/uploads/2023/11/herobannerImage-LP.jpg) !important;
+    background-blend-mode: multiply;
+	background-repeat:no-repeat !important;
+background-size:cover !important;
+background-position: center !important;
+	}
+	.surgical_team .member-2 .cell:last-child:before{		
+    height: 54%;
+	}
+	 .surgical_team .member-2 .cell:first-child{
+		margin-top: 48%;
+	}
+	.reviews_section .swiper-pagination {
+			bottom: 25px !important;
+			width:55% !important;
+			right: 0;
+			text-align: left !important;
+			left: unset !important;
+	}
+	.state_of_art_content .grid-container {
+			display: flex;
+			align-items:flex-end;
+				position: relative;
+	}
+
+	.state_of_art_content img {
+			width: 50%;
+			position: absolute;
+			right: 0;
+			bottom: 70px;
+	}
+	.state_of_art_content p {
+			padding: 56px 15% 58px 71px;
+			border-bottom: 2px solid #C29964;
+			border-left: 2px solid #C29964;
+			width: 60%;
+			position: relative;
+	}
+	.state_of_art_content p:before {
+			width: 2px;
+			height: 30px;
+			background-color: #C29964;
+			position: absolute;
+			content: "";
+			right: 0;
+			bottom: 0;
+	}
+	.state_of_art_content {
+			padding-bottom: 100px;
+	}
+	.state_of_art_title {
+			background-color: #F7F7F7;
+			padding: 100px 0;
+	}
+	.successful_surgery_block_section {
+			padding: 100px 0px;
+	}
+	.rate-logo {
+			max-width: 120px;
+			padding-top: 8px;
+	}
+
+	.member_block h3 {
+			margin-bottom: 0;
+			line-height: 1.2;
+	}
+	.hero__header {
+			margin-top: 120px; 
+	}
+	.personal_stories h3 {
+			font-size: 40px;
+	}
+	.weightloss-frm .gfield {
+			margin: 0px !important;
+	}
+	.hero__header >.grid-container >div{
+		margin-left:0px;
+		margin-right:0px;
+	}
+	.weightloss-frm .gform_fields {
+			display: grid;
+			grid-template-columns: 2fr, 1fr, 1fr, 1fr;
+			-ms-grid-columns: (1fr 2%) [12];
+			grid-row-gap: 0;
+			display: grid;
+			grid-template-columns: repeat(2,1fr);
+			grid-template-rows: repeat(auto-fill,auto);
+			width: 100%;
+			grid-column-gap: 58px;
+	}
+	.weightloss-frm :is(fieldset#field_11_1 ,div#field_11_5 , div#field_11_6, fieldset#field_11_7, div#field_11_10, , div#field_11_13, , div#field_11_14) {
+			grid-column: 1/-1;
+	}
+	.weightloss-frm fieldset#field_11_1 div#input_11_1 {
+			display: grid;
+			grid-template-columns: repeat(2,1fr);
+			grid-column-gap: 10%;
+	}
+	.weightloss-frm :is(div#field_11_3 , div#field_11_4, div#field_11_11, div#field_11_12) {
+			grid-column: span 1;
+	}
+	.hero__header {
+    padding: 118px 0px;
+	}
+	.hero__header h1 {
+    font-size: 60px;
+    line-height: 1.1;
+	}
+	.hero__header p.hero_subtitle {
+    padding-bottom: 35px;
+	  margin-left:50px;
+	}
+	.hero__header .hero_form {
+    padding: 30px 33px;
+	}
+	.logos__section {
+    padding:  64px 0;
+	}
+	.reasons__section .cell {
+    padding-bottom: 69px;
+	}
+	.reasons__section, .timeline_section {
+			padding: 125px 0px;
+	}
+		.faqs_section {
+			padding: 105px 0px 120px;
+	}
+	.reasons__section .cell h2 {
+		font-size: 42px;
+	}
+	.hearhead__section h3 {
+			font-size: 51px;
+			line-height: 1.2;
+			max-width: 836px;
+	}
+	.surgical_team .team__description > h3 {
+			font-size: 51px;
+			line-height: 1.1;
+			padding-bottom: 26px;
+	}
+	.dieting_section h2, .inspiring_stories h2,.timeline_section .timeline_title, .surgery_section .surgery_title ,.faqs_section h3, .successful_surgery_block_section h2, .surgical_team #member__dets > h3, .state_of_art_title h2 {
+		 font-size: 51px;
+			line-height: 1.2;
+	}
+	.state_of_art_title h2{
+		max-width:585px;
+	}
+	.personal_stories .personal_cont {
+			bottom: 13%;
+			right: 10%;
+	}
+	.dieting_section {
+		padding: 120px 0;
+	}
+	.reasons__section h3 span {
+			font-size: 93px;
+			line-height: 86px;
+	}
+	.hearhead__section {
+    padding-bottom: 90px;
+    padding-left: 21.5%;
+		padding-top:120px;
+	}
+	.hearhead__section p {
+			padding-left: 6%;
+	}
+	.surgical_team {
+    padding-top: 120px;
+		padding-bottom:30px;
+	}
+	.surgical_team .team__description {
+    padding-left: 10.5%;
+	  padding-bottom: 90px;
+	}
+	.surgical_team #member__dets > h3{
+		 padding-left: 10.5%;
+	   padding-bottom: 50px;
+	}
+	.surgical_team .team_det {
+    padding-left: 6%;
+	}
+		.surgical_team .member-1 .cell:last-child:after{
+		content:"";
+		display:block;
+		position: absolute;
+		width: 8%;
+		height: 1px;
+		left: 0px;
+		background-color:#C29964;
+		bottom:0px;
+	}
+	.surgical_team .member-1 .cell:last-child:before{
+		content:"";
+		display:block;
+		position: absolute;
+		width: 2px;
+		height: 43%;
+		right: 0px;
+		background-color:#C29964;
+		top:0px;
+	}
+	.surgical_team :is(.member-1 .cell:last-child, .member-2 .cell:last-child) {
+		position: absolute;
+	}
+	:is(.member-1, .member-2) .cell:last-child {
+			width: 62%;
+			padding-top: 52px;
+		padding-bottom:32px;
+	}
+.member-2 .cell:last-child {
+    padding-left: 10%;
+    padding-right: 98px;
+}
+	.member-1 .cell:last-child {
+   padding-left: 6.7%;
+   	padding-right: 53px;
+}
+ .member-2 .cell:last-child {
+			padding-left: 6.7%;                         padding-right: 36px;
+	}
+	.member-1 > .cell:first-child {
+			width: 40%;
+	}
+	.surgical_team .member-2 .cell:last-child:after{
+		content:"";
+		display:block;
+		position: absolute;
+		width: 8%;
+		height: 2px;
+		right: 0px;
+		background-color:#C29964;
+		bottom:0px;
+	}
+	.surgical_team .member-2 .cell:last-child:before{
+		content:"";
+		display:block;
+		position: absolute;
+		width: 2px;
+/* 		height: 26%; */
+		left: 0px;
+		background-color:#C29964;
+		top:0px;
+	}
+	.member-1 .cell:last-child {
+			border-top: 2px solid #C29964;
+			border-left: 2px solid #C29964;   
+	}
+	.member-2 .cell:last-child {
+			border-top: 2px solid #C29964;
+			border-right: 2px solid #C29964;   
+	}
+	.surgical_team :is(.member-1, .member-2){
+		padding-bottom:100px;
+		position: relative;
+	}
+	#why_sleeve_review h3 {
+			font-size: 24px;
+			text-align: right;
+	}
+	.dieting_section h2 {
+			padding-bottom: 40px;
+	}
+	.dieting_section  a.solid-btn {
+			margin-top: 40px;
+	}
+	.inspiring_stories {
+			padding: 120px 0 40px;
+	}
+	.inspiring_stories .inspiring_subtitle {
+			padding-left: 8.5%;
+	}
+	.testimonial-swiper .grid-x.grid-padding-x {
+	width:100%;
+	}
+	.testi_block .cell:last-child {
+			padding-left: 0;
+	}
+	.surgery_section {
+			padding: 120px 0;
+	}
+	.surgery_section .surgery_subtitle {
+			padding-bottom: 70px;
+	}
+	.faqs_section h3 {
+		padding-bottom: 40px;
+	}
+	.faqs_section .faq__question{
+					font-size:18px;
+	}
+	.comment_section {
+			padding: 92px 0px 90px;
+	}
+	.comment_section p.comment-content {
+			font-size: 32px;
+			padding-bottom: 40px;
+	}
+	.timeline_section .container.left .content :is(h3,p) {
+			text-align: right;
+	}
+	.timeline_section .container {
+		padding: 15px 30px;
+		width: 50%;
+	}
+	.timeline-btn{
+		padding-top:50px;
+	}
+	.timeline_section .grid-container > :is(p.time_subhead, h3.timeline_title , .timeline_subtitle) {
+    padding-left: 17.5%;
+	}
+	.timeline_section h3.timeline_title {
+			padding-bottom: 30px;
+	}
+	.testi_block a.transparent-btn {
+			margin-top: 40px;
+	}
+	.testi_block .cell:first-child {
+			padding: 49px 49px 49px 6.5%;
+	}
+	.weight_review .play-vid-icon{
+		display:none;
+	}
+	.weightloss-frm input[type=submit], .weightloss-frm input[type=button] {
+			border-radius: 22px !important;
+	}
+	.dieting_section  .diet_cont {
+			max-width: 510px;
+	}
+	.weight_review .review__review {
+			max-width: 440px;
+	}
+}
+@media only screen and (max-width:399px) {
+	.rate-logo {
+			width: 120px !important;
+			padding-bottom:20px;
+	}
+}
+@media only screen and (max-width:944px)  and (min-width:768px){
+	.surgical_team .member-1 .cell:last-child:before{
+		height: 45% !important;
+	}
+	.surgical_team .member-1 .cell:first-child{
+		    margin-top: 42% !important;
+	}
+		.surgical_team :is(.member-1 .cell:first-child, .member-2 .cell:first-child) {max-width: calc(100% - 60px) !important;}
+
+	:is(.member-1, .member-2) .cell:last-child {
+			padding-left: 30px  !important;
+			padding-top: 30px  !important;
+	}
+
+	.surgical_team .member-1 .cell:last-child:before {
+/* 			height: 25%  !important; */
+	}
+
+	.surgical_team .member-2 .cell:last-child:before {
+/* 			height: 29%  !important; */
+	}
+	 .surgical_team .member-2 .cell:last-child:before{
+		height: 51% !important;
+	}
+}
+@media only screen and (min-width:1024px){
+	.testi_block .cell:first-child {
+			flex-basis: 36%;
+			flex-grow: 1;
+	}	
+	.testi_block .cell:last-child {
+		flex-basis:44%;
+	}
+	.testimonial-swiper .grid-x.grid-padding-x {
+			flex-wrap: nowrap;
+	}
+	.testi_block .cell:last-child {
+			transform: translateY(-40px);
+	}
+	.personal_stories h3 {
+			font-size: 40px;
+	}
+	.personal_stories h2 {
+			font-size: 70px;
+	}
+}
+@media only screen and (max-width:1023px)  {
+		.testi_block .cell:last-child {
+			order: -1;
+	}
+	.testimonials .swiper-button-next, .testimonials .swiper-button-prev {
+			left: 49% !important;
+			transform: translateX(-49%);
+	}
+	.testimonials .swiper-button-next {
+			left: calc(50% + 20px) !important;
+	}
+	.testi_block .cell:first-child {
+	    flex-basis: fit-content;
+	}
+/* 	.testimonials .swiper-pagination{
+		display:none;
+	} */
+	.testi_block .swiper-button-prev, .testimonials .swiper-button-next {
+    display: none;
+}
+	.testi_block .swiper-pagination-bullet {
+    background-color: transparent;
+    border: 1px solid #C29964;
+    opacity: 1;
+    width: 15px;
+    height: 15px;
+}
+	.testi_block .swiper-pagination-bullet.swiper-pagination-bullet-active {
+    background-color: #C29964;
+}
+
+.testi_block .testimonial-swiper {
+    background-color: #1B1B1D;
+    padding-bottom: 20px;
+}
+	.testimonials .swiper-pagination {
+    bottom: 25px!important;
+}
+}
+
+
+@media only screen and (max-width:1023px)  and (min-width:768px){
+	.weight_review .cell,.dieting_section .cell {
+			width: 50%;
+	}
+	.weight_review img.headshot {
+    object-position: bottom;
+	}
+	:is(#hear_patient_review, #why_sleeve_review) .cell:first-child {
+			padding-right: 35px;
+	}
+	.personal_stories h2 {
+			font-size: 50px;
+	}
+	.personal_stories h3 {
+			font-size: 32px;
+	}
+	.state_of_art_content p {
+    padding: 30px 12% 35px 30px !important;
+	}
+}
+@media only screen and (max-width:1024px)  and (min-width:768px){
+	.reasons__section .cell {
+			width: 50%;
+	}
+	.successful_surgery_block_section {
+			padding: 100px 10px !important;
+	}
+	#weight_loss_review a.transparent-btn, .dieting_section a.solid-btn, .testi_block a.transparent-btn {
+			border-radius: 50px !important;
+	}
+}
+@media only screen and (max-width:772px)  and (min-width:768px){
+	.reasons__section .cell h3 {
+    font-size: 31px;
+}
+}
+@media only screen and (max-width:767px){
+	.surgical_team .member-2 .cell:first-child{
+		margin-top:14%;
+	}
+	.state_of_art_title h2 {
+			padding-bottom: 15px;
+	}
+	.state_of_art_content .grid-container {
+			display: flex;
+			flex-direction: column-reverse;
+	}
+	.state_of_art_content p {
+			padding: 30px 25px ;
+			border-bottom: 2px solid #C29964;
+			border-left: 2px solid #C29964;
+			border-right: 2px solid #C29964;
+	}
+	.state_of_art_section {
+			padding: 0px 10px 50px;
+	}
+	.reviews_section {
+			padding: 70px 10px 10px;
+	}
+	.reviews_section  .grid-x.grid-padding-x {
+			flex-direction: column-reverse !important;
+	}
+	.reviews_section .reviews_block {
+			padding: 35px 30px 10px !important;
+	}
+	.reviews_section .review_img {
+			padding-bottom: 20px;
+	}	
+	.reviews_section .grid-x.grid-padding-x {
+			flex-direction: column-reverse;
+	}
+	.rate-logo {
+			width: 33%;
+			display: flex;
+			justify-content: flex-end;
+			align-items: flex-start;
+			padding-top: 5px;
+	}
+	.surgical_team .member-1 .cell:first-child{
+		margin-top:5% !important;
+	}
+	.surgical_team div#member__dets {
+			padding-top: 45px;
+	}
+	.successful_surgery_block_section {
+			padding: 68px 20px 55px;
+	}
+	.weightloss-frm input:not([type="submit"])::placeholder, .weightloss-frm select::placeholder {
+			font-size: 15px !important;
+	}
+	.surgery_section .cell {
+			width: 100%;
+	}
+	#hear_patient_review .transparent-btn {
+			padding-top: 10px;
+	}
+	.weight_review img.headshot{
+		object-position: center;
+	}
+	.play-vid-icon {
+			position: absolute;
+			top: -40px;
+			width: 80px;
+			height: 80px;
+			left: 50%;
+			transform: translateX(-50%);
+		z-index:3;
+	}
+	.weight_review .play_icon{
+		display:none;
+	}
+	.testi_block a.transparent-btn {
+			margin-top: 20px;
+	}
+	.testi_block .cell:first-child {
+			padding: 49px 20px 49px 20px;
+	}
+	a.solid-btn,.transparent-btn a,a.transparent-btn {
+			text-align: center;
+		border-radius:50px !important;
+	}
+	.weightloss-frm input[type=submit], .weightloss-frm input[type=button]{
+		border-radius:50px !important;
+	}
+	.timeline_section h3.timeline_title {
+			padding-bottom: 15px;
+	}
+	.timeline-btn{
+		padding-top:10px;
+	}
+	.timeline_section .whole_steps .step {
+			left: 0;
+			right: unset !important;
+			transform: translate(0%, -50%) !important;
+	}
+	.timeline_section .container {
+			padding-left: 120px !important;
+			padding-right: 0 !important;
+			left: 0 !important;
+			margin-bottom: 40px;
+	}
+	.timeline_section .container::before {
+			left: 40px !important;
+			right: unset;
+	}
+	.timeline_section .container .content {
+			border-image: linear-gradient(to right, #C29964 11%, transparent 4%) 1 !important;
+			padding: 30px 0px 20px 20px !important;
+	}
+	.comment_section a.solid-btn.white-btn {
+			margin-top: 20px !important;
+	}
+	.comment_section p.comment-content {
+			font-size: 24px;
+	}
+	.comment_section {
+			padding: 55px 10px 70px;
+	}
+	.faqs_section h3 {
+		padding-bottom: 10px;
+	}
+	.surgery_section img{
+		width:130px !important;
+	}
+	.surgery_section .surgery_subtitle {
+			padding-bottom: 45px;
+	}
+	.surgery_section .cell {
+			margin: 0 auto;
+			padding-bottom: 40px;
+	}
+	.surgery_section .surgery_cta {
+			padding-top: 0px !important;
+	}
+	.surgery_section {
+			padding: 60px 10px 55px;
+	}
+	.testimonials {
+			padding: 0px 10px;
+	}
+	.inspiring_stories {
+    padding: 60px 10px 40px;
+	}
+	.surgical_team .member_block .cell {
+			width: 100%;
+	}
+	.surgical_team .member_block > div {
+			flex-direction: column;
+	}
+	.surgical_team :is(.member-1 .cell:last-child, .member-2 .cell:last-child) {
+			position: relative;
+	}
+	.surgical_team :is(.member-1 .cell:first-child, .member-2 .cell:first-child) {
+			display: flex;
+			justify-content: center;
+	}
+	.surgical_team .member_block .cell:last-child {
+			border: 2px solid #C29964;
+			border-top: 0;
+		padding: 30px 25px;
+	}
+		.surgical_team .member-1 {
+			padding-bottom: 35px;
+	}
+
+	.surgical_team .member-2 {
+			padding-bottom: 0;
+	}
+	.surgical_team {
+			padding: 60px 10px 70px;
+	}
+	.surgical_team  .team_det {
+    padding-top: 20px;
+	}
+		.hearhead__section h3,.weight_review h2, .hero__header h2, #weight_loss_review h3 {
+			font-size: 28px;
+			line-height: 1.2;
+	}
+	.surgical_team .team__description > h3 {
+			font-size: 28px;
+			line-height: 1.1;
+/* 			padding-bottom: 26px; */
+	}
+	.dieting_section h2, .inspiring_stories h2,.timeline_section .timeline_title, .surgery_section .surgery_title ,.faqs_section h3,.successful_surgery_block_section h2, .surgical_team #member__dets > h3, .state_of_art_title h2{
+		 font-size: 28px;
+			line-height: 1.2;
+	}
+	.reasons__section h3 {
+			padding-left: 40px !important;
+	}
+	.reasons__section h3 span {
+			font-size: 38px;
+			line-height: 34px;
+	}
+	.hero__header {
+		padding:155px 10px 70px;
+	}
+	.hero__header h1{
+		font-size:32px;
+		line-height: 1.2;
+	}
+	.hero__header p.hero_subtitle {
+    padding-bottom: 15px;
+	}
+		.hero__header .hero_form {
+    padding: 30px 20px;
+			width:100%;
+	}
+	.weightloss-frm input[type=submit] {
+    white-space: unset;
+	}
+	.logos__section .cell {
+    padding: 20px 0;
+		width:100%;
+	}
+		.logos__section {
+    padding:  50px 0;
+	}
+	.reasons__section .cell {
+    width: 100%;
+    padding-bottom: 25px;
+	}
+	.reasons__section, .timeline_section, .faqs_section {
+			padding: 55px 10px 65px;
+	}
+	.personal_stories .personal_cont {
+    bottom: 0;
+    right: 10px;
+	}
+	.personal_stories h3 {
+			font-size: 32px;
+	}
+	.personal_stories h2 {
+			font-size: 40px;
+	}
+	.dieting_section {
+		padding: 70px 10px 55px;
+	}
+	.dieting_section .cell:last-child {
+			order: -1;
+			padding-bottom: 40px;
+	}
+	.dieting_section a.solid-btn {
+			margin-top: 20px;
+	}
+	.dieting_section h2 {
+			padding-bottom: 20px;
+	}
+	#weight_loss_review .cell:last-child, #why_sleeve_review .cell:first-child {
+			padding: 60px 20px 55px !important;
+	}
+	#hear_patient_review  .cell:first-child {
+			padding: 60px 20px 70px !important;
+	}
+		:is(#hear_patient_review, #why_sleeve_review) .cell:last-child {
+			order: -1;
+	}
+	.hearhead__section {
+			padding: 60px 10px 55px;
+	}
+}
+@media only screen and (min-width:376px){
+	.timeline_section .step {
+    width: 83px;
+    height: 83px;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 2px;
+	}
+.weightloss-frm input[type=submit], .weightloss-frm .gform_page_footer input[type=button] {
+		 font-size: 16px !important;
+	}
+}
+@media only screen and (max-width:540px){
+	.personal_stories h3 {
+			font-size: 20px;
+	}
+	.personal_stories h2 {
+			font-size: 24px;
+	}
+}
+@media only screen and (max-width:500px){
+	.reasons__section h3 span{
+		line-height:43px !important;
+	}
+}
+@media only screen and (max-width:375px){
+	a.solid-btn, .transparent-btn a, a.transparent-btn {
+			font-size: 14px;
+	}
+	.timeline_section .container{
+		padding-left: 80px !important;
+	}
+	.timeline_section .container::before{
+			left: 0px !important;
+	}
+	.timeline_section .step {
+			width: 60px !important;
+			height: 60px !important;
+			font-size: 14px !important;
+			line-height: 20px !important;
+	}
+	.timeline_section span.step-num {
+			font-size: 18px !important;
+	}
+}
+@media only screen and (min-width:938px){
+	.hero__header .hero_logo_section {
+			position: absolute;
+			bottom: 0;
+			left: 20px;
+		  margin: 0 auto;
+  	  margin-left: calc(576px);
+   	 max-width: 320px;
+	}
+}
+@media only screen and (max-width:937px){
+	.hero__header .hero_logo_section{
+		padding-top:30px;
+	}	
+}
+span.bold-txt {
+    font-weight: 700;
+}
+.hero__header >.grid-container >div{
+	margin-left:0px !important;
+	margin-right:0px !important;
+}
+.weightloss-frm :is( input:not([type="submit"]), select) {
+     background-color: transparent !important;
+     color: rgb(0 0 0 / 50%) !important;
+     border: 0px !important;
+     border-bottom: 2px solid #C29964 !important;
+     padding-left: 0px;
+}
+.weightloss-frm  select{
+	background-image: url(/wp-content/uploads/2023/09/selectdropdown.svg) !important;
+    background-repeat: no-repeat !important;
+    background-position: calc(100% - 5px) 50% !important;
+}
+.weightloss-frm select option {
+	color: rgba(0,0,0,87%);
+}
+.weightloss-frm .gfield_label {
+    display: none;
+}
+:is(.page-id-3372,.page-id-4121) header#masthead {
+    background-image: linear-gradient(128deg, #1F1F21 12.38%, #121213 91.39%);
+}
+.hero__header {
+    background-repeat: no-repeat;
+    background-size: cover !important;
+	background-position:center;
+}
+.hero__header >.grid-container >div > :is(h1, p) {
+    max-width: 591px;
+}
+.hero__header >.grid-container >div {
+    max-width: 100%;
+		flex-direction: column;
+    align-items: flex-start;
+	  position: relative;
+} 
+.hero__header >.grid-container >div > :is(h1,p){
+    color: #fff;
+}
+.hero__header .hero_form {
+    background-color: #fff;
+}
+.hero__header p.hero_subtitle {
+    max-width: 272px;
+    padding-top: 10px;
+}
+.page-id-4121 .hero__header p.hero_subtitle {
+    max-width: 380px;
+}
+.hero_form p.small-txt {
+    font-size: 12px;
+    line-height: 20px;
+    padding-top: 20px;
+}
+.hero_form {
+    max-width: 573px;
+}
+.weightloss-frm input[type=submit] {
+    background-color: #C29964 !important;
+    background-image: none !important;
+    color: #fff !important;
+	  border: 1px solid #C29964 !important;
+	   width: 100%;
+	    margin-top: 20px;
+}
+.weightloss-frm input[type=submit]:hover {
+    color: #C29964 !important;
+    background-color: transparent !important;
+}
+.weightloss-frm .gform_footer{
+    padding-top:25px;
+}
+.weightloss-frm .gform_footer:after {
+    content: none;
+}
+.weightloss-frm input:not([type="submit"])::placeholder, .weightloss-frm select::placeholder {
+    color: #000000DE !important;
+    opacity: .5;
+}
+.weightloss-frm_wrapper p.gform_required_legend {
+    display: none;
+}
+.logos__section .grid-container > div {
+    align-items: center;
+}
+.logos__section .cell {display: flex;justify-content: center;}
+.weight_review {
+    background-color: #1B1B1D;
+}
+.weight_review :is(h2,h3,p) {
+    color: #FFFFFFDE !important
+}
+#weight_loss_review .cell:last-child {
+    padding-left: 6%;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    align-items: center;
+}
+.weight_review img.headshot {
+    position: relative;
+}
+.weight_review  h3 {
+    padding-bottom: 19px;
+}
+.weight_review .transparent-btn  {
+    margin-top: 20px;
+}
+ a.transparent-btn , .transparent-btn a {
+    display: inline-block;
+    border: 1px solid #C29964;
+    padding: 10px 20px 9px;
+    border-radius: 30px;
+    color: #fff;
+    font-weight: 700;
+}
+ a.transparent-btn:hover, .transparent-btn a:hover {
+    background-color: #C29964 !important;
+}
+.reasons__section h3 span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #C29964;
+}
+.reasons__section h3 {
+    position: relative;
+    padding-left: 65px;
+    padding-bottom: 12px;
+}
+a.solid-btn {
+    background-color: #C29964;
+    color: #fff;
+    border-radius: 29px;
+    padding: 11px 29px 9px;
+    font-weight: 700;
+    border: 1px solid #C29964;
+		display:inline-block;
+}
+.reason_cta {
+    display: flex;
+    justify-content: center;
+}
+a.solid-btn:hover {
+    background-color: transparent;
+    color: #C29964;
+}
+.hearhead__section p {
+    font-weight: 700;
+}
+:is(#hear_patient_review, #why_sleeve_review) .cell:last-child {
+    padding-right: 0px;
+	    padding-left: 0px;
+    margin-left: auto;
+}
+#weight_loss_review .cell:first-child {
+    padding-left: 0px;
+	padding-right:0;
+}
+:is(#hear_patient_review, #why_sleeve_review) .cell:first-child {
+    display: flex;
+    align-items: center;
+    padding-top: 40px ;
+	 padding-bottom: 40px;
+}
+.weight_review p.review-name {
+    font-size: 20px;
+    color: #C29964 !important;
+    margin-bottom: 0;
+}
+.weight_review p.review-loc {
+    font-size: 12px;
+    padding-bottom: 10px;
+}
+.surgical_team .team__description > p {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.page-id-4121 .surgical_team .team_det p {
+    max-width: 542px;
+}
+/* .member_block {
+    padding-left: 8.5%;
+} */
+.member_block .member-1 {
+    flex-direction: row-reverse;
+}
+.surgical_team .member-1 .cell:first-child{
+   text-align:right;
+   /* margin-top:22%; */
+  margin-left:auto;
+}
+.surgical_team :is(.member-1 .cell:first-child, .member-2 .cell:first-child) {
+   max-width:866px;
+   width:100%;
+   background-color:#E8D9C5;
+}
+ .surgical_team .member-1 .cell:first-child {
+   margin-top:31%;
+}
+.page-id-4121 .surgical_team .member-1 .cell:first-child {
+/*    margin-top:22%; */
+}
+.surgical_team .member-2 .cell:first-child {
+/*    margin-top:14%; */
+}
+.surgical_team .member-1 .cell:first-child img{
+  margin-top:-3%;
+}
+.surgical_team .member-2 .cell:first-child{
+  padding-left:6%;
+  margin-right: auto !important;
+}
+.surgical_team .member-2 .cell:first-child img{
+  margin-top:-13%;
+}
+.surgical_team :is(.member-1 .cell:first-child img, .member-2 .cell:first-child img){
+   object-fit:contain;
+}
+.surgical_team :is(.member-1 .cell:last-child, .member-2 .cell:last-child) {
+  background-color:#FFFFFF;
+}
+.surgical_team .member-1 .cell:last-child {
+  left: 0px;
+}
+.surgical_team .member-2 .cell:last-child {
+  right: 0px;
+}
+.surgical_team {
+    position: relative;
+    max-width:964px;
+    margin:0 auto;
+}
+.surgical_team .member-2 .cell:last-child {
+  right: 0px;
+}
+.personal_stories img.personal_img {
+    object-fit: contain;
+    width: 100%;
+}
+.dieting_section .cell {
+    align-items: center;
+    display: flex;
+}
+.inspiring_stories h2 {
+    max-width: 520px;
+    padding-bottom: 15px;
+}
+.inspiring_stories .inspiring_subtitle p {
+    max-width: 500px;
+}
+.testi_block .cell:first-child {
+    background-color: #1B1B1D;
+/* 	width:43%; */
+	display:flex;
+	align-items:center;
+}
+.testi_block .testi_cont p {
+    color: #FFFFFFDE;
+}
+.testi_block .cell:last-child {
+    padding-left: 0;
+	padding-right:0;
+}
+.testi_block p.testi-name {
+    color: #C29964;
+    font-size: 22px;
+}
+.timeline_section p.time_subhead {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.timeline_section .timeline_subtitle {
+    max-width: 789px;
+}
+.timeline_section .step {
+    background-color: #C29964;
+    display: inline-flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    text-transform: uppercase;
+	flex-direction: column;
+    font-weight: 600;
+}
+.timeline_section .whole_steps .step {
+    position:absolute;
+    z-index:1;
+    top: 50%;
+}
+.timeline_section .step br {
+    display: none;
+}
+.timeline_section span.step-num {
+    font-size: 27px;
+    font-weight: 600;
+}
+.timeline_section .whole_steps{
+    position:relative;
+}
+.timeline_section .container {
+  position: relative;
+}
+.timeline_section .container.left {
+  left: 0;
+  padding-right: 80px;
+}
+.timeline_section .container.right {
+  left: 50%;
+}
+.timeline_section .container.left .step{
+    right:0;
+    transform: translate(50%,-50%);
+}
+.timeline_section .container.right .step{
+    left:0;
+    transform: translate(-50%,-50%);
+}
+
+.timeline_section .container .content {border-style: solid;border-width: 1px;}
+
+.timeline_section .container::before {
+    content: "";
+    position: absolute;
+    width: 80px;
+    height: 1px;
+    background-color: #C29964;
+    top: 50%;
+}
+.timeline_section .container.left::before {
+    right: 0;
+}
+.timeline_section .container.right::before {
+    left: 0;
+}
+.timeline_section .container.right {
+    display: flex;
+    justify-content: flex-end;
+    padding-left: 80px;
+}
+.timeline_section .container.left .content {
+    padding: 40px 30px 30px 0;
+    border-image: linear-gradient(to left, #C29964 11%, transparent 4%) 1;
+}
+.timeline_section .timeline_whole_content {
+    padding-top: 50px;
+}
+.timeline_section .timeline_whole_content whole_steps {
+		max-width: 1100px;
+    margin: 0 auto;
+}
+.timeline_section .container.right .content {
+    padding-left: 40px;
+}
+.timeline_section .container.right .content {
+    border-image: linear-gradient(to right, #C29964 11%, transparent 4%) 1;
+    padding: 40px 0px 30px 30px;
+}
+.comment_section {
+    background-color: #C29964;
+}
+.comment_section p {
+    color: #fff;
+}
+.comment_section p:not(.comment-content) {
+    font-weight: 600;
+}
+.comment_section a.solid-btn.white-btn {
+    color: #707070;
+    background-color: #fff;
+    border-color: #fff !important;
+    margin-top: 50px;
+}
+.comment_section a.solid-btn.white-btn:hover {
+    background-color: transparent !important;
+    color: #fff !important;
+}
+a.solid-btn, .transparent-btn a, a.transparent-btn {
+    transition: all ease-in 0.5s;
+	text-align:center;
+}
+.comment-btn {
+    display: flex;
+    justify-content: center;
+}
+.weightloss-frm select option.gf_placeholder {
+    display: none;
+}
+.surgery_section, .successful_surgery_block_section {
+    background-color: #1B1B1D;
+}
+.successful_surgery_block_section :is(h2  , p) {
+    color: #FFFFFFDE;
+    text-align: center;
+}
+.surgery_section :is(h3.surgery_title , .surgery_subtitle , h3,p) {
+    color: #FFFFFF;
+}
+.surgery_section :is(h3.surgery_title , .surgery_subtitle){
+    text-align:center;
+}
+.surgery_section h3.surgery_title {
+    padding-bottom: 15px;
+}
+.surgery_cont :is(h3, p) {
+    text-align: center;
+}
+.surgery_section .surgery_cont h3 {
+    font-size: 18px;
+	padding-bottom:10px;
+}
+.surgery_section .cell {
+    max-width: 300px;
+}
+.surgery_section .cell:nth-child(2) {
+    max-width: 325px;
+}
+.surgery_section > .grid-container > .grid-x {
+    justify-content: space-between;
+}
+.surgery_section img {
+    width: 164px;
+    display: block;
+    margin: 0 auto;
+}
+.surgery_section .surgery_cont {
+    padding-top: 30px;
+}
+.surgery_section  .surgery_cta {
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+}
+.faqs_section h3 {
+    color: #464646 !important;
+	text-align:center;
+}
+.faqs_section .faq__question:before {
+    content: "\002B";
+    font-size: 28px;
+    line-height: 8px;
+    font-weight: 900;
+    color: #C29964;
+}
+.faqs_section .faq__question:after {
+    content: none;
+}
+.faqs_section a.faq__question.is-open:before {
+    content: "\2013";
+}
+.faqs_section .faq__question{
+   color: #464646 !important;
+}
+.faqs_section li.faq {
+    border-bottom-color: #C29964;
+}
+.faqs_section .faq__answer p {
+    font-weight: 400;
+}
+.testimonials .swiper-wrapper{
+	position:relative;
+}
+.testimonials .swiper {
+      width: 100%;
+      height: 100%;
+	overflow-y: visible;
+    }
+/*  .testimonials    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    } */
+/* .testimonials     .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    } */
+.testimonials .swiper-button-prev::after {
+    content: "";
+    background-image: url(/wp-content/uploads/2023/09/prevSwiperIcon.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: block;
+    width: 10px;
+    height: 17px;
+}
+.testimonials .swiper-button-next::after {
+    content: "";
+    background-image: url(/wp-content/uploads/2023/09/nextSwiperIcon.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: block;
+    width: 10px;
+    height: 17px;
+}
+.testimonials .swiper-button-next,.testimonials .swiper-button-prev {
+    bottom: 10px;
+    top: unset;
+    left: 57%;
+    width: 10px;
+    height: 17px;
+    right: unset !important;
+}
+.testimonials .swiper-button-next {
+    left: calc(57% + 35px);
+}
+.testimonials .testi_img img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+}
+.testimonials .swiper-pagination {
+	width: auto;
+	left: calc(57% + 80px);
+	bottom: 6px;
+}
+.weight_review .play_icon {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    width: 88px;
+    height: 88px;
+}
+.weight_review {
+    position: relative;
+}
+.personal_stories .personal_cont {
+    position: absolute;
+}
+.personal_stories {
+    position: relative;
+}
+.personal_stories h2 {
+    color: #C29964;
+    line-height: 1.2;
+}
+.scott-bio-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.successful_surgery_block_section h2 {
+    padding-bottom: 10px;
+}
+.inspiring_stories {
+    background-color: #F7F7F7;
+}
+.reviews_section :is(.swiper-pagination-fraction, .swiper-button-prev , .swiper-button-next) {
+    display: none;
+}
+.reviews_section .reviews_block {
+    max-width: 861px;
+    margin: 0 auto;
+    border: 3px solid #C29964;
+    padding: 22px 62px 0px 62px;
+}
+.reviews_section p {
+    margin: 0;
+}
+.reviews_section  .grid-x.grid-padding-x {
+	flex-direction: row-reverse;
+	flex-wrap: nowrap;
+	align-items: center;
+	justify-content: space-between;
+}
+.reviews_section .swiper-pagination-bullet {
+    background-color: transparent;
+    border: 1px solid #C29964;
+    opacity: 1;
+    width: 15px;
+    height: 15px;
+}
+
+.reviews_section .swiper-pagination-bullet-active {
+    background-color: #C29964;
+}
+
+.reviews_section .swiper-wrapper {
+    padding-bottom: 58px;
+}
+/* Weight loss landing page css Ends */
+/* Out of Province LAnding PAGe CSS */
+@media only screen and (min-width:768px){
+	.reviews_section .cell:last-child {
+			width: 35%;
+	}
+	.reviews_section {
+			padding-top: 120px;
+	}
+	.reviews_section .cell:first-child {
+		width: 55%;padding: 0px;
+	}
+		.step_wrapper:not(:last-child)::before{
+			content:"";
+			background-image: url(/wp-content/uploads/2023/09/nextSwiperIcon.svg);
+			position: absolute;
+			right: 0;
+			top: 25px;
+			background-repeat: no-repeat;
+			background-size: contain;
+			width: 19px;
+			height: 30px;
+	}
+	.all_steps_wrapper {
+			padding-bottom: 85px;
+			padding-top: 65px;
+	}
+}
+@media only screen and (max-width:767px){
+	.logos__section .cell{
+		width:50%;
+	}
+	.logos__section a {
+			width: 80%;
+			text-align: center;
+	}
+	.step_wrapper.cell {
+			width: 100%;
+	}
+	.step_wrapper.cell:not(:last-child) {
+			padding-bottom: 30px;
+	}
+	.all_steps_wrapper {
+			padding-bottom: 40px;
+	}
+}
+.step_wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.step_wrapper p.step-txt {
+    text-align: center;
+}
+.step_wrapper h3{
+    padding-top:15px;
+}
+.weightloss-frm p.gf_progressbar_title, .weightloss-frm .gf_progressbar {
+    display: none;
+}
+
+.weightloss-frm input[type=button].gform_next_button, .weightloss-frm input[type=button].gform_previous_button {
+    background-color: #C29964 !important;
+    background-image: none !important;
+    color: #fff !important;
+    border: 1px solid #C29964 !important;
+    font-weight: bold;
+    padding: 0.625rem 0.9375rem; 
+    letter-spacing: .0625rem;
+    text-transform: uppercase;
+	width: 100%;
+    margin-top: 20px;
+}
+.weightloss-frm input[type=button].gform_next_button:hover, .weightloss-frm input[type=button].gform_previous_button:hover {
+    background-color: transparent!important;
+    color: #C29964!important;
+}
+.weightloss-frm_wrapper .gform_validation_errors {
+    display: none;
+}
+.weightloss-frm input[type=button].gform_previous_button {
+    display: none;
+}
+
+
+.footer-form h3.site-footer__heading {
+    color: #C49A65;
+}
+
+
+
+.footer-form .ginput_container input::placeholder, .footer-form .ginput_container select::placeholder {
+	color:#fff !important;
+}
+
+.footer-form .ginput_container select#input_13_5 {
+    color: rgb(237 231 231 / 50%) !important;
+}
+
+.footer-form .ginput_container select#input_13_6 {
+    color: rgb(237 231 231 / 50%) !important;
+}
+
+.footer-form .gform_wrapper .gform_fields .gfield label, .footer-form #gform_fields_13_2 .ginput_container input{
+	 color: rgb(237 231 231 / 50%) !important;
+}
+
+.footer-form #gform_fields_13 input {
+    color: #ffffff82 !important;
+}
+
+.footer-form .gform_wrapper .gform_fields .gfield label {
+line-height: 18px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.footer-form input {
+    background: transparent !important;
+}
+
+.footer-form #gform_fields_13 {
+    display: flex !important;
+}
+
+.footer-form #gform_fields_13 select {
+    background-image: url(/wp-content/uploads/2023/11/selectdropdown-golden.svg) !important;
+	background-size: 1em;
+}
+.social-media-list img {
+    height: 20px;
+}
+
+.social-media-list a {
+    font-size: 20px;
+    line-height: 20px;
+}
+
+.social-media-list > a:not(:last-child) {
+padding-right:15px;
+}
+
+/* updated form css start */
+/* style the labels */
+.calc-type-radio .ginput_container_radio .gform-field-label {
+    position: relative;
+    display: block;
+    width: 180px;
+    background-color: white;
+    padding: 0 35px;
+    margin: 0;
+    line-height: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: white !important;
+}
+/* hide the radios */
+.calc-type-radio .gfield-choice-input {
+    display: none;
+}
+/* background image position */
+.calc-type-radio  label[for=choice_16_45_0] {
+    background-position: center right;
+}
+.calc-type-radio label[for=choice_16_45_1] {
+    background-position: center left;
+}
+/* when checked hide */
+/* .calc-type-radio .gchoice:not(:has(input[checked])) {
+    display: none !important;
+} */
+.calc-type-radio .gfield-choice-input:checked + label {
+    display: none;
+}
+
+
+.calc-type-radio label[for=choice_16_45_0],
+.calc-type-radio label[for=choice_16_45_1] {
+    background-repeat: no-repeat;
+    transition: all .5s ease-in-out;
+    /* background-image: url(data:image/gif;base64,R0lGODlhFAAUAPcAAAAAAAAAMwAAZgAAmQAAzAAA/wArAAArMwArZgArmQArzAAr/wBVAABVMwBVZgBVmQBVzABV/wCAAACAMwCAZgCAmQCAzACA/wCqAACqMwCqZgCqmQCqzACq/wDVAADVMwDVZgDVmQDVzADV/wD/AAD/MwD/ZgD/mQD/zAD//zMAADMAMzMAZjMAmTMAzDMA/zMrADMrMzMrZjMrmTMrzDMr/zNVADNVMzNVZjNVmTNVzDNV/zOAADOAMzOAZjOAmTOAzDOA/zOqADOqMzOqZjOqmTOqzDOq/zPVADPVMzPVZjPVmTPVzDPV/zP/ADP/MzP/ZjP/mTP/zDP//2YAAGYAM2YAZmYAmWYAzGYA/2YrAGYrM2YrZmYrmWYrzGYr/2ZVAGZVM2ZVZmZVmWZVzGZV/2aAAGaAM2aAZmaAmWaAzGaA/2aqAGaqM2aqZmaqmWaqzGaq/2bVAGbVM2bVZmbVmWbVzGbV/2b/AGb/M2b/Zmb/mWb/zGb//5kAAJkAM5kAZpkAmZkAzJkA/5krAJkrM5krZpkrmZkrzJkr/5lVAJlVM5lVZplVmZlVzJlV/5mAAJmAM5mAZpmAmZmAzJmA/5mqAJmqM5mqZpmqmZmqzJmq/5nVAJnVM5nVZpnVmZnVzJnV/5n/AJn/M5n/Zpn/mZn/zJn//8wAAMwAM8wAZswAmcwAzMwA/8wrAMwrM8wrZswrmcwrzMwr/8xVAMxVM8xVZsxVmcxVzMxV/8yAAMyAM8yAZsyAmcyAzMyA/8yqAMyqM8yqZsyqmcyqzMyq/8zVAMzVM8zVZszVmczVzMzV/8z/AMz/M8z/Zsz/mcz/zMz///8AAP8AM/8AZv8Amf8AzP8A//8rAP8rM/8rZv8rmf8rzP8r//9VAP9VM/9VZv9Vmf9VzP9V//+AAP+AM/+AZv+Amf+AzP+A//+qAP+qM/+qZv+qmf+qzP+q///VAP/VM//VZv/Vmf/VzP/V////AP//M///Zv//mf//zP///wAAAAAAAAAAAAAAACH5BAEAAPwALAAAAAAUABQAAAhTAPcJHLgPgMGDBBMOPMgQocKCDSMaTCixIgCCFiUujIiRI0SHCht+BEkx48ONFU8KNKmS5cmMFx9yFCmT4UqPN2mOhBkzJ8+ePl2WTKkyKNCBAQEAOw==); */
+}
+
+
+.calc-type-radio label[for=choice_16_45_1]:before,
+.calc-type-radio label[for=choice_16_45_0]:before{
+    content:"";
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    position: absolute;
+    top: calc(50% - 10px);
+}
+.calc-type-radio label[for=choice_16_45_1]:before{
+    left: 5px;
+}
+.calc-type-radio label[for=choice_16_45_0]:before{
+    right: 5px;    
+}
+
+#wgt-calc label#label_16_45_1 {
+    background-color: #cacaca;
+}
+#wgt-calc label#label_16_45_0 {
+    background-color: #C29964;
+}
+.calc-type-radio legend{
+    display: none;
+}
+#wgt-calc  .gfield_visibility_hidden{
+display: none !important;
+}
+#wgt-calc .gfield_description{
+    display: none !important;
+}
+
+#wgt-calc .half-gfield {
+    flex: 0 0 50% !important;
+}
+
+#wgt-calc div#field_16_5 {
+    padding-right: 5px;
+}
+
+#wgt-calc div#field_16_14 {
+    padding-left: 5px;
+}
+
+/* updated form css end */
+
+
+/* home page before after slider css */
+
+.home-patients__slide:after{
+	background: unset !important;
+}
+
+/* home page before after slider css end */
+
+
+.range-slider-frm label > img{
+	max-height:27px !important;
+	margin-right:5px;
+}
+
+/* @media only screen and (max-width:767px){
+	.range-slider-frm .lock-icon-sec {
+    border-radius: 50px 50px 0px 0px;
+}
+	.range-slider-frm .gender-radio-type .gchoice label {
+        min-width: 115px !important;
+    }	
+} */
+/* .range-slider-frm .unit-switch label:before {
+    display: none !important;
+} */
+
+@media only screen and (max-width: 1024px){
+    .cost-hero.ppc-home-hero {
+        margin-top:70px;
+        padding-top:80px;
+    }
+    .page-template-cost-page ul{
+        list-style-position: inside;
+    }
+    .cost-ratemd img{
+        width:100%;
+    }
+}
+
+@media only screen and (max-width: 640px){
+    .cost-hero.ppc-home-hero {
+        margin-top:10px;
+        padding-top:110px;
+    }
+    .cost-ratemd .cell{
+        min-height:unset;
+    }
+}
+
+.gform_wrapper .gform_fields .gfield .ginput_container select{
+    background: #ffffff;
+    min-height: 3.625rem;
+    padding: .9375rem 1.875rem;
+    margin-bottom: 1.375rem;
+    background-image: url("/wp-content/uploads/2025/04/caret-down.svg");
+    background-repeat: no-repeat;
+    background-size: auto 70%;
+    background-position: right 10px center;
+}
+#gform_wrapper_20 .gfield.gfield--type-html.gfield_html.gfield_html_formatted.gfield_no_follows_desc,
+#gform_wrapper_8 .gfield.gfield--type-html.gfield_html.gfield_html_formatted.gfield_no_follows_desc{
+    color:#fff;
+}
+.weightloss-frm #field_11_6 label {
+	display: block;
+}		</style>
+		    <!-- Facebook Pixel Code -->
+    <script>
+    ! function(f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function() {
+            n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = '2.0';
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2650339288601449');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=2650339288601449&ev=PageView&noscript=1" /></noscript>
+    <!-- End Facebook Pixel Code -->
+<!-- Meta Tag Code -->
+	<meta name="msvalidate.01" content="7A66E0660604AE9CF673F2A079D0C52F" />
+	<!-- End Meta Tag Code -->
+	<!-- Hotjar Tracking Code for Sleeve -->
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:3217974,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+</script>
+	<script src="//rum-static.pingdom.net/pa-655f643beff32500120003dc.js" async></script>
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+        var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+        s1.async=true;
+        s1.src='https://embed.tawk.to/68137fd8af5560190d0d3fab/1iq62mpms';
+        s1.charset='UTF-8';
+        s1.setAttribute('crossorigin','*');
+        s0.parentNode.insertBefore(s1,s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+
+<style id='site-hero-inline-css' type='text/css'>
+.site-hero {background-color:#E0E6E8;background-position:center;}@media (min-width: 640px) {.site-hero {background-position:center;}}
+/*# sourceURL=site-hero-inline-css */
+</style>
+</head>
+
+<body class="error404 wp-theme-sleeve-clinic">
+
+        <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXCVFJH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Google Tag Manager (noscript) --> <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NL2KJMPZ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> <!-- End Google Tag Manager (noscript) -->
+    
+    <!-- Accessibility - Skip to Content -->
+    <a class="skip-link show-for-sr" href="#content">Skip to content</a>
+
+    <!-- No JS -->
+    <noscript>
+    
+    <div class="enable-javascript test">
+        
+        <div class="grid-container">
+            
+            <div class="grid-x grid-padding-x">
+                
+                <div class="cell small-12 padding">
+                    
+                    <p class="text-center h2">This site requires JavaScript to be enable.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</noscript>
+    <!-- Notification Popup -->
+    
+    <!-- Off Canvas -->
+    
+
+<div class="off-canvas-wrapper">
+
+    <div class="off-canvas position-right hide-for-large--alt" id="offCanvas" data-off-canvas data-transition="fulloverlap">
+
+    <button class="close-button" aria-label="Close menu" type="button" data-close>
+
+        <span aria-hidden="true">&times;</span>
+
+    </button>
+
+        <ul id="menu-mobile-menu" class="off-canvas__menu"><li id="menu-item-6123" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-6123"><a href="https://sleeveclinic.ca/">Home</a></li>
+<li id="menu-item-1025" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1025"><a href="https://sleeveclinic.ca/gastric-sleeve-surgeon/">Meet Dr. Gmora</a></li>
+<li id="menu-item-2755" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2755"><a href="https://sleeveclinic.ca/our-team/">Our Team</a></li>
+<li id="menu-item-1024" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1024"><a href="https://sleeveclinic.ca/what-is-gastric-sleeve/">Gastric Sleeve</a></li>
+<li id="menu-item-1843" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1843"><a href="https://sleeveclinic.ca/do-i-qualify-gastric-sleeve/">Do You Qualify?</a></li>
+<li id="menu-item-5799" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5799"><a href="https://sleeveclinic.ca/weight-loss-calculator/">How Much Will I lose?</a></li>
+<li id="menu-item-1021" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1021"><a href="https://sleeveclinic.ca/gastric-sleeve-post-op-care/">Aftercare Program</a></li>
+<li id="menu-item-2883" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2883"><a href="https://sleeveclinic.ca/patient-journeys/">Patient Transformations</a></li>
+<li id="menu-item-1018" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-1018"><a href="https://sleeveclinic.ca/blog/">Blog</a></li>
+<li id="menu-item-1020" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1020"><a href="https://sleeveclinic.ca/faq/">FAQ</a></li>
+<li id="menu-item-1023" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1023"><a href="https://sleeveclinic.ca/lets-chat/">Contact</a></li>
+<li id="menu-item-1931" class="hide-label padding-top--small menu-item menu-item-type-custom menu-item-object-custom menu-item-1931"><a target="_blank" href="https://www.instagram.com/sleeve_clinic/">Instagram</a></li>
+</ul>    </div> <!-- /.off-canvas -->
+
+    <div class="off-canvas-content" data-off-canvas-content>
+
+
+    <!-- Site Header -->
+    
+    <header id="masthead" class="site-header sticky" role="banner">
+
+        <!-- Notification Bar -->
+        
+        <!-- Site Top Bar -->
+        
+
+        <!-- Site Main Bar -->
+        
+<div class="site-bar">
+
+    <div class="grid-container extended">
+
+        <div class="grid-x grid-padding-x align-middle">
+
+            <!-- Site Branding -->
+            
+<div class="site-branding cell small-6 medium-5 large-3">
+
+    
+        <a href="https://sleeveclinic.ca/" rel="home" class="site-branding__logo ">
+
+            <img src="https://sleeveclinic.ca/wp-content/uploads/2019/05/The-sleeve-Clinic-Logo.svg" class="svg" alt="The sleeve Clinic Logo" />
+        </a>
+
+        
+    
+</div><!-- /.site-branding -->
+
+            <!-- Site Navigation -->
+                <nav class="cell small-9 show-for-large--alt site-navigation">
+        <ul id="menu-header-menu" class="site-navigation__nav"><li id="menu-item-34" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34"><a href="https://sleeveclinic.ca/gastric-sleeve-surgeon/">Meet Dr. Gmora</a></li>
+<li id="menu-item-2723" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2723"><a href="https://sleeveclinic.ca/our-team/">Our Team</a></li>
+<li id="menu-item-33" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33"><a href="https://sleeveclinic.ca/what-is-gastric-sleeve/">Gastric Sleeve</a></li>
+<li id="menu-item-5797" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5797"><a href="https://sleeveclinic.ca/weight-loss-calculator/">Weight Loss Calculator</a></li>
+<li id="menu-item-31" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-31"><a href="https://sleeveclinic.ca/gastric-sleeve-post-op-care/">Aftercare Program</a></li>
+<li id="menu-item-2882" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2882"><a href="https://sleeveclinic.ca/patient-journeys/">Patient Transformations</a></li>
+<li id="menu-item-5026" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-5026"><a href="https://sleeveclinic.ca/blog/">Our Blog</a></li>
+<li id="menu-item-5172" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5172"><a href="https://sleeveclinic.ca/faq/">FAQ</a></li>
+<li id="menu-item-35" class="menu-btn menu-item menu-item-type-post_type menu-item-object-page menu-item-35"><a href="https://sleeveclinic.ca/lets-chat/">Contact Us</a></li>
+</ul>    </nav>
+
+
+
+            <!-- Off Canvas Toggle -->
+                
+    <div class="off-canvas__toggle-container cell small-6 text-right hide-for-large--alt">
+    
+        <a href="https://sleeveclinic.ca/lets-chat/" class="button primary">
+            Contact Us    
+        </a>
+
+        <button type="button" class="button off-canvas__toggle" data-toggle="offCanvas">
+            <i class="fal fa-bars" aria-hidden="true"></i>
+        </button>
+
+    </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+    </header>
+
+    
+    <main id="content" class="site-content ">
+
+        <!-- Site Hero -->
+        
+        
+<section class="site-hero overlay_none " >
+    <div class="grid-container extended">
+        <div class="grid-x grid-padding-x align-center">
+            <div class="cell small-12">
+
+                            <h1 class="site-hero__title">404 Page not found</h1>
+            
+                
+            </div>
+
+            <div class="small-12 medium-10 large-9">
+
+                                                    
+                
+
+
+                            </div>
+        </div>
+    </div>
+</section>
+
+
+
+        
+        <!-- Content Area -->
+        <div id="content-area" class="content-area">
+
+            <nav class="floating-social"></nav><section class="grid-container page-404">
+    <div class="grid-x grid-padding-x align-center">
+        <div class="cell medium-9 large-7">
+            <h1>Oops! That page can&rsquo;t be found.</h1>
+            <p>It looks like nothing was found at this location.</p>
+        </div>
+    </div>
+</section>
+
+    </div> <!-- /.content-area -->
+
+</main> <!-- /.site-content -->
+
+<footer class="site-footer" role="contentinfo">
+
+    <!-- Scroll To Top -->
+    
+    
+
+   
+    <section class="site-footer__menus">
+    
+    
+     <div class="site-footer__menus-container grid-container">
+
+         <div class="grid-x align-center">
+
+                            <div class="cell small-10 medium-5 large-3">
+                    <img src="https://sleeveclinic.ca/wp-content/uploads/2019/05/The-sleeve-Clinic-Logo.svg" class="" alt="The sleeve Clinic Logo" />                    <div class="site-footer__expertise">
+                        <p>Gastric Sleeve Weight Loss Surgery by<br />
+<a href="https://sleeveclinic.ca/gastric-sleeve-surgeon/">Dr. Scott B. Gmora MD, FRCSC, FACS</a></p>
+<div class="social-media-list"><a href="https://www.facebook.com/profile.php?id=100069688794572" target="_blank" rel="noopener"><img decoding="async" src="/wp-content/uploads/2023/11/facebook-icon-svg.svg" /></a><a href="https://www.instagram.com/sleeve_clinic/" target="_blank" rel="noopener"><img decoding="async" src="/wp-content/uploads/2023/11/instagram-icon-svg.svg" alt="Instagram Icon" /></a><a href="https://www.tiktok.com/@sleeveclinic" target="_blank" rel="noopener"><img decoding="async" src="/wp-content/uploads/2023/11/tiktok-icon-svg.svg" alt="Tiktok Icon" /></a></div>
+                    </div>
+
+                                    </div>
+                <div class="cell small-10 medium-8 large-4 large-offset-2 show-for-medium footer-form">
+                    <!-- Global change footer: Removing menus & adding gravity form  -->
+                    <h3 class="site-footer__heading h6">Get in Touch</h3>
+                                        
+                <div class='gf_browser_unknown gform_wrapper gravity-theme gform-theme--no-framework weightloss-frm_wrapper footer-frm_wrapper' data-form-theme='gravity-theme' data-form-index='0' id='gform_wrapper_13' style='display:none'><div id='gf_13' class='gform_anchor' tabindex='-1'></div>
+                        <div class='gform_heading'>
+                            <p class='gform_description'></p>
+							<p class='gform_required_legend'>&quot;<span class="gfield_required gfield_required_asterisk">*</span>&quot; indicates required fields</p>
+                        </div><form method='post' enctype='multipart/form-data' target='gform_ajax_frame_13' id='gform_13' class='weightloss-frm footer-frm' action='/wp-content/uploads/2023/03/dr-gmora-headshot.jpg#gf_13' data-formid='13' novalidate>
+        <div id='gf_progressbar_wrapper_13' class='gf_progressbar_wrapper' data-start-at-zero=''>
+        	<p class="gf_progressbar_title">Step <span class='gf_step_current_page'>1</span> of <span class='gf_step_page_count'>2</span><span class='gf_step_page_name'></span>
+        	</p>
+            <div class='gf_progressbar gf_progressbar_blue' aria-hidden='true'>
+                <div class='gf_progressbar_percentage percentbar_blue percentbar_50' style='width:50%;'><span>50%</span></div>
+            </div></div>
+                        <div class='gform-body gform_body'><div id='gform_page_13_1' class='gform_page ' data-js='page-field-id-0' >
+					<div class='gform_page_fields'><div id='gform_fields_13' class='gform_fields top_label form_sublabel_below description_below validation_below'><div id="field_13_16" class="gfield gfield--type-text gfield--input-type-text gfield--width-half gf_left_half hipaa_forms_first_name gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_16'>First Name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_16' id='input_13_16' type='text' value='' class='large'    placeholder='First Name' aria-required="true" aria-invalid="false"   /></div></div><div id="field_13_17" class="gfield gfield--type-text gfield--input-type-text gfield--width-half gf_right_half hipaa_forms_last_name gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_17'>Last Name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_17' id='input_13_17' type='text' value='' class='large'    placeholder='Last Name' aria-required="true" aria-invalid="false"   /></div></div><div id="field_13_3" class="gfield gfield--type-phone gfield--input-type-phone gfield--width-half gf_left_half gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_3'>Phone<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_phone'><input name='input_3' id='input_13_3' type='tel' value='' class='large'  placeholder='Phone Number' aria-required="true" aria-invalid="false"   /></div></div><div id="field_13_4" class="gfield gfield--type-email gfield--input-type-email gfield--width-half gf_right_half gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_4'>Email<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_4' id='input_13_4' type='email' value='' class='large'   placeholder='Email' aria-required="true" aria-invalid="false"  />
+                        </div></div><div id="field_13_5" class="gfield gfield--type-select gfield--input-type-select gfield--width-full gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_5'>I&#039;d like<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_select'><select name='input_5' id='input_13_5' class='large gfield_select'    aria-required="true" aria-invalid="false" ><option value='' selected='selected' class='gf_placeholder'>I&#039;d like...</option><option value='I’m ready to speak with a Program Advisor' >I’m ready to speak with a Program Advisor</option><option value='I’m not quite ready to speak with a Program Advisor, but I’d like to receive more information' >I’m not quite ready to speak with a Program Advisor, but I’d like to receive more information</option></select></div></div></div>
+                    </div>
+                    <div class='gform-page-footer gform_page_footer top_label'>
+                         <input type='button' id='gform_next_button_13_15' class='gform_next_button gform-theme-button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='next' value='Next'  /> 
+                    </div>
+                </div>
+                <div id='gform_page_13_2' class='gform_page' data-js='page-field-id-15' style='display:none;'>
+                    <div class='gform_page_fields'>
+                        <div id='gform_fields_13_2' class='gform_fields top_label form_sublabel_below description_below validation_below'><div id="field_13_6" class="gfield gfield--type-select gfield--input-type-select gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_6'>Have you previously had weight loss surgery?<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_select'><select name='input_6' id='input_13_6' class='large gfield_select'    aria-required="true" aria-invalid="false" ><option value='' selected='selected' class='gf_placeholder'>Have you previously had weight loss surgery?</option><option value='Yes' >Yes</option><option value='No' >No</option></select></div></div><fieldset id="field_13_7" class="gfield gfield--type-radio gfield--type-choice gfield--input-type-radio gfield--width-full weight-toggle gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><legend class='gfield_label gform-field-label' >Switch between metric and imperial<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></legend><div class='ginput_container ginput_container_radio'><div class='gfield_radio' id='input_13_7'>
+			<div class='gchoice gchoice_13_7_0'>
+					<input class='gfield-choice-input' name='input_7' type='radio' value='Imperial (lbs)' checked='checked' id='choice_13_7_0' onchange='gformToggleRadioOther( this )'    />
+					<label for='choice_13_7_0' id='label_13_7_0' class='gform-field-label gform-field-label--type-inline'>Imperial (lbs)</label>
+			</div>
+			<div class='gchoice gchoice_13_7_1'>
+					<input class='gfield-choice-input' name='input_7' type='radio' value='Metric (kgs)'  id='choice_13_7_1' onchange='gformToggleRadioOther( this )'    />
+					<label for='choice_13_7_1' id='label_13_7_1' class='gform-field-label gform-field-label--type-inline'>Metric (kgs)</label>
+			</div></div></div></fieldset><div id="field_13_10" class="gfield gfield--type-number gfield--input-type-number gfield--width-full gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_10'>Current Weight (lbs.)<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_number'><input name='input_10' id='input_13_10' type='number' step='any'   value='' class='large'    placeholder='Current Weight(lbs.)' aria-required="true" aria-invalid="false"  /></div></div><div id="field_13_11" class="gfield gfield--type-number gfield--input-type-number gfield--width-half gf_left_half gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_11'>Current Height (ft.)<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_number'><input name='input_11' id='input_13_11' type='number' step='any'   value='' class='large'    placeholder='Current Height (ft.)' aria-required="true" aria-invalid="false"  /></div></div><div id="field_13_12" class="gfield gfield--type-number gfield--input-type-number gfield--width-half gf_right_half gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_12'>Current Height (in.)<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_number'><input name='input_12' id='input_13_12' type='number' step='any'   value='' class='large'    placeholder='Current Height (in.)' aria-required="true" aria-invalid="false"  /></div></div><div id="field_13_13" class="gfield gfield--type-number gfield--input-type-number gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_13'>Current Weight (kgs)<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_number'><input name='input_13' id='input_13_13' type='number' step='any'   value='' class='large'    placeholder='Current Weight (kgs)' aria-required="true" aria-invalid="false"  /></div></div><div id="field_13_14" class="gfield gfield--type-number gfield--input-type-number gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_14'>Current Height (m)<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_number'><input name='input_14' id='input_13_14' type='number' step='any'   value='' class='large'    placeholder='Current Height (m.)' aria-required="true" aria-invalid="false"  /></div></div><div id="field_13_18" class="gfield gfield--type-hidden gfield--input-type-hidden gform_hidden field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><div class='ginput_container ginput_container_text'><input name='input_18' id='input_13_18' type='hidden' class='gform_hidden'  aria-invalid="false" value='' /></div></div><div id="field_13_23" class="gfield gfield--type-hidden gfield--input-type-hidden gfield--width-full gform_hidden field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><div class='ginput_container ginput_container_text'><input name='input_23' id='input_13_23' type='hidden' class='gform_hidden'  aria-invalid="false" value='' /></div></div><div id="field_13_22" class="gfield gfield--type-hidden gfield--input-type-hidden gfield--width-full gform_hidden field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><div class='ginput_container ginput_container_text'><input name='input_22' id='input_13_22' type='hidden' class='gform_hidden'  aria-invalid="false" value='' /></div></div><div id="field_13_19" class="gfield gfield--type-select gfield--input-type-select gfield--width-full field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_19'>BMI Qualification</label><div class='ginput_container ginput_container_select'><select name='input_19' id='input_13_19' class='large gfield_select'     aria-invalid="false" ><option value='qualified' >qualified</option><option value='disqualified' >disqualified</option></select></div></div><div id="field_13_20" class="gfield gfield--type-select gfield--input-type-select gfield--width-full field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_13_20'>Previous Surgery Qualification</label><div class='ginput_container ginput_container_select'><select name='input_20' id='input_13_20' class='large gfield_select'     aria-invalid="false" ><option value='qualified' >qualified</option><option value='disqualified' >disqualified</option></select></div></div><div id="field_13_21" class="gfield gfield--type-html gfield--input-type-html gfield--width-full gfield_html gfield_html_formatted gfield_no_follows_desc field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><style>
+#field_13_19, #field_13_20 {display:none;}
+</style></div><div id="field_13_24" class="gfield gfield--type-captcha gfield--input-type-captcha gfield--width-full field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label screen-reader-text' for='input_13_24'></label><div id='input_13_24' class='ginput_container ginput_recaptcha' data-sitekey='6LeWvyEsAAAAAMSgeHL9c8riYyppUHHGq85W7NJF'  data-theme='light' data-tabindex='-1' data-size='invisible' data-badge='bottomright'></div></div></div></div>
+        <div class='gform-page-footer gform_page_footer top_label'><input type='submit' id='gform_previous_button_13' class='gform_previous_button gform-theme-button gform-theme-button--secondary button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='previous' value='Previous'  /> <input type='submit' id='gform_submit_button_13' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' value='TAKE CONTROL AND LEARN MORE NOW'  /> <input type='hidden' name='gform_ajax' value='form_id=13&amp;title=&amp;description=1&amp;tabindex=0&amp;theme=gravity-theme&amp;hash=4b9136959cad80fb7c97188a94b29331' />
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_13' value='iframe' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_13' id='gform_theme_13' value='gravity-theme' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_13' id='gform_style_settings_13' value='' />
+            <input type='hidden' class='gform_hidden' name='is_submit_13' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='13' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_13' value='WyJ7XCI1XCI6W1wiZjc3ZTNlY2Q5ODRmYzhkZGM5NzYxZTNhOGFkZmIyOWRcIixcIjBkOGQ3MjJkYjYwNWY2NWI4MDM4MmE1ZTIzMDkyYzUyXCJdLFwiNlwiOltcIjRhNTQ3NmQzMGNkMTdjOTI1OGI4ZTM4ZjI3N2YxN2YzXCIsXCIxZWZkZjM0NDk5NTI3MTUwZjEyZDc1ODYzMjJlY2NlN1wiXSxcIjdcIjpbXCI3NWVkZmZiZTZlNDcxOGUxYThkMGU5MWQ2NmZlM2NkNFwiLFwiOGEzOTg4NzRjZTdjOTliYzQ1MTdmYmU2NjAzZjQwMjJcIl0sXCIxOVwiOltcIjBmMTY1ODM2Y2RlYTg2M2IzMzI0ZGIwZDZkZWQ0OTVhXCIsXCI3YzMwYjg3ZTk2NzNlODU0MzNiMjgxMTZmYWJhZjY1ZFwiXSxcIjIwXCI6W1wiMGYxNjU4MzZjZGVhODYzYjMzMjRkYjBkNmRlZDQ5NWFcIixcIjdjMzBiODdlOTY3M2U4NTQzM2IyODExNmZhYmFmNjVkXCJdfSIsImQ1NjhhNjIyY2ZkZmI3NTRhYTEwMmQyYzA0YmVkNDJlIl0=' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_13' id='gform_target_page_number_13' value='2' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_13' id='gform_source_page_number_13' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+             </div></div>
+                        <p style="display: none !important;" class="akismet-fields-container" data-prefix="ak_"><label>&#916;<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="ak_js" value="190"/><script>document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p></form>
+                        </div>
+		                <iframe style='display:none;width:0px;height:0px;' src='about:blank' name='gform_ajax_frame_13' id='gform_ajax_frame_13' title='This iframe contains the logic required to handle Ajax powered Gravity Forms.'></iframe>
+		                <script type="text/javascript">
+/* <![CDATA[ */
+ gform.initializeOnLoaded( function() {gformInitSpinner( 13, 'https://sleeveclinic.ca/wp-content/themes/sleeve-clinic/assets/img/loading.svg', true );jQuery('#gform_ajax_frame_13').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_13');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_13').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_form){form_content.find('form').css('opacity', 0);jQuery('#gform_wrapper_13').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_13').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_13').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */ jQuery(document).scrollTop(jQuery('#gform_wrapper_13').offset().top - mt); }, 50 );if(window['gformInitDatepicker']) {gformInitDatepicker();}if(window['gformInitPriceFields']) {gformInitPriceFields();}var current_page = jQuery('#gform_source_page_number_13').val();gformInitSpinner( 13, 'https://sleeveclinic.ca/wp-content/themes/sleeve-clinic/assets/img/loading.svg', true );jQuery(document).trigger('gform_page_loaded', [13, current_page]);window['gf_submitting_13'] = false;}else if(!is_redirect){var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_13').replaceWith(confirmation_content);jQuery(document).scrollTop(jQuery('#gf_13').offset().top - mt);jQuery(document).trigger('gform_confirmation_loaded', [13]);window['gf_submitting_13'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_13').text());}else{jQuery('#gform_13').append(contents);if(window['gformRedirect']) {gformRedirect();}}jQuery(document).trigger("gform_pre_post_render", [{ formId: "13", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_13" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_13";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_13" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 13, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} ); 
+/* ]]> */
+</script>
+
+                </div>
+                <div class="cell small-10 medium-4 large-3">
+                    <h3 class="site-footer__heading h6">Contact Us</h3>
+                                        <span class="site-footer__title">Phone:</span>
+                    <a href="tel:905-276-5999" class="site-footer__phone">905-276-5999</a>
+                    
+                                        <span class="site-footer__title">Email:</span>
+                    <a href="/cdn-cgi/l/email-protection#d7beb9b1b897a4bbb2b2a1b2b4bbbeb9beb4f9b4b6" class="site-footer__email"><span class="__cf_email__" data-cfemail="51383f373e11223d34342734323d383f38327f3230">[email&#160;protected]</span></a>
+                    
+                                        <span class="site-footer__title">Address:</span>
+                    <address class="site-footer__address">
+                        3660 Hurontario Street, Suite 303.<br />
+Mississauga ON L5B 3C4                    </address>
+                                    </div>
+                
+                        
+         </div>
+
+     </div>
+
+</section>
+            
+<section class="site-footer__credits">
+    <div class="grid-container">
+        <div class="grid-x grid-padding-x">
+            <div class="cell medium-auto text-center medium-text-left">
+                <p class="credits__text">
+                    &copy; 2026 Copyright. The Sleeve Clinic |                                            <a href="https://sleeveclinic.ca/terms-conditions/">Terms & Conditions</a>
+                    					
+					                         | <a href="https://sleeveclinic.ca/privacy-policy/">Privacy Policy</a>
+                                    </p>
+            </div>
+        </div>
+    </div>
+</section>
+    </footer>
+
+<!-- Sticky Footer -->
+
+<div class="sticky-footer">
+  <a href="tel:905-276-5999" class="button primary">
+    905-276-5999
+  </a>
+  <a href="/lets-chat/" class="button secondary js-sticky-anchor">
+    Request Consultation
+  </a>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  /* STICKY FOOTER */
+  const footerClass = ".sticky-footer";
+  const canvasClass = ".off-canvas-content";
+  const mobileBreakpoint = 768;
+  const stickyAnchorSelector = ".sticky-footer .js-sticky-anchor";
+  const stickyClickFlag = "stickyFooterClicked";
+
+  document.addEventListener("DOMContentLoaded", function () {
+    const stickyAnchor = document.querySelector(stickyAnchorSelector);
+    if (!stickyAnchor) return;
+
+    stickyAnchor.addEventListener("click", function () {
+      try {
+        sessionStorage.setItem(stickyClickFlag, "1");
+      } catch (e) {
+        // ignore if sessionStorage not available
+      }
+    });
+  });
+
+  window.addEventListener("scroll", showFooterOnScroll);
+  window.addEventListener("load", function () {
+    showFooterOnScroll();
+    handleInitialHashScroll();
+  });
+  window.addEventListener("resize", showFooterOnScroll);
+  window.addEventListener("hashchange", handleInitialHashScroll);
+
+  function getCurrentScroll() {
+    return window.pageYOffset || document.documentElement.scrollTop;
+  }
+
+  function showFooterOnScroll() {
+    const stickyFooter = document.querySelector(footerClass);
+    if (!stickyFooter) return;
+
+    if (window.innerWidth > mobileBreakpoint) {
+      stickyFooter.classList.remove("is-visible");
+      repositionTawk(true);
+    } else {
+      const scroll = getCurrentScroll();
+
+      if (scroll >= 5) {
+        stickyFooter.classList.add("is-visible");
+        repositionTawk();
+      } else {
+        stickyFooter.classList.remove("is-visible");
+        repositionTawk(true);
+      }
+    }
+    updateCanvasBottomPadding();
+  }
+
+  function updateCanvasBottomPadding() {
+    const stickyFooter = document.querySelector(footerClass);
+    if (!stickyFooter) return;
+
+    const canvas = document.querySelector(canvasClass);
+    if (!canvas) return;
+
+    const h = window.innerWidth > mobileBreakpoint
+      ? 0
+      : stickyFooter.offsetHeight;
+    canvas.style.paddingBottom = h + "px";
+  }
+
+  function isClickedFromSticky() {
+    let clickedFromSticky = false;
+
+    try {
+      clickedFromSticky = sessionStorage.getItem(stickyClickFlag) === "1";
+    } catch (e) {
+      // sessionStorage not available
+    }
+
+    return clickedFromSticky;
+  }
+
+  function removeStickyClickFlag() {
+    try {
+      sessionStorage.removeItem(stickyClickFlag);
+    } catch (e) {
+      // ignore
+    }
+  }
+
+  // Helper function to fix anchor link scrolling issue
+  function handleInitialHashScroll() {
+    if (!window.location.hash) return;
+
+    // Only bump if the sticky footer button was clicked
+    const clickedFromSticky = isClickedFromSticky();
+
+    if (!clickedFromSticky) return;
+
+    removeStickyClickFlag();
+
+    const target = document.querySelector(window.location.hash);
+    if (!target) return;
+
+    const header = document.querySelector(".site-header");
+    const headerOffset = header ? header.offsetHeight : 0;
+
+    const html = document.documentElement;
+    const body = document.body;
+    const htmlBehavior = html.style.scrollBehavior;
+    const bodyBehavior = body.style.scrollBehavior;
+
+    // Run this after the layout settles + smoothScrollOnPageLoad runs
+    setTimeout(function () {
+      const rect = target.getBoundingClientRect();
+      const y = rect.top + window.pageYOffset - headerOffset;
+
+      window.scrollTo(0, y);
+
+      html.style.scrollBehavior = htmlBehavior;
+      body.style.scrollBehavior = bodyBehavior;
+    }, 600);
+  }
+
+  /* Reposition Tawk Chatbot Icon for Sticky Footer when it change its visibility */
+	function repositionTawk(isReset = false) {
+		var widgets = document.querySelectorAll('.widget-visible > iframe');
+
+		if (!widgets || widgets.length === 0) {
+			return;
+		}
+
+    if (isReset) {
+      widgets.forEach(function (widget) {
+				widget.style.setProperty('margin-bottom', '0', 'important');
+			});
+    } else if (window.matchMedia('(max-width: 395px)').matches) {
+			widgets.forEach(function (widget) {
+				widget.style.setProperty('margin-bottom', '45px', 'important');
+			});
+		} else if (window.matchMedia('(max-width: 768px)').matches) {
+			widgets.forEach(function (widget) {
+				widget.style.setProperty('margin-bottom', '35px', 'important');
+			});
+		} else {
+			widgets.forEach(function (widget) {
+				widget.style.setProperty('margin-bottom', '0', 'important');
+			});
+		}
+	}
+</script>
+
+<!-- Off Canvas -->
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/sleeve-clinic/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!-- Custom Facebook Feed JS -->
+<script type="text/javascript">var cffajaxurl = "https://sleeveclinic.ca/wp-admin/admin-ajax.php";
+var cfflinkhashtags = "true";
+</script>
+<!-- YouTube Feeds JS -->
+<script type="text/javascript">
+
+</script>
+<!-- Custom Feeds for Instagram JS -->
+<script type="text/javascript">
+var sbiajaxurl = "https://sleeveclinic.ca/wp-admin/admin-ajax.php";
+
+</script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/7dfe6466-bcef-40c9-9e69-0ec940aa1023.js" id="cffscripts-js"></script>
+<script type="text/javascript" src="//maps.googleapis.com/maps/api/js?key=AIzaSyA2LFbMnP9dUCNh7INdtWNNJRb54cKZGrY" id="google-maps-js"></script>
+<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/js-cookie/2.1.4/js.cookie.min.js?ver=2.1.3" id="cookies-js"></script>
+<script type="text/javascript" src="https://sleeveclinic.ca/wp-content/themes/sleeve-clinic/build/app.bundle.js?ver=1.1.2" id="app-js"></script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/c453d6e1-14c1-4ec6-ba19-cd11c9e62d6a.js" id="pinterest-js"></script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/46653dc4-d8ea-4865-b91b-b6748f6f031d.js" id="sleeve-clinic-features-js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.0.7/dist/js/splide.min.js?ver=4.0.7" id="splide-js-js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.2/dist/js/splide-extension-auto-scroll.min.js" id="splide-auto-scroll-js-js"></script>
+<script type="text/javascript" id="smush-lazy-load-js-before">
+/* <![CDATA[ */
+var smushLazyLoadOptions = {"autoResizingEnabled":false,"autoResizeOptions":{"precision":5,"skipAutoWidth":true}};
+//# sourceURL=smush-lazy-load-js-before
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/b65596e3-c5d3-4051-8088-27bd190d70c6.js" id="smush-lazy-load-js"></script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/10a1c7a2-7d65-4f1d-bd7a-01996021383b.js" id="wp-dom-ready-js"></script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/40f65416-af2c-4e8a-847b-cb31bc740d32.js" id="wp-hooks-js"></script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/239dd570-f1fc-4395-a944-7285ff0b8212.js" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://hb.wpmucdn.com/sleeveclinic.ca/56ec66b8-d244-447a-bc1a-2889ba82803b.js" id="wp-a11y-js"></script>
+<script type="text/javascript" defer='defer' src="https://hb.wpmucdn.com/sleeveclinic.ca/d2882e05-5cba-4633-ac8b-761678645bba.js" id="gform_json-js"></script>
+<script type="text/javascript" id="gform_gravityforms-js-extra">
+/* <![CDATA[ */
+var gform_i18n = {"datepicker":{"days":{"monday":"Mo","tuesday":"Tu","wednesday":"We","thursday":"Th","friday":"Fr","saturday":"Sa","sunday":"Su"},"months":{"january":"January","february":"February","march":"March","april":"April","may":"May","june":"June","july":"July","august":"August","september":"September","october":"October","november":"November","december":"December"},"firstDay":1,"iconText":"Select date"}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"https://sleeveclinic.ca/wp-content/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"Canadian Dollar","symbol_left":"$","symbol_right":"CAD","symbol_padding":" ","thousand_separator":",","decimal_separator":".","decimals":2,"code":"CAD"},"base_url":"https://sleeveclinic.ca/wp-content/plugins/gravityforms","number_formats":[],"spinnerUrl":"https://sleeveclinic.ca/wp-content/plugins/gravityforms/images/spinner.svg","version_hash":"6c74d9423cb479300281b309249164e0","strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+//# sourceURL=gform_gravityforms-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" defer='defer' src="https://hb.wpmucdn.com/sleeveclinic.ca/daca34ff-aff0-4f13-8f5f-26fa055a0aa7.js" id="gform_gravityforms-js"></script>
+<script type="text/javascript" id="gform_conditional_logic-js-extra">
+/* <![CDATA[ */
+var gf_legacy = {"is_legacy":""};
+//# sourceURL=gform_conditional_logic-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" defer='defer' src="https://hb.wpmucdn.com/sleeveclinic.ca/1950f792-66bb-4659-b3b9-3faae0af22f3.js" id="gform_conditional_logic-js"></script>
+<script type="text/javascript" defer='defer' src="https://hb.wpmucdn.com/sleeveclinic.ca/e8de52f3-6b0e-4832-8277-502f7f22f871.js" id="gform_recaptcha-js"></script>
+<script type="text/javascript" defer='defer' src="https://hb.wpmucdn.com/sleeveclinic.ca/41d07525-caca-4134-af42-2325e3eb8294.js" id="gform_placeholder-js"></script>
+<script type="text/javascript" defer='defer' src="https://hb.wpmucdn.com/sleeveclinic.ca/928fb448-84c4-437b-b2f7-912ccfd8b616.js" id="gform_gravityforms_utils-js"></script>
+<script type="text/javascript" defer='defer' src="https://hb.wpmucdn.com/sleeveclinic.ca/a52e6337-54b9-416d-b9b7-a90f700c1175.js" id="gform_gravityforms_theme_vendors-js"></script>
+<script type="text/javascript" id="gform_gravityforms_theme-js-extra">
+/* <![CDATA[ */
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"6c74d9423cb479300281b309249164e0"},"ajax":{"ajaxurl":"https://sleeveclinic.ca/wp-admin/admin-ajax.php","ajax_submission_nonce":"db5c862455","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again."}}}},"hmr_dev":"","public_path":"https://sleeveclinic.ca/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"dc7df3971a"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" defer='defer' src="https://sleeveclinic.ca/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=244d9e312b90e462b62b2d9b9d415753" id="gform_gravityforms_theme-js"></script>
+<!-- start Simple Custom CSS and JS -->
+<script type="text/javascript">
+/* Default comment here */ 
+
+/*window.Tawk_API.onLoad = function(){
+    window.Tawk_API.minimize();
+};*/
+
+window.Tawk_API = window.Tawk_API || {};
+
+window.Tawk_API.onLoad = function () {
+	/* Handle Mobile Behavior */
+	const isMobile = /Mobi|Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || (window.innerWidth <= 768 && window.innerHeight <= 1024);
+	if (isMobile) {
+		console.log("Mobile detected — attempting to minimize Tawk.to widget");
+
+		const retryInterval = setInterval(() => {
+			if (typeof window.Tawk_API.minimize === "function") {
+				window.Tawk_API.minimize();
+				console.log("Tawk.to minimized successfully on mobile");
+				clearInterval(retryInterval);
+			} else {
+				console.log("Tawk_API not ready yet, retrying...");
+			}
+		}, 500);
+
+		setTimeout(() => clearInterval(retryInterval), 20000);
+	}
+	
+	/* Reposition Chatbot Icon for Sticky Footer */
+	function repositionTawk() {
+		var widgets = document.querySelectorAll('.widget-visible > iframe');
+
+		if (!widgets || widgets.length === 0) {
+			return;
+		}
+
+		if (window.matchMedia('(max-width: 395px)').matches) {
+			widgets.forEach(function (widget) {
+				widget.style.setProperty('margin-bottom', '45px', 'important');
+			});
+		} else if (window.matchMedia('(max-width: 768px)').matches) {
+			widgets.forEach(function (widget) {
+				widget.style.setProperty('margin-bottom', '35px', 'important');
+			});
+		} else {
+			widgets.forEach(function (widget) {
+				widget.style.setProperty('margin-bottom', '0', 'important');
+			});
+		}
+	}
+	
+	// Add observer to chatbox to reposition when it is opened/closed
+	function addObserverToTawkChatbox() {
+		var widgets = document.querySelectorAll('.widget-visible > iframe');
+
+		if (!widgets || widgets.length === 0) {
+			return;
+		}
+		
+		widgets.forEach((widget) => {
+			if (!widget.classList.contains("closed") && !widget.classList.contains("open")) {
+				return;
+			}
+
+			// Avoid adding multiple obvservers
+			if (widget.dataset.classObserverAttached === "1") return;
+			widget.dataset.classObserverAttached = "1";
+			
+			let wasClosed = widget.classList.contains("closed");
+
+			const observer = new MutationObserver((mutations) => {
+				for (const m of mutations) {
+					if (m.type !== "attributes" || m.attributeName !== "class") {
+						continue;
+					}
+			
+					const isClosed = widget.classList.contains("closed");
+
+					if (wasClosed !== isClosed) {
+						repositionTawk();
+						wasClosed = isClosed;
+					}
+				}
+			});
+
+			observer.observe(widget, {
+			  attributes: true,
+			  attributeFilter: ["class"],
+			});
+		});
+	}
+
+	function watchForTawkWidgetInsertion() {
+		let scheduled = false;
+		
+		 const run = () => {
+			scheduled = false;
+			addObserverToTawkChatbox();
+			repositionTawk();
+
+			// Once the observer was attached to the chatbox, disconnect
+			if (
+				document.querySelector('.widget-visible > iframe[data-class-observer-attached="1"].closed')
+				|| document.querySelector('.widget-visible > iframe[data-class-observer-attached="1"].open')
+			) {
+				rootObserver.disconnect();
+			}
+		 };
+		
+		// Initial function call
+  		run();
+
+		const rootObserver = new MutationObserver(() => {
+			if (scheduled) return;
+			scheduled = true;
+			requestAnimationFrame(run);
+		});
+
+		rootObserver.observe(document.body, {
+			childList: true,
+			subtree: true,
+		});
+	}
+
+	watchForTawkWidgetInsertion();
+	// Resize reposition logic is handled on Sticky Footer change logic
+};</script>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<script type="text/javascript">
+(function () {
+	const utmCampaignInputs = [
+		'input_2_20', // "Do I Qualify Form (Old)"
+		'input_3_11', // "PPC Form"
+		'input_4_9', // "PPC Form - Footer"
+		'input_5_7', // "Pricing Package"
+		'input_7_14', // "PPC Form 1"
+		'input_8_14', // "Download Our Pricing Package"
+		'input_10_25', // "Contact Form"
+		'input_11_18', // "Weight Loss Story Form"
+		'input_13_18', // "Footer Form"
+		'input_17_29', // "Personalized Weight Loss Calculator"
+		'input_20_7', // "Sleeve Guide Download"
+		'input_22_18', // "Meta Landing Page Form"
+		'input_26_18', // "Book A Demo/Book A Call" (Home Redesign 2025)
+		'input_27_20', // "Do I Qualify Form (New)"
+	];
+
+	const gclidInputs = [
+		'input_2_21', // "Do I Qualify Form (Old)"
+		'input_3_12', // "PPC Form"
+		'input_4_10', // "PPC Form - Footer"
+		'input_5_8', // "Pricing Package"
+		'input_7_15', // "PPC Form 1"
+		'input_8_15', // "Download Our Pricing Package"
+		'input_10_31', // "Contact Form"
+		'input_11_23', // "Weight Loss Story Form"
+		'input_13_23', // "Footer Form"
+		'input_17_36', // "Personalized Weight Loss Calculator"
+		'input_20_8', // "Sleeve Guide Download"
+		'input_22_23', // "Meta Landing Page Form"
+		'input_26_26', // "Book A Demo/Book A Call" (Home Redesign 2025)
+		'input_27_38', // "Do I Qualify Form (New)"
+	];
+
+  	function getParam(name) {
+		const match = new RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
+		return match && decodeURIComponent(match[1].replace(/\+/g, ' '));
+  	}
+
+  	document.addEventListener('DOMContentLoaded', function () {
+    	const utmCampaign = getParam('utm_campaign');
+    	const gclid = getParam('gclid');
+		
+		if (utmCampaign) {
+			utmCampaignInputs.forEach(function(inputId) {
+				const input = document.querySelector(`input[id="${inputId}"]`);
+				if (input) input.value = utmCampaign;
+			});
+		}
+		
+		if (gclid) {
+			gclidInputs.forEach(function(inputId) {
+				const input = document.querySelector(`input[id="${inputId}"]`);
+				if (input) input.value = gclid;
+			});
+		}
+  });
+})();
+</script>
+<!-- end Simple Custom CSS and JS -->
+<script type="text/javascript">
+/* <![CDATA[ */
+ gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 13) {gf_global["number_formats"][13] = {"16":{"price":false,"value":false},"17":{"price":false,"value":false},"3":{"price":false,"value":false},"4":{"price":false,"value":false},"5":{"price":false,"value":false},"15":{"price":false,"value":false},"6":{"price":false,"value":false},"7":{"price":false,"value":false},"10":{"price":false,"value":"decimal_dot"},"11":{"price":false,"value":"decimal_dot"},"12":{"price":false,"value":"decimal_dot"},"13":{"price":false,"value":"decimal_dot"},"14":{"price":false,"value":"decimal_dot"},"18":{"price":false,"value":false},"23":{"price":false,"value":false},"22":{"price":false,"value":false},"19":{"price":false,"value":false},"20":{"price":false,"value":false},"21":{"price":false,"value":false},"24":{"price":false,"value":false}};if(window['jQuery']){if(!window['gf_form_conditional_logic'])window['gf_form_conditional_logic'] = new Array();window['gf_form_conditional_logic'][13] = { logic: { 10: {"field":{"enabled":true,"actionType":"show","logicType":"all","rules":[{"fieldId":"7","operator":"is","value":"Imperial (lbs)"}]},"nextButton":null,"section":null},11: {"field":{"enabled":true,"actionType":"show","logicType":"all","rules":[{"fieldId":"7","operator":"is","value":"Imperial (lbs)"}]},"nextButton":null,"section":null},12: {"field":{"enabled":true,"actionType":"show","logicType":"all","rules":[{"fieldId":"7","operator":"is","value":"Imperial (lbs)"}]},"nextButton":null,"section":null},13: {"field":{"enabled":true,"actionType":"show","logicType":"all","rules":[{"fieldId":"7","operator":"is","value":"Metric (kgs)"}]},"nextButton":null,"section":null},14: {"field":{"enabled":true,"actionType":"show","logicType":"all","rules":[{"fieldId":"7","operator":"is","value":"Metric (kgs)"}]},"nextButton":null,"section":null} }, dependents: { 10: [10],11: [11],12: [12],13: [13],14: [14] }, animation: 0, defaults: {"7":["choice_13_7_0"]}, fields: {"16":[],"17":[],"3":[],"4":[],"5":[],"15":[],"6":[],"7":[10,11,12,13,14],"10":[],"11":[],"12":[],"13":[],"14":[],"18":[],"23":[],"22":[],"19":[],"20":[],"21":[],"24":[]} }; if(!window['gf_number_format'])window['gf_number_format'] = 'decimal_dot';jQuery(document).ready(function(){gform.utils.trigger({ event: 'gform/conditionalLogic/init/start', native: false, data: { formId: 13, fields: null, isInit: true } });window['gformInitPriceFields']();gf_apply_rules(13, [10,11,12,13,14], true);jQuery('#gform_wrapper_13').show();jQuery('#gform_wrapper_13 form').css('opacity', '');jQuery(document).trigger('gform_post_conditional_logic', [13, null, true]);gform.utils.trigger({ event: 'gform/conditionalLogic/init/end', native: false, data: { formId: 13, fields: null, isInit: true } });} );} if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } ); 
+/* ]]> */
+</script>
+<script type="text/javascript">
+/* <![CDATA[ */
+ gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "13", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_13" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_13";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_13" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 13, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } ); 
+/* ]]> */
+</script>
+
+
+</body>
+</html>
