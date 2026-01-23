@@ -384,6 +384,12 @@
             gap: 12px;
         }
 
+        .health-impact-card:only-child {
+            grid-column: 1 / -1;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
         .health-impact-card {
             background: linear-gradient(135deg, var(--success-green) 0%, #3d6a4a 100%);
             color: white;
@@ -415,6 +421,98 @@
             .health-impact-cards {
                 grid-template-columns: 1fr;
             }
+        }
+
+        /* Health Conditions - Enhanced Checkboxes */
+        .health-checkbox-group {
+            margin-bottom: 25px;
+        }
+
+        .health-checkbox-options {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .health-checkbox-option {
+            display: flex;
+            flex-direction: column;
+            padding: 16px 18px;
+            border: 2px solid var(--border-light);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .health-checkbox-option:hover {
+            border-color: var(--primary-gold);
+            background: rgba(194, 153, 100, 0.05);
+        }
+
+        .health-checkbox-option.selected {
+            border-color: var(--primary-gold);
+            background: rgba(194, 153, 100, 0.1);
+        }
+
+        .health-checkbox-option input {
+            display: none;
+        }
+
+        .health-checkbox-option .checkbox-row {
+            display: flex;
+            align-items: center;
+        }
+
+        .health-checkbox-option .checkmark {
+            width: 22px;
+            height: 22px;
+            border: 2px solid var(--border-light);
+            border-radius: 5px;
+            margin-right: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+            color: transparent;
+        }
+
+        .health-checkbox-option.selected .checkmark {
+            background: var(--primary-gold);
+            border-color: var(--primary-gold);
+            color: white;
+        }
+
+        .health-checkbox-option .condition-name {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        .health-checkbox-option .outcome-stat {
+            font-size: 0.85rem;
+            color: var(--success-green);
+            font-style: italic;
+            margin-left: 34px;
+            margin-top: 6px;
+            line-height: 1.4;
+            display: none;
+        }
+
+        .health-checkbox-option.selected .outcome-stat {
+            display: block;
+        }
+
+        .health-checkbox-option.none-option {
+            background: var(--bg-light);
+        }
+
+        .health-checkbox-option.none-option .outcome-stat {
+            display: none;
+        }
+
+        .health-checkbox-option.none-option.selected .outcome-stat {
+            display: block;
         }
 
         /* Calculator Widget */
@@ -1990,10 +2088,14 @@
                         </div>
                         <div class="progress-step" data-step="3">
                             <div class="progress-number">3</div>
-                            <div class="progress-label">History</div>
+                            <div class="progress-label">Health</div>
                         </div>
                         <div class="progress-step" data-step="4">
                             <div class="progress-number">4</div>
+                            <div class="progress-label">History</div>
+                        </div>
+                        <div class="progress-step" data-step="5">
+                            <div class="progress-number">5</div>
                             <div class="progress-label">Results</div>
                         </div>
                     </div>
@@ -2106,8 +2208,85 @@
                         </div>
                     </div>
 
-                    <!-- Step 3: Previous Surgery -->
+                    <!-- Step 3: Health Conditions -->
                     <div class="step-content" data-step="3">
+                        <h3 class="step-title">Do you have any of these conditions?</h3>
+
+                        <div class="health-checkbox-group">
+                            <div class="health-checkbox-options">
+                                <label class="health-checkbox-option" data-condition="diabetes">
+                                    <input type="checkbox" name="conditions" value="diabetes">
+                                    <div class="checkbox-row">
+                                        <span class="checkmark">&#10003;</span>
+                                        <span class="condition-name">Type 2 Diabetes</span>
+                                    </div>
+                                    <span class="outcome-stat">78% of gastric sleeve patients achieve complete remission (STAMPEDE trial, Cleveland Clinic)</span>
+                                </label>
+
+                                <label class="health-checkbox-option" data-condition="sleep-apnea">
+                                    <input type="checkbox" name="conditions" value="sleep-apnea">
+                                    <div class="checkbox-row">
+                                        <span class="checkmark">&#10003;</span>
+                                        <span class="condition-name">Sleep Apnea</span>
+                                    </div>
+                                    <span class="outcome-stat">81% experience complete resolution or significant improvement (Journal of Clinical Sleep Medicine)</span>
+                                </label>
+
+                                <label class="health-checkbox-option" data-condition="hypertension">
+                                    <input type="checkbox" name="conditions" value="hypertension">
+                                    <div class="checkbox-row">
+                                        <span class="checkmark">&#10003;</span>
+                                        <span class="condition-name">High Blood Pressure</span>
+                                    </div>
+                                    <span class="outcome-stat">68% achieve normalized blood pressure or reduced medication (SOS Study, NEJM)</span>
+                                </label>
+
+                                <label class="health-checkbox-option" data-condition="cholesterol">
+                                    <input type="checkbox" name="conditions" value="cholesterol">
+                                    <div class="checkbox-row">
+                                        <span class="checkmark">&#10003;</span>
+                                        <span class="condition-name">High Cholesterol</span>
+                                    </div>
+                                    <span class="outcome-stat">70% show significant improvement in lipid profiles (Obesity Surgery journal)</span>
+                                </label>
+
+                                <label class="health-checkbox-option" data-condition="joint-pain">
+                                    <input type="checkbox" name="conditions" value="joint-pain">
+                                    <div class="checkbox-row">
+                                        <span class="checkmark">&#10003;</span>
+                                        <span class="condition-name">Joint Pain</span>
+                                    </div>
+                                    <span class="outcome-stat">83% report significant pain reduction within 12 months (Arthritis Care & Research)</span>
+                                </label>
+
+                                <label class="health-checkbox-option" data-condition="pcos">
+                                    <input type="checkbox" name="conditions" value="pcos">
+                                    <div class="checkbox-row">
+                                        <span class="checkmark">&#10003;</span>
+                                        <span class="condition-name">PCOS / Infertility</span>
+                                    </div>
+                                    <span class="outcome-stat">71% experience restored menstrual cycles; 58% achieve pregnancy (Fertility & Sterility)</span>
+                                </label>
+
+                                <label class="health-checkbox-option none-option" data-condition="none">
+                                    <input type="checkbox" name="conditions" value="none">
+                                    <div class="checkbox-row">
+                                        <span class="checkmark">&#10003;</span>
+                                        <span class="condition-name">None of the above</span>
+                                    </div>
+                                    <span class="outcome-stat">Preventative surgery reduces your risk of developing these conditions by up to 80%</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="step-nav">
+                            <button type="button" class="btn btn-back" id="step3-back">Back</button>
+                            <button type="button" class="btn btn-next" id="step3-next">Continue</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Previous Surgery -->
+                    <div class="step-content" data-step="4">
                         <h3 class="step-title">Have you had previous gastric bypass, gastric sleeve, or lap band surgery?</h3>
 
                         <div class="surgery-options">
@@ -2124,13 +2303,13 @@
                         </div>
 
                         <div class="step-nav">
-                            <button type="button" class="btn btn-back" id="step3-back">Back</button>
-                            <button type="button" class="btn btn-next" id="step3-next" disabled>See My Results</button>
+                            <button type="button" class="btn btn-back" id="step4-back">Back</button>
+                            <button type="button" class="btn btn-next" id="step4-next" disabled>See My Results</button>
                         </div>
                     </div>
 
-                    <!-- Step 4: Placeholder for results -->
-                    <div class="step-content" data-step="4"></div>
+                    <!-- Step 5: Placeholder for results -->
+                    <div class="step-content" data-step="5"></div>
 
                     <!-- Results Section -->
                     <div class="results-section" id="results-section">
@@ -2511,6 +2690,7 @@
             heightInches: 6,
             heightCm: 168,
             weight: 250,
+            conditions: [],
             previousSurgery: null,
             results: null
         };
@@ -2526,6 +2706,7 @@
         const unitToggleBtns = document.querySelectorAll('.unit-toggle-btn');
         const weightSlider = document.getElementById('weight-slider');
         const weightValue = document.getElementById('weight-value');
+        const healthCheckboxes = document.querySelectorAll('.health-checkbox-option');
         const surgeryOptions = document.querySelectorAll('.surgery-option');
         const resultsSection = document.getElementById('results-section');
         const mobileNav = document.getElementById('mobile-nav');
@@ -2560,7 +2741,7 @@
             updateProgressBar();
             updateMobileNav();
 
-            if (stepNumber === 4) {
+            if (stepNumber === 5) {
                 calculateResults();
                 showResults();
             }
@@ -2571,7 +2752,7 @@
         }
 
         function nextStep() {
-            if (calculatorState.currentStep < 4) {
+            if (calculatorState.currentStep < 5) {
                 showStep(calculatorState.currentStep + 1);
             }
         }
@@ -2584,9 +2765,9 @@
 
         function updateMobileNav() {
             const isStep1 = calculatorState.currentStep === 1;
-            const isStep4 = calculatorState.currentStep === 4;
+            const isStep5 = calculatorState.currentStep === 5;
             mobileBack.style.visibility = isStep1 ? 'hidden' : 'visible';
-            if (isStep4) {
+            if (isStep5) {
                 mobileNav.classList.add('hidden');
             } else {
                 mobileNav.classList.remove('hidden');
@@ -2604,15 +2785,18 @@
                     canProceed = true;
                     break;
                 case 3:
+                    canProceed = true; // Health conditions - always allow to proceed
+                    break;
+                case 4:
                     canProceed = calculatorState.previousSurgery !== null;
                     break;
             }
             document.getElementById('step1-next').disabled = !canProceed && calculatorState.currentStep === 1;
-            document.getElementById('step3-next').disabled = !canProceed && calculatorState.currentStep === 3;
+            document.getElementById('step4-next').disabled = !canProceed && calculatorState.currentStep === 4;
             mobileNext.disabled = !canProceed;
 
-            // Update mobile button text for step 3
-            if (calculatorState.currentStep === 3) {
+            // Update mobile button text for step 4
+            if (calculatorState.currentStep === 4) {
                 mobileNext.textContent = 'See My Results';
             } else {
                 mobileNext.textContent = 'Continue';
@@ -2705,7 +2889,47 @@
         }
 
         // ==========================================
-        // Step 3: Previous Surgery
+        // Step 3: Health Conditions
+        // ==========================================
+        healthCheckboxes.forEach(checkbox => {
+            const input = checkbox.querySelector('input');
+
+            input.addEventListener('change', () => {
+                const condition = checkbox.dataset.condition;
+
+                if (condition === 'none') {
+                    // Clear all other selections
+                    healthCheckboxes.forEach(cb => {
+                        if (cb !== checkbox) {
+                            cb.classList.remove('selected');
+                            cb.querySelector('input').checked = false;
+                        }
+                    });
+                    checkbox.classList.add('selected');
+                    calculatorState.conditions = ['none'];
+                } else {
+                    // Remove 'none' if selected
+                    const noneOption = document.querySelector('.health-checkbox-option[data-condition="none"]');
+                    noneOption.classList.remove('selected');
+                    noneOption.querySelector('input').checked = false;
+                    calculatorState.conditions = calculatorState.conditions.filter(c => c !== 'none');
+
+                    // Update visual state based on checkbox state
+                    if (input.checked) {
+                        checkbox.classList.add('selected');
+                        if (!calculatorState.conditions.includes(condition)) {
+                            calculatorState.conditions.push(condition);
+                        }
+                    } else {
+                        checkbox.classList.remove('selected');
+                        calculatorState.conditions = calculatorState.conditions.filter(c => c !== condition);
+                    }
+                }
+            });
+        });
+
+        // ==========================================
+        // Step 4: Previous Surgery
         // ==========================================
         surgeryOptions.forEach(option => {
             option.addEventListener('click', () => {
@@ -2798,6 +3022,76 @@
             return 'Class III Obesity';
         }
 
+        function getHealthImpactCardsHTML() {
+            const conditionData = {
+                'diabetes': {
+                    condition: 'Type 2 Diabetes',
+                    stat: '78% Remission',
+                    description: '78% of gastric sleeve patients achieve complete remission (STAMPEDE trial, Cleveland Clinic)'
+                },
+                'sleep-apnea': {
+                    condition: 'Sleep Apnea',
+                    stat: '81% Resolution',
+                    description: '81% experience complete resolution or significant improvement (Journal of Clinical Sleep Medicine)'
+                },
+                'hypertension': {
+                    condition: 'High Blood Pressure',
+                    stat: '68% Improvement',
+                    description: '68% achieve normalized blood pressure or reduced medication (SOS Study, NEJM)'
+                },
+                'cholesterol': {
+                    condition: 'High Cholesterol',
+                    stat: '70% Improvement',
+                    description: '70% show significant improvement in lipid profiles (Obesity Surgery journal)'
+                },
+                'joint-pain': {
+                    condition: 'Joint Pain',
+                    stat: '83% Pain Reduction',
+                    description: '83% report significant pain reduction within 12 months (Arthritis Care & Research)'
+                },
+                'pcos': {
+                    condition: 'PCOS / Infertility',
+                    stat: '71% Restored Cycles',
+                    description: '71% experience restored menstrual cycles; 58% achieve pregnancy (Fertility & Sterility)'
+                },
+                'none': {
+                    condition: 'Prevention',
+                    stat: '80% Risk Reduction',
+                    description: 'Preventative surgery reduces your risk of developing obesity-related conditions by up to 80%'
+                }
+            };
+
+            const selectedConditions = calculatorState.conditions;
+
+            // If no conditions selected, show nothing
+            if (!selectedConditions || selectedConditions.length === 0) {
+                return '';
+            }
+
+            let cardsHTML = selectedConditions.map(condition => {
+                const data = conditionData[condition];
+                if (!data) return '';
+                return `
+                    <div class="health-impact-card">
+                        <div class="condition">${data.condition}</div>
+                        <div class="stat">${data.stat}</div>
+                        <div class="description">${data.description}</div>
+                    </div>
+                `;
+            }).join('');
+
+            if (!cardsHTML) return '';
+
+            return `
+                <div class="health-impacts">
+                    <h4>Your Potential Health Improvements</h4>
+                    <div class="health-impact-cards">
+                        ${cardsHTML}
+                    </div>
+                </div>
+            `;
+        }
+
         // ==========================================
         // Show Results
         // ==========================================
@@ -2886,41 +3180,7 @@
                     <p class="range-disclaimer">* Based on 25-35% total body weight loss. Individual results vary based on genetics, metabolism, and commitment to aftercare.</p>
                 </div>
 
-                <div class="health-impacts">
-                    <h4>Potential Health Improvements</h4>
-                    <div class="health-impact-cards">
-                        <div class="health-impact-card">
-                            <div class="condition">Type 2 Diabetes</div>
-                            <div class="stat">78% Remission</div>
-                            <div class="description">78% of gastric sleeve patients achieve complete remission (STAMPEDE trial, Cleveland Clinic)</div>
-                        </div>
-                        <div class="health-impact-card">
-                            <div class="condition">Sleep Apnea</div>
-                            <div class="stat">81% Resolution</div>
-                            <div class="description">81% experience complete resolution or significant improvement (Journal of Clinical Sleep Medicine)</div>
-                        </div>
-                        <div class="health-impact-card">
-                            <div class="condition">High Blood Pressure</div>
-                            <div class="stat">68% Improvement</div>
-                            <div class="description">68% achieve normalized blood pressure or reduced medication (SOS Study, NEJM)</div>
-                        </div>
-                        <div class="health-impact-card">
-                            <div class="condition">High Cholesterol</div>
-                            <div class="stat">70% Improvement</div>
-                            <div class="description">70% show significant improvement in lipid profiles (Obesity Surgery journal)</div>
-                        </div>
-                        <div class="health-impact-card">
-                            <div class="condition">Joint Pain</div>
-                            <div class="stat">83% Pain Reduction</div>
-                            <div class="description">83% report significant pain reduction within 12 months (Arthritis Care & Research)</div>
-                        </div>
-                        <div class="health-impact-card">
-                            <div class="condition">PCOS / Infertility</div>
-                            <div class="stat">71% Restored Cycles</div>
-                            <div class="description">71% experience restored menstrual cycles; 58% achieve pregnancy (Fertility & Sterility)</div>
-                        </div>
-                    </div>
-                </div>
+                ${getHealthImpactCardsHTML()}
 
                 ${getContactFormHTML()}
             `;
@@ -3180,6 +3440,8 @@
         document.getElementById('step2-next').addEventListener('click', nextStep);
         document.getElementById('step3-back').addEventListener('click', prevStep);
         document.getElementById('step3-next').addEventListener('click', nextStep);
+        document.getElementById('step4-back').addEventListener('click', prevStep);
+        document.getElementById('step4-next').addEventListener('click', nextStep);
 
         mobileBack.addEventListener('click', prevStep);
         mobileNext.addEventListener('click', nextStep);
