@@ -2702,30 +2702,38 @@
             heightInches: 6,
             heightCm: 168,
             weight: 250,
+            weightImperial: 250, // Always store imperial for calculations
             conditions: [],
             previousSurgery: null,
             results: null
         };
 
         // ==========================================
-        // DOM Elements
+        // DOM Elements (with null safety)
         // ==========================================
-        const progressSteps = document.querySelectorAll('.progress-step');
-        const stepContents = document.querySelectorAll('.step-content');
-        const genderBtns = document.querySelectorAll('.gender-btn');
-        const ageSlider = document.getElementById('age-slider');
-        const ageValue = document.getElementById('age-value');
-        const unitToggleBtns = document.querySelectorAll('.unit-toggle-btn');
-        const weightSlider = document.getElementById('weight-slider');
-        const weightValue = document.getElementById('weight-value');
-        const healthCheckboxes = document.querySelectorAll('.health-checkbox-option');
-        const surgeryOptions = document.querySelectorAll('.surgery-option');
-        const resultsSection = document.getElementById('results-section');
-        const mobileNav = document.getElementById('mobile-nav');
-        const mobileBack = document.getElementById('mobile-back');
-        const mobileNext = document.getElementById('mobile-next');
-        const progressBar = document.getElementById('progress-bar');
-        const faqItems = document.querySelectorAll('.faq-item');
+        let progressSteps, stepContents, genderBtns, ageSlider, ageValue;
+        let unitToggleBtns, weightSlider, weightValue, healthCheckboxes;
+        let surgeryOptions, resultsSection, mobileNav, mobileBack, mobileNext;
+        let progressBar, faqItems;
+
+        function initDOMElements() {
+            progressSteps = document.querySelectorAll('.progress-step');
+            stepContents = document.querySelectorAll('.step-content');
+            genderBtns = document.querySelectorAll('.gender-btn');
+            ageSlider = document.getElementById('age-slider');
+            ageValue = document.getElementById('age-value');
+            unitToggleBtns = document.querySelectorAll('.unit-toggle-btn');
+            weightSlider = document.getElementById('weight-slider');
+            weightValue = document.getElementById('weight-value');
+            healthCheckboxes = document.querySelectorAll('.health-checkbox-option');
+            surgeryOptions = document.querySelectorAll('.surgery-option');
+            resultsSection = document.getElementById('results-section');
+            mobileNav = document.getElementById('mobile-nav');
+            mobileBack = document.getElementById('mobile-back');
+            mobileNext = document.getElementById('mobile-next');
+            progressBar = document.getElementById('progress-bar');
+            faqItems = document.querySelectorAll('.faq-item');
+        }
 
         // ==========================================
         // Progress Bar & Navigation
@@ -2776,6 +2784,7 @@
         }
 
         function updateMobileNav() {
+            if (!mobileBack || !mobileNav) return;
             const isStep1 = calculatorState.currentStep === 1;
             const isStep5 = calculatorState.currentStep === 5;
             mobileBack.style.visibility = isStep1 ? 'hidden' : 'visible';
@@ -2803,9 +2812,11 @@
                     canProceed = calculatorState.previousSurgery !== null;
                     break;
             }
-            document.getElementById('step1-next').disabled = !canProceed && calculatorState.currentStep === 1;
-            document.getElementById('step4-next').disabled = !canProceed && calculatorState.currentStep === 4;
-            mobileNext.disabled = !canProceed;
+            const step1Next = document.getElementById('step1-next');
+            const step4Next = document.getElementById('step4-next');
+            if (step1Next) step1Next.disabled = !canProceed && calculatorState.currentStep === 1;
+            if (step4Next) step4Next.disabled = !canProceed && calculatorState.currentStep === 4;
+            if (mobileNext) mobileNext.disabled = !canProceed;
 
             // Update mobile button text for step 4
             if (calculatorState.currentStep === 4) {
@@ -2816,34 +2827,44 @@
         }
 
         // ==========================================
-        // Step 1: Gender & Age
+        // Step 1: Gender & Age (initialized in attachEventListeners)
         // ==========================================
-        genderBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                genderBtns.forEach(b => b.classList.remove('selected'));
-                btn.classList.add('selected');
-                calculatorState.gender = btn.dataset.gender;
-                updateNextButtonState();
-            });
-        });
+        function attachStep1Listeners() {
+            if (genderBtns) {
+                genderBtns.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        genderBtns.forEach(b => b.classList.remove('selected'));
+                        btn.classList.add('selected');
+                        calculatorState.gender = btn.dataset.gender;
+                        updateNextButtonState();
+                    });
+                });
+            }
 
-        ageSlider.addEventListener('input', (e) => {
-            calculatorState.age = parseInt(e.target.value);
-            ageValue.textContent = calculatorState.age;
-            updateSliderBackground(ageSlider, 18, 75);
-        });
+            if (ageSlider && ageValue) {
+                ageSlider.addEventListener('input', (e) => {
+                    calculatorState.age = parseInt(e.target.value);
+                    ageValue.textContent = calculatorState.age;
+                    updateSliderBackground(ageSlider, 18, 75);
+                });
+            }
+        }
 
         // ==========================================
-        // Step 2: Height & Weight
+        // Step 2: Height & Weight (initialized in attachEventListeners)
         // ==========================================
-        unitToggleBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                unitToggleBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                calculatorState.unit = btn.dataset.unit;
-                toggleUnits();
-            });
-        });
+        function attachStep2Listeners() {
+            if (unitToggleBtns) {
+                unitToggleBtns.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        unitToggleBtns.forEach(b => b.classList.remove('active'));
+                        btn.classList.add('active');
+                        calculatorState.unit = btn.dataset.unit;
+                        toggleUnits();
+                    });
+                });
+            }
+        }
 
         function toggleUnits() {
             const imperialHeight = document.getElementById('height-imperial');
@@ -2860,6 +2881,8 @@
                 weightMax.textContent = '500 lbs';
                 weightSlider.min = 150;
                 weightSlider.max = 500;
+                // Restore imperial weight from stored value
+                calculatorState.weight = calculatorState.weightImperial;
                 weightSlider.value = calculatorState.weight;
             } else {
                 imperialHeight.style.display = 'none';
@@ -2869,30 +2892,52 @@
                 weightMax.textContent = '227 kg';
                 weightSlider.min = 68;
                 weightSlider.max = 227;
-                calculatorState.weight = Math.round(calculatorState.weight * 0.453592);
+                // Convert display weight to metric but keep imperial stored
+                calculatorState.weight = Math.round(calculatorState.weightImperial * 0.453592);
                 weightSlider.value = calculatorState.weight;
             }
             weightValue.textContent = calculatorState.weight;
             updateSliderBackground(weightSlider, parseInt(weightSlider.min), parseInt(weightSlider.max));
         }
 
-        document.getElementById('height-feet').addEventListener('change', (e) => {
-            calculatorState.heightFeet = parseInt(e.target.value);
-        });
+        function attachHeightWeightListeners() {
+            const heightFeet = document.getElementById('height-feet');
+            const heightInches = document.getElementById('height-inches');
+            const heightCm = document.getElementById('height-cm');
 
-        document.getElementById('height-inches').addEventListener('change', (e) => {
-            calculatorState.heightInches = parseInt(e.target.value);
-        });
+            if (heightFeet) {
+                heightFeet.addEventListener('change', (e) => {
+                    calculatorState.heightFeet = parseInt(e.target.value);
+                });
+            }
 
-        document.getElementById('height-cm').addEventListener('input', (e) => {
-            calculatorState.heightCm = parseInt(e.target.value) || 168;
-        });
+            if (heightInches) {
+                heightInches.addEventListener('change', (e) => {
+                    calculatorState.heightInches = parseInt(e.target.value);
+                });
+            }
 
-        weightSlider.addEventListener('input', (e) => {
-            calculatorState.weight = parseInt(e.target.value);
-            weightValue.textContent = calculatorState.weight;
-            updateSliderBackground(weightSlider, parseInt(weightSlider.min), parseInt(weightSlider.max));
-        });
+            if (heightCm) {
+                heightCm.addEventListener('input', (e) => {
+                    calculatorState.heightCm = parseInt(e.target.value) || 168;
+                });
+            }
+
+            if (weightSlider && weightValue) {
+                weightSlider.addEventListener('input', (e) => {
+                    calculatorState.weight = parseInt(e.target.value);
+                    // Always store imperial value for calculations
+                    if (calculatorState.unit === 'imperial') {
+                        calculatorState.weightImperial = calculatorState.weight;
+                    } else {
+                        // Convert metric back to imperial for storage
+                        calculatorState.weightImperial = Math.round(calculatorState.weight / 0.453592);
+                    }
+                    weightValue.textContent = calculatorState.weight;
+                    updateSliderBackground(weightSlider, parseInt(weightSlider.min), parseInt(weightSlider.max));
+                });
+            }
+        }
 
         function updateSliderBackground(slider, min, max) {
             const value = slider.value;
@@ -2901,57 +2946,86 @@
         }
 
         // ==========================================
-        // Step 3: Health Conditions
+        // Step 3: Health Conditions (initialized in attachEventListeners)
         // ==========================================
-        healthCheckboxes.forEach(checkbox => {
-            const input = checkbox.querySelector('input');
+        function attachStep3Listeners() {
+            if (!healthCheckboxes) return;
 
-            input.addEventListener('change', () => {
-                const condition = checkbox.dataset.condition;
+            healthCheckboxes.forEach(checkbox => {
+                const input = checkbox.querySelector('input');
+                if (!input) return;
 
-                if (condition === 'none') {
-                    // Clear all other selections
-                    healthCheckboxes.forEach(cb => {
-                        if (cb !== checkbox) {
-                            cb.classList.remove('selected');
-                            cb.querySelector('input').checked = false;
-                        }
-                    });
-                    checkbox.classList.add('selected');
-                    calculatorState.conditions = ['none'];
-                } else {
-                    // Remove 'none' if selected
-                    const noneOption = document.querySelector('.health-checkbox-option[data-condition="none"]');
-                    noneOption.classList.remove('selected');
-                    noneOption.querySelector('input').checked = false;
-                    calculatorState.conditions = calculatorState.conditions.filter(c => c !== 'none');
+                input.addEventListener('change', () => {
+                    const condition = checkbox.dataset.condition;
 
-                    // Update visual state based on checkbox state
-                    if (input.checked) {
+                    if (condition === 'none') {
+                        // Clear all other selections
+                        healthCheckboxes.forEach(cb => {
+                            if (cb !== checkbox) {
+                                cb.classList.remove('selected');
+                                const cbInput = cb.querySelector('input');
+                                if (cbInput) cbInput.checked = false;
+                            }
+                        });
                         checkbox.classList.add('selected');
-                        if (!calculatorState.conditions.includes(condition)) {
-                            calculatorState.conditions.push(condition);
-                        }
+                        calculatorState.conditions = ['none'];
                     } else {
-                        checkbox.classList.remove('selected');
-                        calculatorState.conditions = calculatorState.conditions.filter(c => c !== condition);
+                        // Remove 'none' if selected
+                        const noneOption = document.querySelector('.health-checkbox-option[data-condition="none"]');
+                        if (noneOption) {
+                            noneOption.classList.remove('selected');
+                            const noneInput = noneOption.querySelector('input');
+                            if (noneInput) noneInput.checked = false;
+                        }
+                        calculatorState.conditions = calculatorState.conditions.filter(c => c !== 'none');
+
+                        // Update visual state based on checkbox state
+                        if (input.checked) {
+                            checkbox.classList.add('selected');
+                            if (!calculatorState.conditions.includes(condition)) {
+                                calculatorState.conditions.push(condition);
+                            }
+                        } else {
+                            checkbox.classList.remove('selected');
+                            calculatorState.conditions = calculatorState.conditions.filter(c => c !== condition);
+                        }
                     }
-                }
+                });
             });
-        });
+        }
 
         // ==========================================
-        // Step 4: Previous Surgery
+        // Step 4: Previous Surgery (initialized in attachEventListeners)
         // ==========================================
-        surgeryOptions.forEach(option => {
-            option.addEventListener('click', () => {
-                surgeryOptions.forEach(o => o.classList.remove('selected'));
-                option.classList.add('selected');
-                option.querySelector('input').checked = true;
-                calculatorState.previousSurgery = option.dataset.surgery;
-                updateNextButtonState();
+        function attachStep4Listeners() {
+            if (!surgeryOptions) return;
+
+            surgeryOptions.forEach(option => {
+                option.addEventListener('click', () => {
+                    surgeryOptions.forEach(o => o.classList.remove('selected'));
+                    option.classList.add('selected');
+                    const input = option.querySelector('input');
+                    if (input) input.checked = true;
+                    calculatorState.previousSurgery = option.dataset.surgery;
+                    updateNextButtonState();
+                });
             });
-        });
+        }
+
+        // ==========================================
+        // XSS Protection - Sanitize values for safe HTML insertion
+        // ==========================================
+        function sanitizeNumber(value) {
+            const num = parseFloat(value);
+            return isNaN(num) ? 0 : num;
+        }
+
+        function sanitizeString(str) {
+            if (typeof str !== 'string') return '';
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
 
         // ==========================================
         // Calculate Results
@@ -2961,14 +3035,18 @@
             let weightLbs;
 
             if (calculatorState.unit === 'imperial') {
-                heightInches = (calculatorState.heightFeet * 12) + calculatorState.heightInches;
-                weightLbs = calculatorState.weight;
+                heightInches = (sanitizeNumber(calculatorState.heightFeet) * 12) + sanitizeNumber(calculatorState.heightInches);
+                weightLbs = sanitizeNumber(calculatorState.weightImperial);
             } else {
-                heightInches = calculatorState.heightCm / 2.54;
-                weightLbs = calculatorState.weight * 2.20462;
+                heightInches = sanitizeNumber(calculatorState.heightCm) / 2.54;
+                weightLbs = sanitizeNumber(calculatorState.weightImperial); // Always use imperial for calculations
             }
 
-            if (heightInches <= 0 || weightLbs <= 0) return;
+            // Validate inputs to prevent calculation errors
+            if (heightInches <= 0 || weightLbs <= 0 || !isFinite(heightInches) || !isFinite(weightLbs)) {
+                console.warn('Invalid height or weight values');
+                return;
+            }
 
             const currentBMI = (weightLbs / (heightInches * heightInches)) * CONFIG.BMI_CONSTANT;
 
@@ -3108,16 +3186,21 @@
         // Show Results
         // ==========================================
         function showResults() {
+            if (!resultsSection) {
+                console.error('Results section not found');
+                return;
+            }
+
             const calcOverlay = document.getElementById('calculating-overlay');
             if (calcOverlay) calcOverlay.classList.add('show');
 
             setTimeout(() => {
                 if (calcOverlay) calcOverlay.classList.remove('show');
 
-                stepContents.forEach(content => content.classList.remove('active'));
+                if (stepContents) stepContents.forEach(content => content.classList.remove('active'));
                 if (progressBar) progressBar.style.display = 'none';
                 resultsSection.classList.add('show');
-                mobileNav.classList.add('hidden');
+                if (mobileNav) mobileNav.classList.add('hidden');
 
                 const results = calculatorState.results;
                 let html = '';
@@ -3440,23 +3523,69 @@
             }
 
             const form = e.target;
+            const formData = new FormData(form);
+
+            // Collect form data with calculator results
+            const submissionData = {
+                // Form fields
+                firstName: formData.get('firstName'),
+                lastName: formData.get('lastName'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                // Calculator data
+                calculatorResults: {
+                    gender: calculatorState.gender,
+                    age: calculatorState.age,
+                    weightLbs: calculatorState.weightImperial,
+                    heightFeet: calculatorState.heightFeet,
+                    heightInches: calculatorState.heightInches,
+                    bmi: calculatorState.results?.currentBMI,
+                    eligibility: calculatorState.results?.eligibility,
+                    conditions: calculatorState.conditions,
+                    previousSurgery: calculatorState.previousSurgery
+                },
+                // Tracking
+                pageUrl: window.location.href,
+                submittedAt: new Date().toISOString()
+            };
+
+            // Log data for debugging (TODO: Replace with actual API endpoint)
+            console.log('Form submission data:', submissionData);
+
+            // TODO: Uncomment and configure when backend is ready
+            // fetch('/api/leads', {
+            //     method: 'POST',
+            //     headers: { 'Content-Type': 'application/json' },
+            //     body: JSON.stringify(submissionData)
+            // }).then(response => { ... });
+
+            // Show success state
             form.style.display = 'none';
             document.getElementById('guide-success').style.display = 'block';
         }
 
         // ==========================================
-        // Navigation Event Listeners
+        // Navigation Event Listeners (with null safety)
         // ==========================================
-        document.getElementById('step1-next').addEventListener('click', nextStep);
-        document.getElementById('step2-back').addEventListener('click', prevStep);
-        document.getElementById('step2-next').addEventListener('click', nextStep);
-        document.getElementById('step3-back').addEventListener('click', prevStep);
-        document.getElementById('step3-next').addEventListener('click', nextStep);
-        document.getElementById('step4-back').addEventListener('click', prevStep);
-        document.getElementById('step4-next').addEventListener('click', nextStep);
+        function attachNavListeners() {
+            const navButtons = [
+                { id: 'step1-next', handler: nextStep },
+                { id: 'step2-back', handler: prevStep },
+                { id: 'step2-next', handler: nextStep },
+                { id: 'step3-back', handler: prevStep },
+                { id: 'step3-next', handler: nextStep },
+                { id: 'step4-back', handler: prevStep },
+                { id: 'step4-next', handler: nextStep }
+            ];
 
-        mobileBack.addEventListener('click', prevStep);
-        mobileNext.addEventListener('click', nextStep);
+            navButtons.forEach(({ id, handler }) => {
+                const btn = document.getElementById(id);
+                if (btn) btn.addEventListener('click', handler);
+            });
+
+            if (mobileBack) mobileBack.addEventListener('click', prevStep);
+            if (mobileNext) mobileNext.addEventListener('click', nextStep);
+        }
 
         // ==========================================
         // FAQ Accordion
@@ -3474,8 +3603,22 @@
         // Initialize
         // ==========================================
         document.addEventListener('DOMContentLoaded', () => {
-            updateSliderBackground(ageSlider, 18, 75);
-            updateSliderBackground(weightSlider, 150, 500);
+            // Initialize DOM element references
+            initDOMElements();
+
+            // Attach all event listeners
+            attachStep1Listeners();
+            attachStep2Listeners();
+            attachHeightWeightListeners();
+            attachStep3Listeners();
+            attachStep4Listeners();
+            attachNavListeners();
+
+            // Initialize slider backgrounds
+            if (ageSlider) updateSliderBackground(ageSlider, 18, 75);
+            if (weightSlider) updateSliderBackground(weightSlider, 150, 500);
+
+            // Initialize mobile navigation
             updateMobileNav();
         });
 
@@ -3488,6 +3631,36 @@
                 e.preventDefault();
                 const honeypot = document.getElementById('book-honeypot');
                 if (honeypot && honeypot.value) return;
+
+                const formData = new FormData(bookCallForm);
+
+                // Collect form data
+                const submissionData = {
+                    firstName: formData.get('firstName'),
+                    lastName: formData.get('lastName'),
+                    email: formData.get('email'),
+                    phone: formData.get('phone'),
+                    journey: formData.get('journey'),
+                    // UTM tracking
+                    utm_source: formData.get('utm_source'),
+                    utm_medium: formData.get('utm_medium'),
+                    utm_campaign: formData.get('utm_campaign'),
+                    utm_term: formData.get('utm_term'),
+                    utm_content: formData.get('utm_content'),
+                    gclid: formData.get('gclid'),
+                    pageUrl: window.location.href,
+                    submittedAt: new Date().toISOString()
+                };
+
+                // Log data for debugging (TODO: Replace with actual API endpoint)
+                console.log('Book Call form submission:', submissionData);
+
+                // TODO: Uncomment and configure when backend is ready
+                // fetch('/api/book-call', {
+                //     method: 'POST',
+                //     headers: { 'Content-Type': 'application/json' },
+                //     body: JSON.stringify(submissionData)
+                // }).then(response => { ... });
 
                 const submitBtn = bookCallForm.querySelector('.book-call-submit');
                 submitBtn.textContent = 'Thank You! We\'ll Call You Soon';
