@@ -6,10 +6,14 @@
     <title>Do You Qualify for Gastric Sleeve Surgery? | Free Assessment | The Sleeve Clinic</title>
     <meta name="description" content="Find out if you're eligible for gastric sleeve surgery in under 2 minutes. Check your BMI, age, and health history against The Sleeve Clinic's criteria. 4,800+ successful surgeries.">
 
+    <!-- Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://static.hotjar.com https://diffuser-cdn.app-us1.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com;">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Optimized: Removed unused font weights (Inter 300, Playfair 400/700, Open Sans 500) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
     <style>
         /* CSS Variables */
@@ -454,8 +458,17 @@
             background: rgba(194, 153, 100, 0.1);
         }
 
+        /* Screen reader accessible hidden input (sr-only pattern) */
         .health-checkbox-option input {
-            display: none;
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
         }
 
         .health-checkbox-option .checkbox-row {
@@ -842,7 +855,18 @@
             background: rgba(194, 153, 100, 0.1);
         }
 
-        .surgery-option input { display: none; }
+        /* Screen reader accessible hidden input (sr-only pattern) */
+        .surgery-option input {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
 
         .surgery-option .checkmark {
             width: 22px;
@@ -2077,25 +2101,25 @@
                     </div>
 
                     <!-- Progress Bar -->
-                    <div class="progress-bar" id="progress-bar">
-                        <div class="progress-step active" data-step="1">
-                            <div class="progress-number">1</div>
+                    <div class="progress-bar" id="progress-bar" role="progressbar" aria-label="Calculator progress" aria-valuenow="1" aria-valuemin="1" aria-valuemax="5" aria-valuetext="Step 1 of 5: Profile">
+                        <div class="progress-step active" data-step="1" aria-current="step">
+                            <div class="progress-number" aria-hidden="true">1</div>
                             <div class="progress-label">Profile</div>
                         </div>
                         <div class="progress-step" data-step="2">
-                            <div class="progress-number">2</div>
+                            <div class="progress-number" aria-hidden="true">2</div>
                             <div class="progress-label">Measurements</div>
                         </div>
                         <div class="progress-step" data-step="3">
-                            <div class="progress-number">3</div>
+                            <div class="progress-number" aria-hidden="true">3</div>
                             <div class="progress-label">Health</div>
                         </div>
                         <div class="progress-step" data-step="4">
-                            <div class="progress-number">4</div>
+                            <div class="progress-number" aria-hidden="true">4</div>
                             <div class="progress-label">History</div>
                         </div>
                         <div class="progress-step" data-step="5">
-                            <div class="progress-number">5</div>
+                            <div class="progress-number" aria-hidden="true">5</div>
                             <div class="progress-label">Results</div>
                         </div>
                     </div>
@@ -2130,7 +2154,7 @@
                                 <span class="slider-label">Your Age</span>
                                 <span class="slider-value"><span id="age-value">45</span> <span class="unit">years</span></span>
                             </div>
-                            <input type="range" id="age-slider" min="18" max="75" value="45">
+                            <input type="range" id="age-slider" min="18" max="75" value="45" aria-label="Select your age" aria-valuemin="18" aria-valuemax="75" aria-valuenow="45" aria-valuetext="45 years">
                             <div class="slider-range">
                                 <span>18</span>
                                 <span>75</span>
@@ -2195,7 +2219,7 @@
                                 <span class="slider-label">Current Weight</span>
                                 <span class="slider-value"><span id="weight-value">250</span> <span class="unit" id="weight-unit">lbs</span></span>
                             </div>
-                            <input type="range" id="weight-slider" min="150" max="500" value="250">
+                            <input type="range" id="weight-slider" min="150" max="500" value="250" aria-label="Select your weight" aria-valuemin="150" aria-valuemax="500" aria-valuenow="250" aria-valuetext="250 pounds">
                             <div class="slider-range">
                                 <span id="weight-min">150 lbs</span>
                                 <span id="weight-max">500 lbs</span>
@@ -2612,20 +2636,20 @@
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="bookFirstName">First Name*</label>
-                                <input type="text" id="bookFirstName" name="firstName" required autocomplete="given-name">
+                                <input type="text" id="bookFirstName" name="firstName" required autocomplete="given-name" maxlength="50" pattern="[A-Za-z\s\-']{1,50}" title="Please enter a valid first name">
                             </div>
                             <div class="form-group">
                                 <label for="bookLastName">Last Name*</label>
-                                <input type="text" id="bookLastName" name="lastName" required autocomplete="family-name">
+                                <input type="text" id="bookLastName" name="lastName" required autocomplete="family-name" maxlength="50" pattern="[A-Za-z\s\-']{1,50}" title="Please enter a valid last name">
                             </div>
                         </div>
                         <div class="form-group">
                             <label for="bookEmail">Email Address*</label>
-                            <input type="email" id="bookEmail" name="email" required autocomplete="email">
+                            <input type="email" id="bookEmail" name="email" required autocomplete="email" maxlength="100" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" title="Please enter a valid email address">
                         </div>
                         <div class="form-group">
                             <label for="bookPhone">Phone Number*</label>
-                            <input type="tel" id="bookPhone" name="phone" required autocomplete="tel">
+                            <input type="tel" id="bookPhone" name="phone" required autocomplete="tel" maxlength="20" pattern="[\d\s\-\(\)\+]{10,20}" title="Please enter a valid phone number (10-20 digits)">
                         </div>
                         <div class="form-group">
                             <label for="bookJourney">Where are you in your journey?</label>
@@ -2739,15 +2763,24 @@
         // Progress Bar & Navigation
         // ==========================================
         function updateProgressBar() {
+            const stepLabels = ['Profile', 'Measurements', 'Health', 'History', 'Results'];
             progressSteps.forEach((step, index) => {
                 const stepNum = index + 1;
                 step.classList.remove('active', 'completed');
+                step.removeAttribute('aria-current');
                 if (stepNum < calculatorState.currentStep) {
                     step.classList.add('completed');
                 } else if (stepNum === calculatorState.currentStep) {
                     step.classList.add('active');
+                    step.setAttribute('aria-current', 'step');
                 }
             });
+
+            // Update progress bar ARIA attributes
+            if (progressBar) {
+                progressBar.setAttribute('aria-valuenow', calculatorState.currentStep);
+                progressBar.setAttribute('aria-valuetext', `Step ${calculatorState.currentStep} of 5: ${stepLabels[calculatorState.currentStep - 1]}`);
+            }
         }
 
         function showStep(stepNumber) {
@@ -2780,6 +2813,15 @@
         function prevStep() {
             if (calculatorState.currentStep > 1) {
                 showStep(calculatorState.currentStep - 1);
+            }
+        }
+
+        function goToStep(step) {
+            // Used for navigation from error state back to calculator
+            if (step >= 1 && step <= 5) {
+                if (resultsSection) resultsSection.classList.remove('show');
+                if (progressBar) progressBar.style.display = '';
+                showStep(step);
             }
         }
 
@@ -3033,6 +3075,7 @@
         function calculateResults() {
             let heightInches;
             let weightLbs;
+            const errors = [];
 
             if (calculatorState.unit === 'imperial') {
                 heightInches = (sanitizeNumber(calculatorState.heightFeet) * 12) + sanitizeNumber(calculatorState.heightInches);
@@ -3042,9 +3085,27 @@
                 weightLbs = sanitizeNumber(calculatorState.weightImperial); // Always use imperial for calculations
             }
 
-            // Validate inputs to prevent calculation errors
-            if (heightInches <= 0 || weightLbs <= 0 || !isFinite(heightInches) || !isFinite(weightLbs)) {
-                console.warn('Invalid height or weight values');
+            // Validate inputs with user feedback
+            if (heightInches <= 0 || !isFinite(heightInches)) {
+                errors.push('Please enter a valid height');
+            }
+            if (weightLbs <= 0 || !isFinite(weightLbs)) {
+                errors.push('Please enter a valid weight');
+            }
+            if (calculatorState.gender === null) {
+                errors.push('Please select your gender');
+            }
+            if (calculatorState.previousSurgery === null) {
+                errors.push('Please answer the previous surgery question');
+            }
+
+            // If validation errors, show them to user
+            if (errors.length > 0) {
+                console.warn('Validation errors:', errors);
+                calculatorState.results = {
+                    eligibility: 'ERROR',
+                    errors: errors
+                };
                 return;
             }
 
@@ -3205,7 +3266,9 @@
                 const results = calculatorState.results;
                 let html = '';
 
-                if (results.eligibility === 'ELIGIBLE') {
+                if (results.eligibility === 'ERROR') {
+                    html = getErrorHTML(results);
+                } else if (results.eligibility === 'ELIGIBLE') {
                     html = getEligibleHTML(results);
                 } else if (results.eligibility === 'BORDERLINE') {
                     html = getBorderlineHTML(results);
@@ -3460,6 +3523,30 @@
             `;
         }
 
+        function getErrorHTML(results) {
+            const errorList = results.errors.map(err => `<li>${sanitizeString(err)}</li>`).join('');
+            return `
+                <div class="results-header">
+                    <div class="result-icon not-eligible" style="background: #FFF0ED;">&#9888;</div>
+                    <div class="greeting">Please Check Your Information</div>
+                    <div class="subtext">We couldn't complete your eligibility check. Please review and correct the following:</div>
+                </div>
+
+                <div class="eligibility-info">
+                    <h4>Issues Found</h4>
+                    <ul style="margin: 15px 0 0 20px; color: var(--warning-red);">
+                        ${errorList}
+                    </ul>
+                </div>
+
+                <div style="text-align: center; margin-top: 25px;">
+                    <button onclick="goToStep(1)" class="cta-primary" style="display: inline-block; cursor: pointer;">
+                        &#8592; Go Back and Fix
+                    </button>
+                </div>
+            `;
+        }
+
         function getContactFormHTML(title = 'Book Your Free Consultation') {
             return `
                 <div class="guide-cta-section">
@@ -3473,19 +3560,19 @@
                             </div>
                             <div class="form-group">
                                 <label>First Name <span class="required">*</span></label>
-                                <input type="text" id="guide-first-name" required placeholder="John">
+                                <input type="text" id="guide-first-name" name="firstName" required placeholder="John" maxlength="50" pattern="[A-Za-z\\s\\-']{1,50}" title="Please enter a valid first name">
                             </div>
                             <div class="form-group">
                                 <label>Last Name <span class="required">*</span></label>
-                                <input type="text" id="guide-last-name" required placeholder="Smith">
+                                <input type="text" id="guide-last-name" name="lastName" required placeholder="Smith" maxlength="50" pattern="[A-Za-z\\s\\-']{1,50}" title="Please enter a valid last name">
                             </div>
                             <div class="form-group">
                                 <label>Email <span class="required">*</span></label>
-                                <input type="email" id="guide-email" required placeholder="you@example.com">
+                                <input type="email" id="guide-email" name="email" required placeholder="you@example.com" maxlength="100" title="Please enter a valid email address">
                             </div>
                             <div class="form-group">
                                 <label>Phone <span class="required">*</span></label>
-                                <input type="tel" id="guide-phone" required placeholder="(555) 123-4567">
+                                <input type="tel" id="guide-phone" name="phone" required placeholder="(555) 123-4567" maxlength="20" pattern="[\\d\\s\\-\\(\\)\\+]{10,20}" title="Please enter a valid phone number">
                             </div>
                             <div class="form-group">
                                 <label>Where are you in your journey? <span class="required">*</span></label>
@@ -3562,6 +3649,27 @@
             // Show success state
             form.style.display = 'none';
             document.getElementById('guide-success').style.display = 'block';
+
+            // Clear sensitive health data from memory after successful submission
+            clearSensitiveData();
+        }
+
+        // Clear sensitive health data from calculator state after form submission
+        // This protects user privacy by not keeping health information in memory longer than needed
+        function clearSensitiveData() {
+            // Clear sensitive health-related data
+            calculatorState.conditions = [];
+            calculatorState.previousSurgery = null;
+            calculatorState.gender = null;
+            calculatorState.age = 45; // Reset to default
+            calculatorState.heightFeet = 5;
+            calculatorState.heightInches = 8;
+            calculatorState.heightCm = 173;
+            calculatorState.weightLbs = 200;
+            calculatorState.weightKg = 91;
+            calculatorState.weightImperial = 200;
+            calculatorState.results = null;
+            console.log('Sensitive health data cleared from memory');
         }
 
         // ==========================================
@@ -3588,14 +3696,42 @@
         }
 
         // ==========================================
-        // FAQ Accordion
+        // FAQ Accordion (with ARIA support)
         // ==========================================
-        document.querySelectorAll('.faq-question').forEach(question => {
-            question.addEventListener('click', () => {
+        document.querySelectorAll('.faq-question').forEach((question, index) => {
+            // Add ARIA attributes
+            const answerId = `faq-answer-${index}`;
+            const answer = question.nextElementSibling;
+            question.setAttribute('role', 'button');
+            question.setAttribute('aria-expanded', 'false');
+            question.setAttribute('aria-controls', answerId);
+            question.setAttribute('tabindex', '0');
+            if (answer) answer.setAttribute('id', answerId);
+
+            const toggleFaq = () => {
                 const item = question.parentElement;
                 const isOpen = item.classList.contains('open');
-                faqItems.forEach(faq => faq.classList.remove('open'));
-                if (!isOpen) item.classList.add('open');
+
+                // Close all FAQs and update ARIA
+                faqItems.forEach(faq => {
+                    faq.classList.remove('open');
+                    const q = faq.querySelector('.faq-question');
+                    if (q) q.setAttribute('aria-expanded', 'false');
+                });
+
+                // Open clicked FAQ if it was closed
+                if (!isOpen) {
+                    item.classList.add('open');
+                    question.setAttribute('aria-expanded', 'true');
+                }
+            };
+
+            question.addEventListener('click', toggleFaq);
+            question.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleFaq();
+                }
             });
         });
 
@@ -3666,6 +3802,9 @@
                 submitBtn.textContent = 'Thank You! We\'ll Call You Soon';
                 submitBtn.disabled = true;
                 submitBtn.style.background = '#4A7C59';
+
+                // Clear sensitive health data from memory after successful submission
+                clearSensitiveData();
             });
         }
     </script>
